@@ -114,6 +114,24 @@ def test_oci_flex_pricing():
     assert op.parse_oci_items(quirky, "E6") == {"ocpu": 0.03, "mem": 0.002}
 
 
+def test_carry_forward_uses_newest_snapshot_with_provider(tmp_path):
+    import csv as _csv
+    cols = [f.name for f in op.fields(op.PriceRow)]
+
+    def snap(day, providers):
+        d = tmp_path / day
+        d.mkdir()
+        with open(d / "prices_normalized.csv", "w", newline="") as fh:
+            w = _csv.DictWriter(fh, fieldnames=cols)
+            w.writeheader()
+            for p in providers:
+                w.writerow({c: "" for c in cols} | {"provider": p, "retrieved_at": day})
+    snap("2026-11-23", ["AWS", "Azure"])
+    snap("2026-11-30", ["AWS"])                 # newest snapshot is missing Azure
+    rows = op.carry_forward(str(tmp_path), ["azure", "gcp"])
+    assert [r["retrieved_at"] for r in rows] == ["2026-11-23"]   # Azure from the older snapshot; no GCP anywhere
+
+
 def test_monthly_cost_logic():
     # 10 committed, 8 used: pay all 10 at commit rate; nothing at on-demand
     assert op.monthly_cost(0.1, 0.2, True, 10, 8, 730) == 10 * 730 * 0.1
