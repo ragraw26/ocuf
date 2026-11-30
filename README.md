@@ -4,6 +4,54 @@ Pulls **public list prices** for comparable virtual machines from the official p
 
 This is the first building block of the Open Commitment Utilization Framework (OCUF).
 
+## Commitment utilization (v0.2)
+
+`ocuf_utilization.py` measures committed capacity against actual use, **on one definition for every provider**, from billing data in the open [FOCUS](https://focus.finops.org) format that AWS, Microsoft and Google Cloud all export.
+
+**Definitions** (per commitment, per day):
+
+| Measure | Definition |
+|---|---|
+| Committed value | EffectiveCost of all rows for the commitment (Used + Unused) |
+| Used value | EffectiveCost of rows with `CommitmentDiscountStatus = Used` |
+| Unused value | EffectiveCost of rows with `CommitmentDiscountStatus = Unused` |
+| Utilization | Used value / committed value |
+| Coverage | List cost of usage covered by commitments / list cost of all compute usage |
+
+**Classification** (rolling windows; thresholds `--target` 0.90 and `--floor` 0.60 are adjustable):
+
+| Status | Rule | What to do |
+|---|---|---|
+| Healthy | 30-day and 7-day utilization at or above target | Nothing |
+| Temporary dip | Only the last week is low; or the month is low but the last 3 days are back at target; or the 30-day trend is clearly rising | Watch; do not resize |
+| At risk | 30-day utilization between floor and target, flat or falling | Review before renewal; consider exchange or reallocation |
+| Stranded | 30-day utilization below floor, flat or falling | Act now: reassign workloads, exchange, or resell where the provider allows |
+
+For each commitment it also reports unused cost to date and, given the term end date, **projected unused cost to the end of the term**.
+
+```bash
+python ocuf_utilization.py synth --out examples                  # synthetic FOCUS data, 6 known scenarios
+python ocuf_utilization.py analyze --focus examples/focus_synthetic.csv \
+       --commitments examples/commitments.csv --out examples/output
+```
+
+Result on the bundled synthetic data (180 days, three providers):
+
+| Status | Commitment | 30-day utilization | Projected unused to term end |
+|---|---|---|---|
+| Stranded | aws-sp-stranded | 10% | $148,486 |
+| At risk | gcp-cud-atrisk | 70% | $54,238 |
+| At risk | gcp-cud-seasonal | 73% | $22,516 |
+| Temporary dip | azure-ri-dip | 80% | $5,459 |
+| Healthy | aws-sp-healthy | 97% | $7,484 |
+| Healthy | azure-ri-ramping | 97% | $614 |
+
+All data in `examples/` is **synthetic**. It is generated with known patterns so the method can be tested against known answers. It describes no real organization.
+
+Known limits: seasonal workloads need 12 or more months of history to separate a seasonal low from a decline (the seasonal scenario above is flagged At risk in its low phase); projections use the 30-day rate and will overstate waste for a commitment that is mid-recovery.
+
+To run it on real data, export your bill in FOCUS format (AWS Data Exports, Azure Cost Management exports, or Google Cloud's FOCUS BigQuery view) and pass it with `--focus`. Term end dates come from your commitment records (FOCUS 1.3 and later carry them in the Contract Commitment dataset).
+
 ## What it compares
 
 `shapes.csv` maps each comparable shape across the four clouds. Edit it to add shapes.
