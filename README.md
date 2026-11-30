@@ -4,6 +4,9 @@ Pulls **public list prices** for comparable virtual machines from the official p
 
 This is the first building block of the Open Commitment Utilization Framework (OCUF).
 
+- **Live dashboard:** https://ragraw26.github.io/ocuf/
+- **Cross-provider mapping** (each provider's commitment fields, FOCUS, and the OCUF measures): [docs/provider-mapping.md](docs/provider-mapping.md)
+
 ## Commitment utilization (v0.2)
 
 `ocuf_utilization.py` measures committed capacity against actual use, **on one definition for every provider**, from billing data in the open [FOCUS](https://focus.finops.org) format that AWS, Microsoft and Google Cloud all export.
