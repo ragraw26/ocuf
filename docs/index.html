@@ -139,7 +139,7 @@ function pill(status) {
   return `<span class="pill ${status.replace(" ", "-")}">${STATUS_ICON[status] || ""} ${status}</span>`;
 }
 
-Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+Chart.defaults.font.family = getComputedStyle(document.querySelector(".viz-root")).fontFamily;
 
 async function main() {
   let summary = [], daily = [], prices = [];
