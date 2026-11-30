@@ -1,0 +1,7 @@
+CommitmentDiscountId,ProviderName,CommitmentDiscountType,TermStart,TermEnd,CommittedCostPerDay,Scenario
+aws-sp-healthy,AWS,Savings Plan,2026-06-01,2029-05-31,240.0,healthy
+aws-sp-stranded,AWS,Savings Plan,2026-06-01,2029-05-31,180.0,stranded
+azure-ri-dip,Microsoft,Reservation,2026-06-01,2027-06-01,150.0,dip
+azure-ri-ramping,Microsoft,Reservation,2026-06-01,2027-06-01,120.0,ramping
+gcp-cud-atrisk,Google Cloud,Committed Use Discount,2026-06-01,2029-05-31,200.0,at_risk
+gcp-cud-seasonal,Google Cloud,Committed Use Discount,2026-06-01,2029-05-31,90.0,seasonal
