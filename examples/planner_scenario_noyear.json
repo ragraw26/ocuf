@@ -1,0 +1,12 @@
+{
+  "provider": "Azure",
+  "sku": "Standard_D4s_v5",
+  "commitment_type": "Savings plan",
+  "appropriation": "no-year",
+  "funds_available_years": 3,
+  "base_pop_remaining_years": 3,
+  "vehicle_max_term_years": 3,
+  "expected_instances": 100,
+  "low_case_instances": 80,
+  "tranches": 1
+}

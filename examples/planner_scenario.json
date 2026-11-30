@@ -1,0 +1,12 @@
+{
+  "provider": "AWS",
+  "sku": "m7i.xlarge",
+  "commitment_type": "EC2 Instance Savings Plan",
+  "appropriation": "annual",
+  "funds_available_years": 1,
+  "base_pop_remaining_years": 1,
+  "vehicle_max_term_years": 3,
+  "expected_instances": 100,
+  "low_case_instances": 80,
+  "tranches": 12
+}
