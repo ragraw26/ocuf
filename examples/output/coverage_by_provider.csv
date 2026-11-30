@@ -1,0 +1,4 @@
+ProviderName,covered_list_cost,total_list_cost,coverage
+AWS,108852.25,131172.63,0.8298
+Google Cloud,93966.72,111498.31,0.8428
+Microsoft,102122.93,120546.69,0.8472

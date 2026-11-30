@@ -1,0 +1,7 @@
+CommitmentDiscountId,ProviderName,CommitmentDiscountType,days_observed,utilization_7d,utilization_30d,utilization_to_date,trend_per_day_30d,status,unused_cost_to_date,days_left_in_term,projected_unused_cost_to_term_end
+aws-sp-stranded,AWS,Savings Plan,180,0.1002,0.0994,0.4147,0.00022,Stranded,18964.82,916,148486.02
+gcp-cud-atrisk,Google Cloud,Committed Use Discount,180,0.6837,0.7039,0.8155,-0.0017,At risk,6641.04,916,54237.52
+gcp-cud-seasonal,Google Cloud,Committed Use Discount,180,0.7312,0.7269,0.8005,0.00015,At risk,3231.61,916,22515.98
+azure-ri-dip,Microsoft,Reservation,180,0.7632,0.8044,0.9343,-0.01348,Temporary dip,1772.75,186,5458.51
+aws-sp-healthy,AWS,Savings Plan,180,0.9646,0.966,0.9681,-0.00023,Healthy,1380.23,916,7484.33
+azure-ri-ramping,Microsoft,Reservation,180,0.9776,0.9725,0.7008,0.00078,Healthy,6462.45,186,614.18
