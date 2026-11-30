@@ -1,11 +1,11 @@
-# OCUF pricing pipeline
+# OCUF: open data and tools for cloud commitment savings
 
-Pulls **public list prices** for comparable virtual machines from the official pricing APIs of AWS, Microsoft Azure, Google Cloud and Oracle Cloud, puts them in one normalized table, and compares on-demand against commitment options at any commitment and usage level.
+Federal budget rules often keep U.S. agencies from the cheaper 3-year cloud commitments that private buyers use. On official prices, the same computing capacity costs about 40 to 49 percent more on a 1-year commitment than on a 3-year commitment. This project measures that premium from **official public list prices** every week, across AWS, Microsoft Azure, Google Cloud and Oracle Cloud, and provides a commitment planner that helps federal buyers capture the savings their budget and contract rules allow.
 
-This is the first building block of the Open Commitment Utilization Framework (OCUF).
+Commitment utilization measurement is established work: this project builds on the open [FOCUS](https://focus.finops.org) billing specification and existing FinOps tooling, and does not claim those as new.
 
 - **Live dashboard:** https://ragraw26.github.io/ocuf/
-- **Cross-provider mapping** (each provider's commitment fields, FOCUS, and the OCUF measures): [docs/provider-mapping.md](docs/provider-mapping.md)
+- **Cross-provider mapping** (each provider's commitment fields and the FOCUS columns used): [docs/provider-mapping.md](docs/provider-mapping.md)
 
 ## Federal commitment planner (prototype v0)
 
