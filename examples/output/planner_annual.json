@@ -1,0 +1,53 @@
+{
+  "inputs": {
+    "provider": "AWS",
+    "sku": "m7i.xlarge",
+    "commitment_type": "EC2 Instance Savings Plan",
+    "appropriation": "annual",
+    "funds_available_years": 1,
+    "base_pop_remaining_years": 1,
+    "vehicle_max_term_years": 3,
+    "expected_instances": 100,
+    "low_case_instances": 80,
+    "tranches": 12,
+    "notes": []
+  },
+  "prices_per_hour": {
+    "on_demand": 0.2016,
+    "1": 0.13336,
+    "3": 0.09145
+  },
+  "recommendation": {
+    "class": "TECHNICAL",
+    "term_years": 1,
+    "payment_option": "No Upfront (monthly, in arrears)",
+    "committed_instances": 80,
+    "stagger": "12 equal monthly tranches"
+  },
+  "annual_cost_usd": {
+    "all_on_demand": 176601.6,
+    "year_one_with_stagger": 150697.7,
+    "steady_state": 128779.01,
+    "benchmark_3yr_at_same_commit_level": 99408.48
+  },
+  "savings_vs_on_demand_pct": {
+    "year_one": 14.7,
+    "steady_state": 27.1
+  },
+  "gap_to_3yr_benchmark_usd_per_year": 29370.53,
+  "unused_commitment_risk": {
+    "at_recommended_level_if_low_case_usd": 0.0,
+    "if_committed_at_expected_level_and_low_case_occurs_usd": 23364.67
+  },
+  "constraints_applied": [
+    "31 U.S.C. 3324(a): payment may not exceed the value of service already provided, so only no-upfront (monthly, in arrears) payment options are recommended.",
+    "The contract vehicle's stated permissions are applied as limits on term.",
+    "The commitment term is capped at the remaining base period of performance, so it does not depend on an option being exercised.",
+    "Annual (fiscal-year) funds: commitments are limited to 12 months or less. 41 U.S.C. 3902 allows a severable-services contract of up to one year to cross fiscal years and be obligated in full from current-year funds.",
+    "Commitment is sized to the low-case usage forecast, so committed capacity stays used if usage falls to the low case."
+  ],
+  "requires_counsel_review": [
+    "Confirm the commitment is a severable service so 41 U.S.C. 3902 applies."
+  ],
+  "disclaimer": "Economic and operational analysis, not legal advice. Items under requires_counsel_review must be confirmed by the agency's counsel or contracting officer."
+}
