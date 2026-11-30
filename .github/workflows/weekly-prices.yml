@@ -27,7 +27,7 @@ jobs:
         run: |
           PROVIDERS=aws,azure,oci
           if [ -n "$GCP_API_KEY" ]; then PROVIDERS=$PROVIDERS,gcp; fi
-          python ocuf_pricing.py fetch --providers "$PROVIDERS" --out prices_normalized.csv
+          python ocuf_pricing.py fetch --providers "$PROVIDERS" --out prices_normalized.csv --carry-forward data
 
       - name: Compare and archive
         run: |
