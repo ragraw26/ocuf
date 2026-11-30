@@ -1,0 +1,7 @@
+shape_class,description,vcpu,memory_gib,aws_instance,azure_sku,gcp_family,gcp_machine,oci_series
+gp-2x8,General purpose 2 vCPU / 8 GiB,2,8,m7i.large,Standard_D2s_v5,N2,n2-standard-2,E5
+gp-4x16,General purpose 4 vCPU / 16 GiB,4,16,m7i.xlarge,Standard_D4s_v5,N2,n2-standard-4,E5
+gp-8x32,General purpose 8 vCPU / 32 GiB,8,32,m7i.2xlarge,Standard_D8s_v5,N2,n2-standard-8,E5
+gp-16x64,General purpose 16 vCPU / 64 GiB,16,64,m7i.4xlarge,Standard_D16s_v5,N2,n2-standard-16,E5
+mo-4x32,Memory optimized 4 vCPU / 32 GiB,4,32,r7i.xlarge,Standard_E4s_v5,N2,n2-highmem-4,E5
+mo-8x64,Memory optimized 8 vCPU / 64 GiB,8,64,r7i.2xlarge,Standard_E8s_v5,N2,n2-highmem-8,E5
