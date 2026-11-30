@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OCUF: Open Commitment Utilization Framework</title>
+<title>OCUF: cloud commitment pricing from official prices</title>
 <meta name="description" content="Measure, compare and reduce unused committed cloud capacity across AWS, Azure, Google Cloud and Oracle, from open FOCUS billing data and official list prices.">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
@@ -68,8 +68,8 @@
 <body>
 <div class="viz-root"><div class="wrap">
 <header>
-  <h1>OCUF: Open Commitment Utilization Framework</h1>
-  <p>An open, vendor-neutral method to measure how much committed cloud capacity is actually used, on one definition across AWS, Microsoft Azure, Google Cloud and Oracle Cloud, and to find stranded commitments before they renew.</p>
+  <h1>OCUF: cloud commitment pricing from official prices</h1>
+  <p>Official commitment prices for AWS, Microsoft Azure, Google Cloud and Oracle Cloud, collected weekly; the premium a buyer pays for a 1-year instead of a 3-year commitment; and a utilization view built on the open FOCUS billing standard.</p>
   <nav>
     <a href="https://github.com/ragraw26/ocuf">Code on GitHub</a>
     <a href="https://github.com/ragraw26/ocuf/blob/main/docs/provider-mapping.md">Cross-provider mapping</a>
@@ -82,7 +82,7 @@
 </section>
 
 <section>
-  <h2>Commitment utilization, one definition for every provider</h2>
+  <h2>Commitment utilization from FOCUS billing data</h2>
   <p class="sub">Daily utilization = used value / committed value, from FOCUS billing data. Dashed line: 90% target. <strong>Synthetic example data</strong> with known scenarios; it describes no real organization.</p>
   <div class="grid6" id="panels"></div>
   <details><summary>Show as table</summary><div class="card scroll" style="margin-top:8px"><table id="summaryTable"></table></div></details>
