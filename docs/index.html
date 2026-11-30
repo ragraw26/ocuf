@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OCUF: Open Commitment Utilization Framework</title>
+<meta name="description" content="Measure, compare and reduce unused committed cloud capacity across AWS, Azure, Google Cloud and Oracle, from open FOCUS billing data and official list prices.">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  .viz-root {
+    color-scheme: light;
+    --page: #f9f9f9; --surface-1: #ffffff; --text-primary: #191919; --text-secondary: #666666;
+    --grid: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,0.10);
+    --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
+    --good: #0aac23; --warning: #fbb315; --serious: #f18a59; --critical: #dc3c3d;
+    --target: #666666;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) .viz-root {
+      color-scheme: dark;
+      --page: #0b0b0b; --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c;
+      --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+      --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05;
+      --target: #9c9c9c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  .viz-root { background: var(--page); color: var(--text-primary); min-height: 100vh;
+    font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 48px; }
+  header h1 { font-size: 28px; line-height: 1.2; margin: 0 0 6px; }
+  header p { color: var(--text-secondary); margin: 0 0 12px; max-width: 760px; }
+  nav a { color: var(--series-1); margin-right: 18px; font-weight: 600; text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  section { margin-top: 36px; }
+  h2 { font-size: 19px; margin: 0 0 4px; }
+  .sub { color: var(--text-secondary); margin: 0 0 14px; font-size: 14px; }
+  .card { background: var(--surface-1); border: 1px solid var(--ring); border-radius: 12px; padding: 16px; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+  .tile .label { color: var(--text-secondary); font-size: 13px; }
+  .tile .value { font-size: 28px; font-weight: 700; font-variant-numeric: tabular-nums; margin-top: 2px; }
+  .tile .note { color: var(--text-secondary); font-size: 12px; }
+  .grid6 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }
+  .panel h3 { font-size: 14px; margin: 0; font-weight: 600; }
+  .panel .meta { color: var(--text-secondary); font-size: 12px; margin: 2px 0 8px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .panel canvas { width: 100% !important; height: 150px !important; }
+  .pill { display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px; border-radius: 999px;
+    font-size: 12px; font-weight: 600; color: #ffffff; }
+  .pill.Stranded { background: var(--critical); }
+  .pill.At-risk { background: var(--serious); color: #0b0b0b; }
+  .pill.Temporary-dip { background: var(--warning); color: #0b0b0b; }
+  .pill.Healthy { background: var(--good); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+  th { color: var(--text-secondary); font-weight: 600; font-size: 13px; }
+  td.num, th.num { text-align: right; }
+  .scroll { overflow-x: auto; }
+  .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--text-secondary); margin-bottom: 8px; }
+  .legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px;
+    margin-right: 6px; background: var(--c); vertical-align: -1px; }
+  .note-box { border-left: 3px solid var(--axis); padding: 6px 12px; color: var(--text-secondary); font-size: 13px; margin-top: 12px; }
+  details { margin-top: 10px; } summary { cursor: pointer; color: var(--series-1); font-weight: 600; font-size: 14px; }
+  .err { color: var(--critical); font-size: 14px; }
+  footer { margin-top: 40px; color: var(--text-secondary); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="viz-root"><div class="wrap">
+<header>
+  <h1>OCUF: Open Commitment Utilization Framework</h1>
+  <p>An open, vendor-neutral method to measure how much committed cloud capacity is actually used, on one definition across AWS, Microsoft Azure, Google Cloud and Oracle Cloud, and to find stranded commitments before they renew.</p>
+  <nav>
+    <a href="https://github.com/ragraw26/ocuf">Code on GitHub</a>
+    <a href="https://github.com/ragraw26/ocuf/blob/main/docs/provider-mapping.md">Cross-provider mapping</a>
+    <a href="https://github.com/ragraw26/ocuf#commitment-utilization-v02">Method</a>
+  </nav>
+</header>
+
+<section>
+  <div class="tiles" id="tiles"></div>
+</section>
+
+<section>
+  <h2>Commitment utilization, one definition for every provider</h2>
+  <p class="sub">Daily utilization = used value / committed value, from FOCUS billing data. Dashed line: 90% target. <strong>Synthetic example data</strong> with known scenarios; it describes no real organization.</p>
+  <div class="grid6" id="panels"></div>
+  <details><summary>Show as table</summary><div class="card scroll" style="margin-top:8px"><table id="summaryTable"></table></div></details>
+</section>
+
+<section>
+  <h2>What a 4 vCPU / 16 GiB VM costs under each pricing option</h2>
+  <p class="sub" id="priceSub">Monthly cost with 10 instances committed and 8 actually used, from official public list prices pulled weekly. Commitments are billed in full whether used or not.</p>
+  <div class="card">
+    <div class="legend" id="priceLegend"></div>
+    <div style="position:relative;height:560px"><canvas id="priceChart" role="img" aria-label="Monthly cost by provider and pricing option"></canvas></div>
+  </div>
+  <details><summary>Show as table</summary><div class="card scroll" style="margin-top:8px"><table id="priceTable"></table></div></details>
+  <div class="note-box">Prices: AWS public price files, Azure Retail Prices API, Oracle price list API. Google Cloud is added once an API key is configured. Linux, shared tenancy, compute only.</div>
+</section>
+
+<footer>
+  Built by <a href="https://ragraw26.github.io" style="color:inherit">Rajat Agrawal</a>. Public list prices and synthetic data only; no account-specific, negotiated or private pricing. Data refreshes every Monday.
+</footer>
+</div></div>
+
+<script>
+const RAW = "https://raw.githubusercontent.com/ragraw26/ocuf/main/";
+const css = n => getComputedStyle(document.querySelector(".viz-root")).getPropertyValue(n).trim();
+const PROVIDER_SLOT = { "AWS": "--series-1", "Azure": "--series-2", "GCP": "--series-3", "OCI": "--series-4" };
+const PROVIDER_NAME = { "AWS": "AWS", "Azure": "Microsoft Azure", "GCP": "Google Cloud", "OCI": "Oracle Cloud" };
+const STATUS_ICON = { "Stranded": "✕", "At risk": "⚠", "Temporary dip": "↺", "Healthy": "✓" };
+const money = v => "$" + Math.round(v).toLocaleString("en-US");
+const pct = v => (v * 100).toFixed(0) + "%";
+
+function parseCSV(text) {
+  const rows = []; let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && text[i + 1] === "\n") i++; row.push(f); rows.push(row); row = []; f = ""; }
+    else f += c;
+  }
+  if (f !== "" || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift();
+  return rows.filter(r => r.length === head.length).map(r => Object.fromEntries(head.map((h, i) => [h, r[i]])));
+}
+async function load(path) {
+  const r = await fetch(RAW + path, { cache: "no-store" });
+  if (!r.ok) throw new Error(path + " " + r.status);
+  return parseCSV(await r.text());
+}
+function tile(label, value, note) {
+  return `<div class="card tile"><div class="label">${label}</div><div class="value">${value}</div><div class="note">${note || ""}</div></div>`;
+}
+function pill(status) {
+  return `<span class="pill ${status.replace(" ", "-")}">${STATUS_ICON[status] || ""} ${status}</span>`;
+}
+
+Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+
+async function main() {
+  let summary = [], daily = [], prices = [];
+  try {
+    [summary, daily, prices] = await Promise.all([
+      load("examples/output/commitment_summary.csv"),
+      load("examples/output/commitment_utilization_daily.csv"),
+      load("data/comparison.csv"),
+    ]);
+  } catch (e) {
+    document.getElementById("tiles").innerHTML = `<p class="err">Could not load data (${e.message}).</p>`;
+    return;
+  }
+  const text2 = css("--text-secondary"), grid = css("--grid"), target = css("--target");
+
+  // ---- tiles
+  const stranded = summary.filter(r => r.status === "Stranded");
+  const projected = summary.reduce((s, r) => s + (+r.projected_unused_cost_to_term_end || 0), 0);
+  const snap = prices.length ? "weekly" : "n/a";
+  const nPrices = prices.filter(r => r.shape_class === "gp-4x16").length;
+  document.getElementById("tiles").innerHTML =
+    tile("Commitments analyzed", summary.length, "across 3 providers, synthetic") +
+    tile("Stranded or at risk", summary.filter(r => r.status === "Stranded" || r.status === "At risk").length, `${stranded.length} stranded`) +
+    tile("Projected unused cost", money(projected), "to end of terms, synthetic") +
+    tile("Pricing options compared", nPrices, "4 vCPU / 16 GiB, refreshed " + snap);
+
+  // ---- small multiples: one panel per commitment, one hue, target line
+  const byId = {};
+  daily.forEach(r => (byId[r.CommitmentDiscountId] ||= []).push(r));
+  const panels = document.getElementById("panels");
+  summary.forEach((s, i) => {
+    const id = s.CommitmentDiscountId, pts = (byId[id] || []).sort((a, b) => a.date.localeCompare(b.date));
+    const div = document.createElement("div");
+    div.className = "card panel";
+    div.innerHTML = `<h3>${id}</h3><div class="meta">${pill(s.status)}<span>${s.ProviderName} · ${s.CommitmentDiscountType}</span><span>30-day ${pct(+s.utilization_30d)}</span></div><canvas id="p${i}" role="img" aria-label="Daily utilization for ${id}"></canvas>`;
+    panels.appendChild(div);
+    new Chart(document.getElementById("p" + i), {
+      type: "line",
+      data: { labels: pts.map(p => p.date), datasets: [
+        { data: pts.map(p => +p.utilization), borderColor: css("--series-1"), borderWidth: 2, pointRadius: 0, pointHoverRadius: 4, tension: 0 },
+        { data: pts.map(() => 0.9), borderColor: target, borderWidth: 1, borderDash: [4, 4], pointRadius: 0, pointHoverRadius: 0 }
+      ]},
+      options: {
+        responsive: true, maintainAspectRatio: false, animation: false,
+        interaction: { mode: "index", intersect: false },
+        plugins: { legend: { display: false },
+          tooltip: { filter: it => it.datasetIndex === 0, callbacks: { label: it => "Utilization " + pct(it.parsed.y) } } },
+        scales: {
+          x: { ticks: { color: text2, maxTicksLimit: 4, maxRotation: 0 }, grid: { display: false }, border: { color: css("--axis") } },
+          y: { min: 0, max: 1, ticks: { color: text2, stepSize: 0.5, callback: v => pct(v) }, grid: { color: grid }, border: { display: false } }
+        }
+      }
+    });
+  });
+  document.getElementById("summaryTable").innerHTML =
+    `<tr><th>Commitment</th><th>Provider</th><th>Status</th><th class="num">7-day</th><th class="num">30-day</th><th class="num">Unused to date</th><th class="num">Projected unused to term end</th></tr>` +
+    summary.map(s => `<tr><td>${s.CommitmentDiscountId}</td><td>${s.ProviderName}</td><td>${pill(s.status)}</td><td class="num">${pct(+s.utilization_7d)}</td><td class="num">${pct(+s.utilization_30d)}</td><td class="num">${money(+s.unused_cost_to_date)}</td><td class="num">${s.projected_unused_cost_to_term_end ? money(+s.projected_unused_cost_to_term_end) : ""}</td></tr>`).join("");
+
+  // ---- pricing: horizontal bars, colored by provider (fixed slot order)
+  const p = prices.filter(r => r.shape_class === "gp-4x16").sort((a, b) => +a.monthly_cost_usd - +b.monthly_cost_usd);
+  const label = r => `${r.provider} · ${r.option}${+r.term_years ? ", " + r.term_years + "-yr" : ""}${r.payment_option !== "n/a" && r.payment_option.indexOf("Total") < 0 && r.payment_option !== "Monthly" ? ", " + r.payment_option : ""}`;
+  const present = [...new Set(p.map(r => r.provider))].sort((a, b) => Object.keys(PROVIDER_SLOT).indexOf(a) - Object.keys(PROVIDER_SLOT).indexOf(b));
+  document.getElementById("priceLegend").innerHTML = present.map(pv => `<span style="--c:${css(PROVIDER_SLOT[pv])}">${PROVIDER_NAME[pv]}</span>`).join("");
+  document.querySelector("#priceChart").parentElement.style.height = Math.max(260, p.length * 26 + 40) + "px";
+  new Chart(document.getElementById("priceChart"), {
+    type: "bar",
+    data: { labels: p.map(label), datasets: [{ data: p.map(r => +r.monthly_cost_usd),
+      backgroundColor: p.map(r => css(PROVIDER_SLOT[r.provider])), borderRadius: 4, borderSkipped: "start",
+      barPercentage: 0.75, categoryPercentage: 0.9 }] },
+    options: {
+      indexAxis: "y", responsive: true, maintainAspectRatio: false, animation: false,
+      plugins: { legend: { display: false },
+        tooltip: { callbacks: { label: it => {
+          const r = p[it.dataIndex];
+          return [`${money(+r.monthly_cost_usd)} per month`, `Rate ${(+r.hourly_rate_usd).toFixed(4)}/hr`,
+                  r.break_even_utilization ? `Break-even utilization ${pct(+r.break_even_utilization)}` : "No commitment"];
+        } } } },
+      scales: {
+        x: { beginAtZero: true, ticks: { color: text2, callback: v => money(v) }, grid: { color: grid }, border: { display: false } },
+        y: { ticks: { color: css("--text-primary"), font: { size: 12 } }, grid: { display: false }, border: { color: css("--axis") } }
+      }
+    }
+  });
+  document.getElementById("priceTable").innerHTML =
+    `<tr><th>Provider</th><th>Option</th><th class="num">Term</th><th>Payment</th><th class="num">$/hour</th><th class="num">Monthly cost</th><th class="num">Break-even</th></tr>` +
+    p.map(r => `<tr><td>${r.provider}</td><td>${r.option}</td><td class="num">${+r.term_years ? r.term_years + " yr" : ""}</td><td>${r.payment_option}</td><td class="num">${(+r.hourly_rate_usd).toFixed(4)}</td><td class="num">${money(+r.monthly_cost_usd)}</td><td class="num">${r.break_even_utilization ? pct(+r.break_even_utilization) : ""}</td></tr>`).join("");
+}
+main();
+</script>
+</body>
+</html>
