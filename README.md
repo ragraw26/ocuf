@@ -7,6 +7,23 @@ This is the first building block of the Open Commitment Utilization Framework (O
 - **Live dashboard:** https://ragraw26.github.io/ocuf/
 - **Cross-provider mapping** (each provider's commitment fields, FOCUS, and the OCUF measures): [docs/provider-mapping.md](docs/provider-mapping.md)
 
+## Federal commitment planner (prototype v0)
+
+`ocuf_planner.py` recommends a commitment mix for a U.S. federal buyer that stays inside stated budget and contract constraints, using the official prices in the weekly snapshot.
+
+Inputs (JSON): provider, instance, commitment type, appropriation type (`annual`, `multi-year`, `no-year`), years the funds remain available, base period of performance remaining, the longest term the contract vehicle permits (0, 1 or 3), expected and low-case steady usage, and the number of monthly tranches.
+
+Outputs (JSON and Markdown): recommended term, payment option and stagger; annual cost all on-demand, in year one and at steady state; the gap to a 3-year benchmark; unused-commitment risk; the constraints applied, each with the authority it rests on; and a separate list of points that **require counsel review**.
+
+```bash
+python ocuf_planner.py plan --scenario examples/planner_scenario.json \
+  --prices data/2026-11-30/prices_normalized.csv --out examples/output/planner_annual
+```
+
+Encoded constraints: no upfront payment (31 U.S.C. 3324(a)); annual funds limited to 12-month terms (41 U.S.C. 3902); multiple-year or no-year funds may match term to fund availability (GAO B-317636); term capped at the remaining base period of performance; vehicle limits; commitment sized to the low-case forecast. The planner is economic and operational analysis, **not legal advice**: whether a commitment is a severable service, and how a given appropriation may be used, must be confirmed by the agency's counsel or contracting officer.
+
+Sample outputs: [`examples/output/planner_annual.md`](examples/output/planner_annual.md), [`examples/output/planner_noyear.md`](examples/output/planner_noyear.md).
+
 ## Commitment utilization (v0.2)
 
 `ocuf_utilization.py` measures committed capacity against actual use, **on one definition for every provider**, from billing data in the open [FOCUS](https://focus.finops.org) format that AWS, Microsoft and Google Cloud all export.
