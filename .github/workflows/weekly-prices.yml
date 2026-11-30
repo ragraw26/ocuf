@@ -1,0 +1,46 @@
+name: Weekly cloud price snapshot
+
+# Pulls official list prices every Monday, reruns the comparison, and commits a
+# dated snapshot, building a public, timestamped price history.
+on:
+  schedule:
+    - cron: "17 14 * * 1"   # Mondays 14:17 UTC
+  workflow_dispatch: {}      # also runnable by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q tests
+
+      - name: Fetch prices
+        env:
+          GCP_API_KEY: ${{ secrets.GCP_API_KEY }}   # optional; Google Cloud is skipped without it
+        run: |
+          PROVIDERS=aws,azure,oci
+          if [ -n "$GCP_API_KEY" ]; then PROVIDERS=$PROVIDERS,gcp; fi
+          python ocuf_pricing.py fetch --providers "$PROVIDERS" --out prices_normalized.csv
+
+      - name: Compare and archive
+        run: |
+          python ocuf_pricing.py compare --prices prices_normalized.csv
+          D=$(date -u +%F)
+          mkdir -p data/$D
+          cp prices_normalized.csv comparison.csv sensitivity.csv data/$D/
+          cp prices_normalized.csv comparison.csv sensitivity.csv data/
+
+      - name: Commit snapshot
+        run: |
+          git config user.name "ocuf-bot"
+          git config user.email "ocuf-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Price snapshot $(date -u +%F)"
+          git push
