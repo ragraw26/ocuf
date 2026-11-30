@@ -54,6 +54,24 @@ class PriceRow:
     retrieved_at: str
 
 
+_SESSION = None
+
+
+def http():
+    """requests session that retries rate limits (429) and server errors with backoff."""
+    global _SESSION
+    if _SESSION is None:
+        import requests
+        from requests.adapters import HTTPAdapter
+        from urllib3.util.retry import Retry
+        _SESSION = requests.Session()
+        retry = Retry(total=6, backoff_factor=2, status_forcelist=[429, 500, 502, 503, 504],
+                      allowed_methods=["GET"], respect_retry_after_header=True)
+        _SESSION.mount("https://", HTTPAdapter(max_retries=retry))
+        _SESSION.headers["User-Agent"] = "ocuf-pricing (github.com/ragraw26/ocuf)"
+    return _SESSION
+
+
 def now_iso() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -216,17 +234,16 @@ def parse_aws_public_sp(data: dict, shape: dict, retrieved: str) -> list[PriceRo
 
 
 def fetch_aws_public(shapes: list[dict]) -> list[PriceRow]:
-    import requests
     retrieved = now_iso()
     loc = _aws_location_path()
     by_aws = {s["aws_instance"]: s for s in shapes}
-    r = requests.get(f"{AWS_PUBLIC}/ec2/USD/current/ec2-ondemand-without-sec-sel/{loc}/Linux/index.json", timeout=120)
+    r = http().get(f"{AWS_PUBLIC}/ec2/USD/current/ec2-ondemand-without-sec-sel/{loc}/Linux/index.json", timeout=120)
     r.raise_for_status()
     rows = parse_aws_public_ondemand(r.json(), by_aws, retrieved)
     for s in shapes:
         url = (f"{AWS_PUBLIC}/computesavingsplan/USD/current/compute-instance-savings-plan-ec2-calc/"
                f"{s['aws_instance']}/{loc}/Linux/NA/Shared/index.json")
-        r = requests.get(url, timeout=60)
+        r = http().get(url, timeout=60)
         if r.status_code != 200:
             print(f"aws: no Savings Plans file for {s['aws_instance']} ({r.status_code})", file=sys.stderr)
             continue
@@ -267,7 +284,6 @@ def parse_azure_items(items: list[dict], shape: dict, retrieved: str) -> list[Pr
 
 
 def fetch_azure(shapes: list[dict]) -> list[PriceRow]:
-    import requests
     retrieved = now_iso()
     rows: list[PriceRow] = []
     for s in shapes:
@@ -277,7 +293,7 @@ def fetch_azure(shapes: list[dict]) -> list[PriceRow]:
         params = {"api-version": "2023-01-01-preview", "$filter": flt}
         items = []
         while url:
-            r = requests.get(url, params=params, timeout=60)
+            r = http().get(url, params=params, timeout=60)
             r.raise_for_status()
             data = r.json()
             items += data.get("Items", [])
@@ -338,7 +354,6 @@ def gcp_rows_from_rates(rates: dict, shape: dict, retrieved: str) -> list[PriceR
 
 
 def fetch_gcp(shapes: list[dict]) -> list[PriceRow]:
-    import requests
     key = os.environ.get("GCP_API_KEY")
     if not key:
         raise RuntimeError("set GCP_API_KEY (free Cloud Billing API key) to fetch Google Cloud prices")
@@ -348,7 +363,7 @@ def fetch_gcp(shapes: list[dict]) -> list[PriceRow]:
         params = {"key": key, "currencyCode": "USD", "pageSize": 5000}
         if token:
             params["pageToken"] = token
-        r = requests.get(GCP_API, params=params, timeout=120)
+        r = http().get(GCP_API, params=params, timeout=120)
         r.raise_for_status()
         data = r.json()
         skus += data.get("skus", [])
@@ -405,9 +420,8 @@ def oci_rows_from_rates(rates: dict, shape: dict, retrieved: str) -> list[PriceR
 
 
 def fetch_oci(shapes: list[dict]) -> list[PriceRow]:
-    import requests
     retrieved = now_iso()
-    r = requests.get(OCI_API, params={"currencyCode": "USD"}, timeout=120)
+    r = http().get(OCI_API, params={"currencyCode": "USD"}, timeout=120)
     r.raise_for_status()
     items = r.json().get("items", [])
     rows = []
@@ -501,6 +515,29 @@ def write_csv(path: str, rows: list[dict]) -> None:
     print(f"wrote {len(rows)} rows -> {path}")
 
 
+def carry_forward(snapshot_dir: str, failed: list[str]) -> list[dict]:
+    """For each failed provider, return its rows from the newest dated snapshot that has them."""
+    import glob
+    names = {"aws": "AWS", "azure": "Azure", "gcp": "GCP", "oci": "OCI"}
+    files = sorted(glob.glob(os.path.join(snapshot_dir, "*", "prices_normalized.csv")), reverse=True)
+    files.append(os.path.join(snapshot_dir, "prices_normalized.csv"))
+    out = []
+    for p in failed:
+        prov = names.get(p, p)
+        for path in files:
+            if not os.path.exists(path):
+                continue
+            with open(path, newline="") as fh:
+                rows = [r for r in csv.DictReader(fh) if r["provider"] == prov]
+            if rows:
+                print(f"{p}: carried forward {len(rows)} rows from {path} "
+                      f"(retrieved {rows[0]['retrieved_at']})", file=sys.stderr)
+                out += rows
+                break
+        else:
+            print(f"{p}: no earlier snapshot to carry forward", file=sys.stderr)
+    return out
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -508,6 +545,8 @@ def main(argv=None) -> None:
     f.add_argument("--providers", default="aws,azure,gcp,oci")
     f.add_argument("--shapes", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "shapes.csv"))
     f.add_argument("--out", default="prices_normalized.csv")
+    f.add_argument("--carry-forward", help="snapshot directory (e.g. data/): if a provider fails, reuse its most "
+                   "recent good rows from dated snapshots, keeping their original retrieved_at")
     f.add_argument("--aws-source", choices=["public", "api"], default="public",
                    help="public: AWS's public price files, no login, on-demand + Savings Plans. "
                         "api: AWS Price List and Savings Plans APIs (needs credentials), adds Reserved Instances")
@@ -526,6 +565,7 @@ def main(argv=None) -> None:
         fetchers = {"aws": fetch_aws_public if a.aws_source == "public" else fetch_aws,
                     "azure": fetch_azure, "gcp": fetch_gcp, "oci": fetch_oci}
         rows: list[PriceRow] = []
+        failed: list[str] = []
         for p in a.providers.split(","):
             p = p.strip()
             t = time.time()
@@ -535,7 +575,12 @@ def main(argv=None) -> None:
                 rows += got
             except Exception as e:  # keep going so one provider does not block the others
                 print(f"{p}: FAILED ({e})", file=sys.stderr)
-        write_csv(a.out, [asdict(r) for r in rows])
+                failed.append(p)
+        out_rows = [asdict(r) for r in rows]
+        if failed and a.carry_forward:
+            out_rows += carry_forward(a.carry_forward, failed)
+        write_csv(a.out, out_rows)
+        rows = out_rows
         if not rows:
             sys.exit(1)
     else:
