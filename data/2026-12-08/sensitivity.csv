@@ -1,0 +1,1711 @@
+shape_class,usage_vs_commitment,provider,option,term_years,payment_option,monthly_cost_usd
+gp-4x16,0.1,AWS,On-demand,0,n/a,147.17
+gp-16x64,0.1,AWS,On-demand,0,n/a,588.67
+mo-4x32,0.1,AWS,On-demand,0,n/a,193.16
+gp-8x32,0.1,AWS,On-demand,0,n/a,294.34
+mo-8x64,0.1,AWS,On-demand,0,n/a,386.32
+gp-2x8,0.1,AWS,On-demand,0,n/a,73.58
+gp-2x8,0.1,AWS,Compute Savings Plan,1,No Upfront,540.64
+gp-2x8,0.1,AWS,Compute Savings Plan,3,All Upfront,338.65
+gp-2x8,0.1,AWS,Compute Savings Plan,1,Partial Upfront,514.87
+gp-2x8,0.1,AWS,Compute Savings Plan,3,Partial Upfront,345.51
+gp-2x8,0.1,AWS,Compute Savings Plan,3,No Upfront,373.18
+gp-2x8,0.1,AWS,Compute Savings Plan,1,All Upfront,504.58
+gp-2x8,0.1,AWS,EC2 Instance Savings Plan,1,Partial Upfront,463.55
+gp-2x8,0.1,AWS,EC2 Instance Savings Plan,1,No Upfront,486.76
+gp-2x8,0.1,AWS,EC2 Instance Savings Plan,1,All Upfront,454.28
+gp-2x8,0.1,AWS,EC2 Instance Savings Plan,3,Partial Upfront,309.08
+gp-2x8,0.1,AWS,EC2 Instance Savings Plan,3,No Upfront,333.76
+gp-2x8,0.1,AWS,EC2 Instance Savings Plan,3,All Upfront,290.54
+gp-4x16,0.1,AWS,Compute Savings Plan,1,Partial Upfront,1029.74
+gp-4x16,0.1,AWS,Compute Savings Plan,3,All Upfront,677.22
+gp-4x16,0.1,AWS,Compute Savings Plan,1,No Upfront,1081.2
+gp-4x16,0.1,AWS,Compute Savings Plan,3,Partial Upfront,691.09
+gp-4x16,0.1,AWS,Compute Savings Plan,1,All Upfront,1009.15
+gp-4x16,0.1,AWS,Compute Savings Plan,3,No Upfront,746.35
+gp-4x16,0.1,AWS,EC2 Instance Savings Plan,3,Partial Upfront,618.09
+gp-4x16,0.1,AWS,EC2 Instance Savings Plan,1,No Upfront,973.53
+gp-4x16,0.1,AWS,EC2 Instance Savings Plan,1,Partial Upfront,927.17
+gp-4x16,0.1,AWS,EC2 Instance Savings Plan,1,All Upfront,908.63
+gp-4x16,0.1,AWS,EC2 Instance Savings Plan,3,No Upfront,667.59
+gp-4x16,0.1,AWS,EC2 Instance Savings Plan,3,All Upfront,581.01
+gp-8x32,0.1,AWS,Compute Savings Plan,3,All Upfront,1354.51
+gp-8x32,0.1,AWS,Compute Savings Plan,1,Partial Upfront,2059.48
+gp-8x32,0.1,AWS,Compute Savings Plan,1,No Upfront,2162.41
+gp-8x32,0.1,AWS,Compute Savings Plan,3,Partial Upfront,1382.11
+gp-8x32,0.1,AWS,Compute Savings Plan,1,All Upfront,2018.3
+gp-8x32,0.1,AWS,Compute Savings Plan,3,No Upfront,1492.7
+gp-8x32,0.1,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1236.18
+gp-8x32,0.1,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1854.35
+gp-8x32,0.1,AWS,EC2 Instance Savings Plan,1,All Upfront,1817.26
+gp-8x32,0.1,AWS,EC2 Instance Savings Plan,1,No Upfront,1947.06
+gp-8x32,0.1,AWS,EC2 Instance Savings Plan,3,All Upfront,1162.01
+gp-8x32,0.1,AWS,EC2 Instance Savings Plan,3,No Upfront,1335.1
+gp-16x64,0.1,AWS,Compute Savings Plan,1,No Upfront,4324.89
+gp-16x64,0.1,AWS,Compute Savings Plan,1,Partial Upfront,4118.95
+gp-16x64,0.1,AWS,Compute Savings Plan,3,All Upfront,2709.03
+gp-16x64,0.1,AWS,Compute Savings Plan,3,No Upfront,2985.41
+gp-16x64,0.1,AWS,Compute Savings Plan,1,All Upfront,4036.54
+gp-16x64,0.1,AWS,Compute Savings Plan,3,Partial Upfront,2764.29
+gp-16x64,0.1,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3708.62
+gp-16x64,0.1,AWS,EC2 Instance Savings Plan,1,All Upfront,3634.45
+gp-16x64,0.1,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2472.44
+gp-16x64,0.1,AWS,EC2 Instance Savings Plan,3,No Upfront,2670.19
+gp-16x64,0.1,AWS,EC2 Instance Savings Plan,1,No Upfront,3894.04
+gp-16x64,0.1,AWS,EC2 Instance Savings Plan,3,All Upfront,2324.1
+mo-4x32,0.1,AWS,Compute Savings Plan,1,Partial Upfront,1332.76
+mo-4x32,0.1,AWS,Compute Savings Plan,1,No Upfront,1399.41
+mo-4x32,0.1,AWS,Compute Savings Plan,3,All Upfront,914.33
+mo-4x32,0.1,AWS,Compute Savings Plan,3,Partial Upfront,932.94
+mo-4x32,0.1,AWS,Compute Savings Plan,1,All Upfront,1306.12
+mo-4x32,0.1,AWS,Compute Savings Plan,3,No Upfront,1007.62
+mo-4x32,0.1,AWS,EC2 Instance Savings Plan,1,No Upfront,1277.72
+mo-4x32,0.1,AWS,EC2 Instance Savings Plan,3,Partial Upfront,811.25
+mo-4x32,0.1,AWS,EC2 Instance Savings Plan,1,All Upfront,1192.53
+mo-4x32,0.1,AWS,EC2 Instance Savings Plan,3,No Upfront,876.15
+mo-4x32,0.1,AWS,EC2 Instance Savings Plan,3,All Upfront,762.56
+mo-4x32,0.1,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1216.91
+mo-8x64,0.1,AWS,Compute Savings Plan,1,No Upfront,2798.89
+mo-8x64,0.1,AWS,Compute Savings Plan,1,Partial Upfront,2665.59
+mo-8x64,0.1,AWS,Compute Savings Plan,1,All Upfront,2612.3
+mo-8x64,0.1,AWS,Compute Savings Plan,3,All Upfront,1828.58
+mo-8x64,0.1,AWS,Compute Savings Plan,3,Partial Upfront,1865.88
+mo-8x64,0.1,AWS,Compute Savings Plan,3,No Upfront,2015.17
+mo-8x64,0.1,AWS,EC2 Instance Savings Plan,3,No Upfront,1752.37
+mo-8x64,0.1,AWS,EC2 Instance Savings Plan,3,All Upfront,1525.19
+mo-8x64,0.1,AWS,EC2 Instance Savings Plan,1,No Upfront,2555.51
+mo-8x64,0.1,AWS,EC2 Instance Savings Plan,1,All Upfront,2385.13
+mo-8x64,0.1,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2433.82
+mo-8x64,0.1,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1622.5
+gp-2x8,0.1,Azure,Pay-as-you-go,0,n/a,70.08
+gp-2x8,0.1,Azure,Savings plan,3,Monthly,322.51
+gp-2x8,0.1,Azure,Savings plan,1,Monthly,480.61
+gp-2x8,0.1,Azure,Reservation,1,"Total for term, shown hourly",432.5
+gp-2x8,0.1,Azure,Reservation,3,"Total for term, shown hourly",276.95
+gp-4x16,0.1,Azure,Pay-as-you-go,0,n/a,140.16
+gp-4x16,0.1,Azure,Savings plan,3,Monthly,645.02
+gp-4x16,0.1,Azure,Savings plan,1,Monthly,961.22
+gp-4x16,0.1,Azure,Reservation,1,"Total for term, shown hourly",865.0
+gp-4x16,0.1,Azure,Reservation,3,"Total for term, shown hourly",553.61
+gp-8x32,0.1,Azure,Pay-as-you-go,0,n/a,280.32
+gp-8x32,0.1,Azure,Savings plan,3,Monthly,1290.03
+gp-8x32,0.1,Azure,Savings plan,1,Monthly,1922.43
+gp-8x32,0.1,Azure,Reservation,1,"Total for term, shown hourly",1729.17
+gp-8x32,0.1,Azure,Reservation,3,"Total for term, shown hourly",1107.22
+gp-16x64,0.1,Azure,Pay-as-you-go,0,n/a,560.64
+gp-16x64,0.1,Azure,Savings plan,3,Monthly,2580.07
+gp-16x64,0.1,Azure,Savings plan,1,Monthly,3844.87
+gp-16x64,0.1,Azure,Reservation,1,"Total for term, shown hourly",3459.16
+gp-16x64,0.1,Azure,Reservation,3,"Total for term, shown hourly",2214.45
+mo-4x32,0.1,Azure,Pay-as-you-go,0,n/a,183.96
+mo-4x32,0.1,Azure,Savings plan,3,Monthly,870.68
+mo-4x32,0.1,Azure,Savings plan,1,Monthly,1243.94
+mo-4x32,0.1,Azure,Reservation,1,"Total for term, shown hourly",1085.0
+mo-4x32,0.1,Azure,Reservation,3,"Total for term, shown hourly",726.66
+mo-8x64,0.1,Azure,Pay-as-you-go,0,n/a,367.92
+mo-8x64,0.1,Azure,Savings plan,3,Monthly,1741.37
+mo-8x64,0.1,Azure,Savings plan,1,Monthly,2487.88
+mo-8x64,0.1,Azure,Reservation,1,"Total for term, shown hourly",2170.83
+mo-8x64,0.1,Azure,Reservation,3,"Total for term, shown hourly",1453.34
+gp-2x8,0.1,OCI,Pay-as-you-go,0,n/a,33.58
+gp-4x16,0.1,OCI,Pay-as-you-go,0,n/a,67.16
+gp-8x32,0.1,OCI,Pay-as-you-go,0,n/a,134.32
+gp-16x64,0.1,OCI,Pay-as-you-go,0,n/a,268.64
+mo-4x32,0.1,OCI,Pay-as-you-go,0,n/a,90.52
+mo-8x64,0.1,OCI,Pay-as-you-go,0,n/a,181.04
+gp-4x16,0.2,AWS,On-demand,0,n/a,294.34
+gp-16x64,0.2,AWS,On-demand,0,n/a,1177.34
+mo-4x32,0.2,AWS,On-demand,0,n/a,386.32
+gp-8x32,0.2,AWS,On-demand,0,n/a,588.67
+mo-8x64,0.2,AWS,On-demand,0,n/a,772.63
+gp-2x8,0.2,AWS,On-demand,0,n/a,147.17
+gp-2x8,0.2,AWS,Compute Savings Plan,1,No Upfront,540.64
+gp-2x8,0.2,AWS,Compute Savings Plan,3,All Upfront,338.65
+gp-2x8,0.2,AWS,Compute Savings Plan,1,Partial Upfront,514.87
+gp-2x8,0.2,AWS,Compute Savings Plan,3,Partial Upfront,345.51
+gp-2x8,0.2,AWS,Compute Savings Plan,3,No Upfront,373.18
+gp-2x8,0.2,AWS,Compute Savings Plan,1,All Upfront,504.58
+gp-2x8,0.2,AWS,EC2 Instance Savings Plan,1,Partial Upfront,463.55
+gp-2x8,0.2,AWS,EC2 Instance Savings Plan,1,No Upfront,486.76
+gp-2x8,0.2,AWS,EC2 Instance Savings Plan,1,All Upfront,454.28
+gp-2x8,0.2,AWS,EC2 Instance Savings Plan,3,Partial Upfront,309.08
+gp-2x8,0.2,AWS,EC2 Instance Savings Plan,3,No Upfront,333.76
+gp-2x8,0.2,AWS,EC2 Instance Savings Plan,3,All Upfront,290.54
+gp-4x16,0.2,AWS,Compute Savings Plan,1,Partial Upfront,1029.74
+gp-4x16,0.2,AWS,Compute Savings Plan,3,All Upfront,677.22
+gp-4x16,0.2,AWS,Compute Savings Plan,1,No Upfront,1081.2
+gp-4x16,0.2,AWS,Compute Savings Plan,3,Partial Upfront,691.09
+gp-4x16,0.2,AWS,Compute Savings Plan,1,All Upfront,1009.15
+gp-4x16,0.2,AWS,Compute Savings Plan,3,No Upfront,746.35
+gp-4x16,0.2,AWS,EC2 Instance Savings Plan,3,Partial Upfront,618.09
+gp-4x16,0.2,AWS,EC2 Instance Savings Plan,1,No Upfront,973.53
+gp-4x16,0.2,AWS,EC2 Instance Savings Plan,1,Partial Upfront,927.17
+gp-4x16,0.2,AWS,EC2 Instance Savings Plan,1,All Upfront,908.63
+gp-4x16,0.2,AWS,EC2 Instance Savings Plan,3,No Upfront,667.59
+gp-4x16,0.2,AWS,EC2 Instance Savings Plan,3,All Upfront,581.01
+gp-8x32,0.2,AWS,Compute Savings Plan,3,All Upfront,1354.51
+gp-8x32,0.2,AWS,Compute Savings Plan,1,Partial Upfront,2059.48
+gp-8x32,0.2,AWS,Compute Savings Plan,1,No Upfront,2162.41
+gp-8x32,0.2,AWS,Compute Savings Plan,3,Partial Upfront,1382.11
+gp-8x32,0.2,AWS,Compute Savings Plan,1,All Upfront,2018.3
+gp-8x32,0.2,AWS,Compute Savings Plan,3,No Upfront,1492.7
+gp-8x32,0.2,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1236.18
+gp-8x32,0.2,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1854.35
+gp-8x32,0.2,AWS,EC2 Instance Savings Plan,1,All Upfront,1817.26
+gp-8x32,0.2,AWS,EC2 Instance Savings Plan,1,No Upfront,1947.06
+gp-8x32,0.2,AWS,EC2 Instance Savings Plan,3,All Upfront,1162.01
+gp-8x32,0.2,AWS,EC2 Instance Savings Plan,3,No Upfront,1335.1
+gp-16x64,0.2,AWS,Compute Savings Plan,1,No Upfront,4324.89
+gp-16x64,0.2,AWS,Compute Savings Plan,1,Partial Upfront,4118.95
+gp-16x64,0.2,AWS,Compute Savings Plan,3,All Upfront,2709.03
+gp-16x64,0.2,AWS,Compute Savings Plan,3,No Upfront,2985.41
+gp-16x64,0.2,AWS,Compute Savings Plan,1,All Upfront,4036.54
+gp-16x64,0.2,AWS,Compute Savings Plan,3,Partial Upfront,2764.29
+gp-16x64,0.2,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3708.62
+gp-16x64,0.2,AWS,EC2 Instance Savings Plan,1,All Upfront,3634.45
+gp-16x64,0.2,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2472.44
+gp-16x64,0.2,AWS,EC2 Instance Savings Plan,3,No Upfront,2670.19
+gp-16x64,0.2,AWS,EC2 Instance Savings Plan,1,No Upfront,3894.04
+gp-16x64,0.2,AWS,EC2 Instance Savings Plan,3,All Upfront,2324.1
+mo-4x32,0.2,AWS,Compute Savings Plan,1,Partial Upfront,1332.76
+mo-4x32,0.2,AWS,Compute Savings Plan,1,No Upfront,1399.41
+mo-4x32,0.2,AWS,Compute Savings Plan,3,All Upfront,914.33
+mo-4x32,0.2,AWS,Compute Savings Plan,3,Partial Upfront,932.94
+mo-4x32,0.2,AWS,Compute Savings Plan,1,All Upfront,1306.12
+mo-4x32,0.2,AWS,Compute Savings Plan,3,No Upfront,1007.62
+mo-4x32,0.2,AWS,EC2 Instance Savings Plan,1,No Upfront,1277.72
+mo-4x32,0.2,AWS,EC2 Instance Savings Plan,3,Partial Upfront,811.25
+mo-4x32,0.2,AWS,EC2 Instance Savings Plan,1,All Upfront,1192.53
+mo-4x32,0.2,AWS,EC2 Instance Savings Plan,3,No Upfront,876.15
+mo-4x32,0.2,AWS,EC2 Instance Savings Plan,3,All Upfront,762.56
+mo-4x32,0.2,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1216.91
+mo-8x64,0.2,AWS,Compute Savings Plan,1,No Upfront,2798.89
+mo-8x64,0.2,AWS,Compute Savings Plan,1,Partial Upfront,2665.59
+mo-8x64,0.2,AWS,Compute Savings Plan,1,All Upfront,2612.3
+mo-8x64,0.2,AWS,Compute Savings Plan,3,All Upfront,1828.58
+mo-8x64,0.2,AWS,Compute Savings Plan,3,Partial Upfront,1865.88
+mo-8x64,0.2,AWS,Compute Savings Plan,3,No Upfront,2015.17
+mo-8x64,0.2,AWS,EC2 Instance Savings Plan,3,No Upfront,1752.37
+mo-8x64,0.2,AWS,EC2 Instance Savings Plan,3,All Upfront,1525.19
+mo-8x64,0.2,AWS,EC2 Instance Savings Plan,1,No Upfront,2555.51
+mo-8x64,0.2,AWS,EC2 Instance Savings Plan,1,All Upfront,2385.13
+mo-8x64,0.2,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2433.82
+mo-8x64,0.2,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1622.5
+gp-2x8,0.2,Azure,Pay-as-you-go,0,n/a,140.16
+gp-2x8,0.2,Azure,Savings plan,3,Monthly,322.51
+gp-2x8,0.2,Azure,Savings plan,1,Monthly,480.61
+gp-2x8,0.2,Azure,Reservation,1,"Total for term, shown hourly",432.5
+gp-2x8,0.2,Azure,Reservation,3,"Total for term, shown hourly",276.95
+gp-4x16,0.2,Azure,Pay-as-you-go,0,n/a,280.32
+gp-4x16,0.2,Azure,Savings plan,3,Monthly,645.02
+gp-4x16,0.2,Azure,Savings plan,1,Monthly,961.22
+gp-4x16,0.2,Azure,Reservation,1,"Total for term, shown hourly",865.0
+gp-4x16,0.2,Azure,Reservation,3,"Total for term, shown hourly",553.61
+gp-8x32,0.2,Azure,Pay-as-you-go,0,n/a,560.64
+gp-8x32,0.2,Azure,Savings plan,3,Monthly,1290.03
+gp-8x32,0.2,Azure,Savings plan,1,Monthly,1922.43
+gp-8x32,0.2,Azure,Reservation,1,"Total for term, shown hourly",1729.17
+gp-8x32,0.2,Azure,Reservation,3,"Total for term, shown hourly",1107.22
+gp-16x64,0.2,Azure,Pay-as-you-go,0,n/a,1121.28
+gp-16x64,0.2,Azure,Savings plan,3,Monthly,2580.07
+gp-16x64,0.2,Azure,Savings plan,1,Monthly,3844.87
+gp-16x64,0.2,Azure,Reservation,1,"Total for term, shown hourly",3459.16
+gp-16x64,0.2,Azure,Reservation,3,"Total for term, shown hourly",2214.45
+mo-4x32,0.2,Azure,Pay-as-you-go,0,n/a,367.92
+mo-4x32,0.2,Azure,Savings plan,3,Monthly,870.68
+mo-4x32,0.2,Azure,Savings plan,1,Monthly,1243.94
+mo-4x32,0.2,Azure,Reservation,1,"Total for term, shown hourly",1085.0
+mo-4x32,0.2,Azure,Reservation,3,"Total for term, shown hourly",726.66
+mo-8x64,0.2,Azure,Pay-as-you-go,0,n/a,735.84
+mo-8x64,0.2,Azure,Savings plan,3,Monthly,1741.37
+mo-8x64,0.2,Azure,Savings plan,1,Monthly,2487.88
+mo-8x64,0.2,Azure,Reservation,1,"Total for term, shown hourly",2170.83
+mo-8x64,0.2,Azure,Reservation,3,"Total for term, shown hourly",1453.34
+gp-2x8,0.2,OCI,Pay-as-you-go,0,n/a,67.16
+gp-4x16,0.2,OCI,Pay-as-you-go,0,n/a,134.32
+gp-8x32,0.2,OCI,Pay-as-you-go,0,n/a,268.64
+gp-16x64,0.2,OCI,Pay-as-you-go,0,n/a,537.28
+mo-4x32,0.2,OCI,Pay-as-you-go,0,n/a,181.04
+mo-8x64,0.2,OCI,Pay-as-you-go,0,n/a,362.08
+gp-4x16,0.3,AWS,On-demand,0,n/a,441.5
+gp-16x64,0.3,AWS,On-demand,0,n/a,1766.02
+mo-4x32,0.3,AWS,On-demand,0,n/a,579.47
+gp-8x32,0.3,AWS,On-demand,0,n/a,883.01
+mo-8x64,0.3,AWS,On-demand,0,n/a,1158.95
+gp-2x8,0.3,AWS,On-demand,0,n/a,220.75
+gp-2x8,0.3,AWS,Compute Savings Plan,1,No Upfront,540.64
+gp-2x8,0.3,AWS,Compute Savings Plan,3,All Upfront,338.65
+gp-2x8,0.3,AWS,Compute Savings Plan,1,Partial Upfront,514.87
+gp-2x8,0.3,AWS,Compute Savings Plan,3,Partial Upfront,345.51
+gp-2x8,0.3,AWS,Compute Savings Plan,3,No Upfront,373.18
+gp-2x8,0.3,AWS,Compute Savings Plan,1,All Upfront,504.58
+gp-2x8,0.3,AWS,EC2 Instance Savings Plan,1,Partial Upfront,463.55
+gp-2x8,0.3,AWS,EC2 Instance Savings Plan,1,No Upfront,486.76
+gp-2x8,0.3,AWS,EC2 Instance Savings Plan,1,All Upfront,454.28
+gp-2x8,0.3,AWS,EC2 Instance Savings Plan,3,Partial Upfront,309.08
+gp-2x8,0.3,AWS,EC2 Instance Savings Plan,3,No Upfront,333.76
+gp-2x8,0.3,AWS,EC2 Instance Savings Plan,3,All Upfront,290.54
+gp-4x16,0.3,AWS,Compute Savings Plan,1,Partial Upfront,1029.74
+gp-4x16,0.3,AWS,Compute Savings Plan,3,All Upfront,677.22
+gp-4x16,0.3,AWS,Compute Savings Plan,1,No Upfront,1081.2
+gp-4x16,0.3,AWS,Compute Savings Plan,3,Partial Upfront,691.09
+gp-4x16,0.3,AWS,Compute Savings Plan,1,All Upfront,1009.15
+gp-4x16,0.3,AWS,Compute Savings Plan,3,No Upfront,746.35
+gp-4x16,0.3,AWS,EC2 Instance Savings Plan,3,Partial Upfront,618.09
+gp-4x16,0.3,AWS,EC2 Instance Savings Plan,1,No Upfront,973.53
+gp-4x16,0.3,AWS,EC2 Instance Savings Plan,1,Partial Upfront,927.17
+gp-4x16,0.3,AWS,EC2 Instance Savings Plan,1,All Upfront,908.63
+gp-4x16,0.3,AWS,EC2 Instance Savings Plan,3,No Upfront,667.59
+gp-4x16,0.3,AWS,EC2 Instance Savings Plan,3,All Upfront,581.01
+gp-8x32,0.3,AWS,Compute Savings Plan,3,All Upfront,1354.51
+gp-8x32,0.3,AWS,Compute Savings Plan,1,Partial Upfront,2059.48
+gp-8x32,0.3,AWS,Compute Savings Plan,1,No Upfront,2162.41
+gp-8x32,0.3,AWS,Compute Savings Plan,3,Partial Upfront,1382.11
+gp-8x32,0.3,AWS,Compute Savings Plan,1,All Upfront,2018.3
+gp-8x32,0.3,AWS,Compute Savings Plan,3,No Upfront,1492.7
+gp-8x32,0.3,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1236.18
+gp-8x32,0.3,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1854.35
+gp-8x32,0.3,AWS,EC2 Instance Savings Plan,1,All Upfront,1817.26
+gp-8x32,0.3,AWS,EC2 Instance Savings Plan,1,No Upfront,1947.06
+gp-8x32,0.3,AWS,EC2 Instance Savings Plan,3,All Upfront,1162.01
+gp-8x32,0.3,AWS,EC2 Instance Savings Plan,3,No Upfront,1335.1
+gp-16x64,0.3,AWS,Compute Savings Plan,1,No Upfront,4324.89
+gp-16x64,0.3,AWS,Compute Savings Plan,1,Partial Upfront,4118.95
+gp-16x64,0.3,AWS,Compute Savings Plan,3,All Upfront,2709.03
+gp-16x64,0.3,AWS,Compute Savings Plan,3,No Upfront,2985.41
+gp-16x64,0.3,AWS,Compute Savings Plan,1,All Upfront,4036.54
+gp-16x64,0.3,AWS,Compute Savings Plan,3,Partial Upfront,2764.29
+gp-16x64,0.3,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3708.62
+gp-16x64,0.3,AWS,EC2 Instance Savings Plan,1,All Upfront,3634.45
+gp-16x64,0.3,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2472.44
+gp-16x64,0.3,AWS,EC2 Instance Savings Plan,3,No Upfront,2670.19
+gp-16x64,0.3,AWS,EC2 Instance Savings Plan,1,No Upfront,3894.04
+gp-16x64,0.3,AWS,EC2 Instance Savings Plan,3,All Upfront,2324.1
+mo-4x32,0.3,AWS,Compute Savings Plan,1,Partial Upfront,1332.76
+mo-4x32,0.3,AWS,Compute Savings Plan,1,No Upfront,1399.41
+mo-4x32,0.3,AWS,Compute Savings Plan,3,All Upfront,914.33
+mo-4x32,0.3,AWS,Compute Savings Plan,3,Partial Upfront,932.94
+mo-4x32,0.3,AWS,Compute Savings Plan,1,All Upfront,1306.12
+mo-4x32,0.3,AWS,Compute Savings Plan,3,No Upfront,1007.62
+mo-4x32,0.3,AWS,EC2 Instance Savings Plan,1,No Upfront,1277.72
+mo-4x32,0.3,AWS,EC2 Instance Savings Plan,3,Partial Upfront,811.25
+mo-4x32,0.3,AWS,EC2 Instance Savings Plan,1,All Upfront,1192.53
+mo-4x32,0.3,AWS,EC2 Instance Savings Plan,3,No Upfront,876.15
+mo-4x32,0.3,AWS,EC2 Instance Savings Plan,3,All Upfront,762.56
+mo-4x32,0.3,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1216.91
+mo-8x64,0.3,AWS,Compute Savings Plan,1,No Upfront,2798.89
+mo-8x64,0.3,AWS,Compute Savings Plan,1,Partial Upfront,2665.59
+mo-8x64,0.3,AWS,Compute Savings Plan,1,All Upfront,2612.3
+mo-8x64,0.3,AWS,Compute Savings Plan,3,All Upfront,1828.58
+mo-8x64,0.3,AWS,Compute Savings Plan,3,Partial Upfront,1865.88
+mo-8x64,0.3,AWS,Compute Savings Plan,3,No Upfront,2015.17
+mo-8x64,0.3,AWS,EC2 Instance Savings Plan,3,No Upfront,1752.37
+mo-8x64,0.3,AWS,EC2 Instance Savings Plan,3,All Upfront,1525.19
+mo-8x64,0.3,AWS,EC2 Instance Savings Plan,1,No Upfront,2555.51
+mo-8x64,0.3,AWS,EC2 Instance Savings Plan,1,All Upfront,2385.13
+mo-8x64,0.3,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2433.82
+mo-8x64,0.3,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1622.5
+gp-2x8,0.3,Azure,Pay-as-you-go,0,n/a,210.24
+gp-2x8,0.3,Azure,Savings plan,3,Monthly,322.51
+gp-2x8,0.3,Azure,Savings plan,1,Monthly,480.61
+gp-2x8,0.3,Azure,Reservation,1,"Total for term, shown hourly",432.5
+gp-2x8,0.3,Azure,Reservation,3,"Total for term, shown hourly",276.95
+gp-4x16,0.3,Azure,Pay-as-you-go,0,n/a,420.48
+gp-4x16,0.3,Azure,Savings plan,3,Monthly,645.02
+gp-4x16,0.3,Azure,Savings plan,1,Monthly,961.22
+gp-4x16,0.3,Azure,Reservation,1,"Total for term, shown hourly",865.0
+gp-4x16,0.3,Azure,Reservation,3,"Total for term, shown hourly",553.61
+gp-8x32,0.3,Azure,Pay-as-you-go,0,n/a,840.96
+gp-8x32,0.3,Azure,Savings plan,3,Monthly,1290.03
+gp-8x32,0.3,Azure,Savings plan,1,Monthly,1922.43
+gp-8x32,0.3,Azure,Reservation,1,"Total for term, shown hourly",1729.17
+gp-8x32,0.3,Azure,Reservation,3,"Total for term, shown hourly",1107.22
+gp-16x64,0.3,Azure,Pay-as-you-go,0,n/a,1681.92
+gp-16x64,0.3,Azure,Savings plan,3,Monthly,2580.07
+gp-16x64,0.3,Azure,Savings plan,1,Monthly,3844.87
+gp-16x64,0.3,Azure,Reservation,1,"Total for term, shown hourly",3459.16
+gp-16x64,0.3,Azure,Reservation,3,"Total for term, shown hourly",2214.45
+mo-4x32,0.3,Azure,Pay-as-you-go,0,n/a,551.88
+mo-4x32,0.3,Azure,Savings plan,3,Monthly,870.68
+mo-4x32,0.3,Azure,Savings plan,1,Monthly,1243.94
+mo-4x32,0.3,Azure,Reservation,1,"Total for term, shown hourly",1085.0
+mo-4x32,0.3,Azure,Reservation,3,"Total for term, shown hourly",726.66
+mo-8x64,0.3,Azure,Pay-as-you-go,0,n/a,1103.76
+mo-8x64,0.3,Azure,Savings plan,3,Monthly,1741.37
+mo-8x64,0.3,Azure,Savings plan,1,Monthly,2487.88
+mo-8x64,0.3,Azure,Reservation,1,"Total for term, shown hourly",2170.83
+mo-8x64,0.3,Azure,Reservation,3,"Total for term, shown hourly",1453.34
+gp-2x8,0.3,OCI,Pay-as-you-go,0,n/a,100.74
+gp-4x16,0.3,OCI,Pay-as-you-go,0,n/a,201.48
+gp-8x32,0.3,OCI,Pay-as-you-go,0,n/a,402.96
+gp-16x64,0.3,OCI,Pay-as-you-go,0,n/a,805.92
+mo-4x32,0.3,OCI,Pay-as-you-go,0,n/a,271.56
+mo-8x64,0.3,OCI,Pay-as-you-go,0,n/a,543.12
+gp-4x16,0.4,AWS,On-demand,0,n/a,588.67
+gp-16x64,0.4,AWS,On-demand,0,n/a,2354.69
+mo-4x32,0.4,AWS,On-demand,0,n/a,772.63
+gp-8x32,0.4,AWS,On-demand,0,n/a,1177.34
+mo-8x64,0.4,AWS,On-demand,0,n/a,1545.26
+gp-2x8,0.4,AWS,On-demand,0,n/a,294.34
+gp-2x8,0.4,AWS,Compute Savings Plan,1,No Upfront,540.64
+gp-2x8,0.4,AWS,Compute Savings Plan,3,All Upfront,338.65
+gp-2x8,0.4,AWS,Compute Savings Plan,1,Partial Upfront,514.87
+gp-2x8,0.4,AWS,Compute Savings Plan,3,Partial Upfront,345.51
+gp-2x8,0.4,AWS,Compute Savings Plan,3,No Upfront,373.18
+gp-2x8,0.4,AWS,Compute Savings Plan,1,All Upfront,504.58
+gp-2x8,0.4,AWS,EC2 Instance Savings Plan,1,Partial Upfront,463.55
+gp-2x8,0.4,AWS,EC2 Instance Savings Plan,1,No Upfront,486.76
+gp-2x8,0.4,AWS,EC2 Instance Savings Plan,1,All Upfront,454.28
+gp-2x8,0.4,AWS,EC2 Instance Savings Plan,3,Partial Upfront,309.08
+gp-2x8,0.4,AWS,EC2 Instance Savings Plan,3,No Upfront,333.76
+gp-2x8,0.4,AWS,EC2 Instance Savings Plan,3,All Upfront,290.54
+gp-4x16,0.4,AWS,Compute Savings Plan,1,Partial Upfront,1029.74
+gp-4x16,0.4,AWS,Compute Savings Plan,3,All Upfront,677.22
+gp-4x16,0.4,AWS,Compute Savings Plan,1,No Upfront,1081.2
+gp-4x16,0.4,AWS,Compute Savings Plan,3,Partial Upfront,691.09
+gp-4x16,0.4,AWS,Compute Savings Plan,1,All Upfront,1009.15
+gp-4x16,0.4,AWS,Compute Savings Plan,3,No Upfront,746.35
+gp-4x16,0.4,AWS,EC2 Instance Savings Plan,3,Partial Upfront,618.09
+gp-4x16,0.4,AWS,EC2 Instance Savings Plan,1,No Upfront,973.53
+gp-4x16,0.4,AWS,EC2 Instance Savings Plan,1,Partial Upfront,927.17
+gp-4x16,0.4,AWS,EC2 Instance Savings Plan,1,All Upfront,908.63
+gp-4x16,0.4,AWS,EC2 Instance Savings Plan,3,No Upfront,667.59
+gp-4x16,0.4,AWS,EC2 Instance Savings Plan,3,All Upfront,581.01
+gp-8x32,0.4,AWS,Compute Savings Plan,3,All Upfront,1354.51
+gp-8x32,0.4,AWS,Compute Savings Plan,1,Partial Upfront,2059.48
+gp-8x32,0.4,AWS,Compute Savings Plan,1,No Upfront,2162.41
+gp-8x32,0.4,AWS,Compute Savings Plan,3,Partial Upfront,1382.11
+gp-8x32,0.4,AWS,Compute Savings Plan,1,All Upfront,2018.3
+gp-8x32,0.4,AWS,Compute Savings Plan,3,No Upfront,1492.7
+gp-8x32,0.4,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1236.18
+gp-8x32,0.4,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1854.35
+gp-8x32,0.4,AWS,EC2 Instance Savings Plan,1,All Upfront,1817.26
+gp-8x32,0.4,AWS,EC2 Instance Savings Plan,1,No Upfront,1947.06
+gp-8x32,0.4,AWS,EC2 Instance Savings Plan,3,All Upfront,1162.01
+gp-8x32,0.4,AWS,EC2 Instance Savings Plan,3,No Upfront,1335.1
+gp-16x64,0.4,AWS,Compute Savings Plan,1,No Upfront,4324.89
+gp-16x64,0.4,AWS,Compute Savings Plan,1,Partial Upfront,4118.95
+gp-16x64,0.4,AWS,Compute Savings Plan,3,All Upfront,2709.03
+gp-16x64,0.4,AWS,Compute Savings Plan,3,No Upfront,2985.41
+gp-16x64,0.4,AWS,Compute Savings Plan,1,All Upfront,4036.54
+gp-16x64,0.4,AWS,Compute Savings Plan,3,Partial Upfront,2764.29
+gp-16x64,0.4,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3708.62
+gp-16x64,0.4,AWS,EC2 Instance Savings Plan,1,All Upfront,3634.45
+gp-16x64,0.4,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2472.44
+gp-16x64,0.4,AWS,EC2 Instance Savings Plan,3,No Upfront,2670.19
+gp-16x64,0.4,AWS,EC2 Instance Savings Plan,1,No Upfront,3894.04
+gp-16x64,0.4,AWS,EC2 Instance Savings Plan,3,All Upfront,2324.1
+mo-4x32,0.4,AWS,Compute Savings Plan,1,Partial Upfront,1332.76
+mo-4x32,0.4,AWS,Compute Savings Plan,1,No Upfront,1399.41
+mo-4x32,0.4,AWS,Compute Savings Plan,3,All Upfront,914.33
+mo-4x32,0.4,AWS,Compute Savings Plan,3,Partial Upfront,932.94
+mo-4x32,0.4,AWS,Compute Savings Plan,1,All Upfront,1306.12
+mo-4x32,0.4,AWS,Compute Savings Plan,3,No Upfront,1007.62
+mo-4x32,0.4,AWS,EC2 Instance Savings Plan,1,No Upfront,1277.72
+mo-4x32,0.4,AWS,EC2 Instance Savings Plan,3,Partial Upfront,811.25
+mo-4x32,0.4,AWS,EC2 Instance Savings Plan,1,All Upfront,1192.53
+mo-4x32,0.4,AWS,EC2 Instance Savings Plan,3,No Upfront,876.15
+mo-4x32,0.4,AWS,EC2 Instance Savings Plan,3,All Upfront,762.56
+mo-4x32,0.4,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1216.91
+mo-8x64,0.4,AWS,Compute Savings Plan,1,No Upfront,2798.89
+mo-8x64,0.4,AWS,Compute Savings Plan,1,Partial Upfront,2665.59
+mo-8x64,0.4,AWS,Compute Savings Plan,1,All Upfront,2612.3
+mo-8x64,0.4,AWS,Compute Savings Plan,3,All Upfront,1828.58
+mo-8x64,0.4,AWS,Compute Savings Plan,3,Partial Upfront,1865.88
+mo-8x64,0.4,AWS,Compute Savings Plan,3,No Upfront,2015.17
+mo-8x64,0.4,AWS,EC2 Instance Savings Plan,3,No Upfront,1752.37
+mo-8x64,0.4,AWS,EC2 Instance Savings Plan,3,All Upfront,1525.19
+mo-8x64,0.4,AWS,EC2 Instance Savings Plan,1,No Upfront,2555.51
+mo-8x64,0.4,AWS,EC2 Instance Savings Plan,1,All Upfront,2385.13
+mo-8x64,0.4,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2433.82
+mo-8x64,0.4,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1622.5
+gp-2x8,0.4,Azure,Pay-as-you-go,0,n/a,280.32
+gp-2x8,0.4,Azure,Savings plan,3,Monthly,322.51
+gp-2x8,0.4,Azure,Savings plan,1,Monthly,480.61
+gp-2x8,0.4,Azure,Reservation,1,"Total for term, shown hourly",432.5
+gp-2x8,0.4,Azure,Reservation,3,"Total for term, shown hourly",276.95
+gp-4x16,0.4,Azure,Pay-as-you-go,0,n/a,560.64
+gp-4x16,0.4,Azure,Savings plan,3,Monthly,645.02
+gp-4x16,0.4,Azure,Savings plan,1,Monthly,961.22
+gp-4x16,0.4,Azure,Reservation,1,"Total for term, shown hourly",865.0
+gp-4x16,0.4,Azure,Reservation,3,"Total for term, shown hourly",553.61
+gp-8x32,0.4,Azure,Pay-as-you-go,0,n/a,1121.28
+gp-8x32,0.4,Azure,Savings plan,3,Monthly,1290.03
+gp-8x32,0.4,Azure,Savings plan,1,Monthly,1922.43
+gp-8x32,0.4,Azure,Reservation,1,"Total for term, shown hourly",1729.17
+gp-8x32,0.4,Azure,Reservation,3,"Total for term, shown hourly",1107.22
+gp-16x64,0.4,Azure,Pay-as-you-go,0,n/a,2242.56
+gp-16x64,0.4,Azure,Savings plan,3,Monthly,2580.07
+gp-16x64,0.4,Azure,Savings plan,1,Monthly,3844.87
+gp-16x64,0.4,Azure,Reservation,1,"Total for term, shown hourly",3459.16
+gp-16x64,0.4,Azure,Reservation,3,"Total for term, shown hourly",2214.45
+mo-4x32,0.4,Azure,Pay-as-you-go,0,n/a,735.84
+mo-4x32,0.4,Azure,Savings plan,3,Monthly,870.68
+mo-4x32,0.4,Azure,Savings plan,1,Monthly,1243.94
+mo-4x32,0.4,Azure,Reservation,1,"Total for term, shown hourly",1085.0
+mo-4x32,0.4,Azure,Reservation,3,"Total for term, shown hourly",726.66
+mo-8x64,0.4,Azure,Pay-as-you-go,0,n/a,1471.68
+mo-8x64,0.4,Azure,Savings plan,3,Monthly,1741.37
+mo-8x64,0.4,Azure,Savings plan,1,Monthly,2487.88
+mo-8x64,0.4,Azure,Reservation,1,"Total for term, shown hourly",2170.83
+mo-8x64,0.4,Azure,Reservation,3,"Total for term, shown hourly",1453.34
+gp-2x8,0.4,OCI,Pay-as-you-go,0,n/a,134.32
+gp-4x16,0.4,OCI,Pay-as-you-go,0,n/a,268.64
+gp-8x32,0.4,OCI,Pay-as-you-go,0,n/a,537.28
+gp-16x64,0.4,OCI,Pay-as-you-go,0,n/a,1074.56
+mo-4x32,0.4,OCI,Pay-as-you-go,0,n/a,362.08
+mo-8x64,0.4,OCI,Pay-as-you-go,0,n/a,724.16
+gp-4x16,0.5,AWS,On-demand,0,n/a,735.84
+gp-16x64,0.5,AWS,On-demand,0,n/a,2943.36
+mo-4x32,0.5,AWS,On-demand,0,n/a,965.79
+gp-8x32,0.5,AWS,On-demand,0,n/a,1471.68
+mo-8x64,0.5,AWS,On-demand,0,n/a,1931.58
+gp-2x8,0.5,AWS,On-demand,0,n/a,367.92
+gp-2x8,0.5,AWS,Compute Savings Plan,1,No Upfront,540.64
+gp-2x8,0.5,AWS,Compute Savings Plan,3,All Upfront,338.65
+gp-2x8,0.5,AWS,Compute Savings Plan,1,Partial Upfront,514.87
+gp-2x8,0.5,AWS,Compute Savings Plan,3,Partial Upfront,345.51
+gp-2x8,0.5,AWS,Compute Savings Plan,3,No Upfront,373.18
+gp-2x8,0.5,AWS,Compute Savings Plan,1,All Upfront,504.58
+gp-2x8,0.5,AWS,EC2 Instance Savings Plan,1,Partial Upfront,463.55
+gp-2x8,0.5,AWS,EC2 Instance Savings Plan,1,No Upfront,486.76
+gp-2x8,0.5,AWS,EC2 Instance Savings Plan,1,All Upfront,454.28
+gp-2x8,0.5,AWS,EC2 Instance Savings Plan,3,Partial Upfront,309.08
+gp-2x8,0.5,AWS,EC2 Instance Savings Plan,3,No Upfront,333.76
+gp-2x8,0.5,AWS,EC2 Instance Savings Plan,3,All Upfront,290.54
+gp-4x16,0.5,AWS,Compute Savings Plan,1,Partial Upfront,1029.74
+gp-4x16,0.5,AWS,Compute Savings Plan,3,All Upfront,677.22
+gp-4x16,0.5,AWS,Compute Savings Plan,1,No Upfront,1081.2
+gp-4x16,0.5,AWS,Compute Savings Plan,3,Partial Upfront,691.09
+gp-4x16,0.5,AWS,Compute Savings Plan,1,All Upfront,1009.15
+gp-4x16,0.5,AWS,Compute Savings Plan,3,No Upfront,746.35
+gp-4x16,0.5,AWS,EC2 Instance Savings Plan,3,Partial Upfront,618.09
+gp-4x16,0.5,AWS,EC2 Instance Savings Plan,1,No Upfront,973.53
+gp-4x16,0.5,AWS,EC2 Instance Savings Plan,1,Partial Upfront,927.17
+gp-4x16,0.5,AWS,EC2 Instance Savings Plan,1,All Upfront,908.63
+gp-4x16,0.5,AWS,EC2 Instance Savings Plan,3,No Upfront,667.59
+gp-4x16,0.5,AWS,EC2 Instance Savings Plan,3,All Upfront,581.01
+gp-8x32,0.5,AWS,Compute Savings Plan,3,All Upfront,1354.51
+gp-8x32,0.5,AWS,Compute Savings Plan,1,Partial Upfront,2059.48
+gp-8x32,0.5,AWS,Compute Savings Plan,1,No Upfront,2162.41
+gp-8x32,0.5,AWS,Compute Savings Plan,3,Partial Upfront,1382.11
+gp-8x32,0.5,AWS,Compute Savings Plan,1,All Upfront,2018.3
+gp-8x32,0.5,AWS,Compute Savings Plan,3,No Upfront,1492.7
+gp-8x32,0.5,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1236.18
+gp-8x32,0.5,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1854.35
+gp-8x32,0.5,AWS,EC2 Instance Savings Plan,1,All Upfront,1817.26
+gp-8x32,0.5,AWS,EC2 Instance Savings Plan,1,No Upfront,1947.06
+gp-8x32,0.5,AWS,EC2 Instance Savings Plan,3,All Upfront,1162.01
+gp-8x32,0.5,AWS,EC2 Instance Savings Plan,3,No Upfront,1335.1
+gp-16x64,0.5,AWS,Compute Savings Plan,1,No Upfront,4324.89
+gp-16x64,0.5,AWS,Compute Savings Plan,1,Partial Upfront,4118.95
+gp-16x64,0.5,AWS,Compute Savings Plan,3,All Upfront,2709.03
+gp-16x64,0.5,AWS,Compute Savings Plan,3,No Upfront,2985.41
+gp-16x64,0.5,AWS,Compute Savings Plan,1,All Upfront,4036.54
+gp-16x64,0.5,AWS,Compute Savings Plan,3,Partial Upfront,2764.29
+gp-16x64,0.5,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3708.62
+gp-16x64,0.5,AWS,EC2 Instance Savings Plan,1,All Upfront,3634.45
+gp-16x64,0.5,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2472.44
+gp-16x64,0.5,AWS,EC2 Instance Savings Plan,3,No Upfront,2670.19
+gp-16x64,0.5,AWS,EC2 Instance Savings Plan,1,No Upfront,3894.04
+gp-16x64,0.5,AWS,EC2 Instance Savings Plan,3,All Upfront,2324.1
+mo-4x32,0.5,AWS,Compute Savings Plan,1,Partial Upfront,1332.76
+mo-4x32,0.5,AWS,Compute Savings Plan,1,No Upfront,1399.41
+mo-4x32,0.5,AWS,Compute Savings Plan,3,All Upfront,914.33
+mo-4x32,0.5,AWS,Compute Savings Plan,3,Partial Upfront,932.94
+mo-4x32,0.5,AWS,Compute Savings Plan,1,All Upfront,1306.12
+mo-4x32,0.5,AWS,Compute Savings Plan,3,No Upfront,1007.62
+mo-4x32,0.5,AWS,EC2 Instance Savings Plan,1,No Upfront,1277.72
+mo-4x32,0.5,AWS,EC2 Instance Savings Plan,3,Partial Upfront,811.25
+mo-4x32,0.5,AWS,EC2 Instance Savings Plan,1,All Upfront,1192.53
+mo-4x32,0.5,AWS,EC2 Instance Savings Plan,3,No Upfront,876.15
+mo-4x32,0.5,AWS,EC2 Instance Savings Plan,3,All Upfront,762.56
+mo-4x32,0.5,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1216.91
+mo-8x64,0.5,AWS,Compute Savings Plan,1,No Upfront,2798.89
+mo-8x64,0.5,AWS,Compute Savings Plan,1,Partial Upfront,2665.59
+mo-8x64,0.5,AWS,Compute Savings Plan,1,All Upfront,2612.3
+mo-8x64,0.5,AWS,Compute Savings Plan,3,All Upfront,1828.58
+mo-8x64,0.5,AWS,Compute Savings Plan,3,Partial Upfront,1865.88
+mo-8x64,0.5,AWS,Compute Savings Plan,3,No Upfront,2015.17
+mo-8x64,0.5,AWS,EC2 Instance Savings Plan,3,No Upfront,1752.37
+mo-8x64,0.5,AWS,EC2 Instance Savings Plan,3,All Upfront,1525.19
+mo-8x64,0.5,AWS,EC2 Instance Savings Plan,1,No Upfront,2555.51
+mo-8x64,0.5,AWS,EC2 Instance Savings Plan,1,All Upfront,2385.13
+mo-8x64,0.5,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2433.82
+mo-8x64,0.5,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1622.5
+gp-2x8,0.5,Azure,Pay-as-you-go,0,n/a,350.4
+gp-2x8,0.5,Azure,Savings plan,3,Monthly,322.51
+gp-2x8,0.5,Azure,Savings plan,1,Monthly,480.61
+gp-2x8,0.5,Azure,Reservation,1,"Total for term, shown hourly",432.5
+gp-2x8,0.5,Azure,Reservation,3,"Total for term, shown hourly",276.95
+gp-4x16,0.5,Azure,Pay-as-you-go,0,n/a,700.8
+gp-4x16,0.5,Azure,Savings plan,3,Monthly,645.02
+gp-4x16,0.5,Azure,Savings plan,1,Monthly,961.22
+gp-4x16,0.5,Azure,Reservation,1,"Total for term, shown hourly",865.0
+gp-4x16,0.5,Azure,Reservation,3,"Total for term, shown hourly",553.61
+gp-8x32,0.5,Azure,Pay-as-you-go,0,n/a,1401.6
+gp-8x32,0.5,Azure,Savings plan,3,Monthly,1290.03
+gp-8x32,0.5,Azure,Savings plan,1,Monthly,1922.43
+gp-8x32,0.5,Azure,Reservation,1,"Total for term, shown hourly",1729.17
+gp-8x32,0.5,Azure,Reservation,3,"Total for term, shown hourly",1107.22
+gp-16x64,0.5,Azure,Pay-as-you-go,0,n/a,2803.2
+gp-16x64,0.5,Azure,Savings plan,3,Monthly,2580.07
+gp-16x64,0.5,Azure,Savings plan,1,Monthly,3844.87
+gp-16x64,0.5,Azure,Reservation,1,"Total for term, shown hourly",3459.16
+gp-16x64,0.5,Azure,Reservation,3,"Total for term, shown hourly",2214.45
+mo-4x32,0.5,Azure,Pay-as-you-go,0,n/a,919.8
+mo-4x32,0.5,Azure,Savings plan,3,Monthly,870.68
+mo-4x32,0.5,Azure,Savings plan,1,Monthly,1243.94
+mo-4x32,0.5,Azure,Reservation,1,"Total for term, shown hourly",1085.0
+mo-4x32,0.5,Azure,Reservation,3,"Total for term, shown hourly",726.66
+mo-8x64,0.5,Azure,Pay-as-you-go,0,n/a,1839.6
+mo-8x64,0.5,Azure,Savings plan,3,Monthly,1741.37
+mo-8x64,0.5,Azure,Savings plan,1,Monthly,2487.88
+mo-8x64,0.5,Azure,Reservation,1,"Total for term, shown hourly",2170.83
+mo-8x64,0.5,Azure,Reservation,3,"Total for term, shown hourly",1453.34
+gp-2x8,0.5,OCI,Pay-as-you-go,0,n/a,167.9
+gp-4x16,0.5,OCI,Pay-as-you-go,0,n/a,335.8
+gp-8x32,0.5,OCI,Pay-as-you-go,0,n/a,671.6
+gp-16x64,0.5,OCI,Pay-as-you-go,0,n/a,1343.2
+mo-4x32,0.5,OCI,Pay-as-you-go,0,n/a,452.6
+mo-8x64,0.5,OCI,Pay-as-you-go,0,n/a,905.2
+gp-4x16,0.6,AWS,On-demand,0,n/a,883.01
+gp-16x64,0.6,AWS,On-demand,0,n/a,3532.03
+mo-4x32,0.6,AWS,On-demand,0,n/a,1158.95
+gp-8x32,0.6,AWS,On-demand,0,n/a,1766.02
+mo-8x64,0.6,AWS,On-demand,0,n/a,2317.9
+gp-2x8,0.6,AWS,On-demand,0,n/a,441.5
+gp-2x8,0.6,AWS,Compute Savings Plan,1,No Upfront,540.64
+gp-2x8,0.6,AWS,Compute Savings Plan,3,All Upfront,338.65
+gp-2x8,0.6,AWS,Compute Savings Plan,1,Partial Upfront,514.87
+gp-2x8,0.6,AWS,Compute Savings Plan,3,Partial Upfront,345.51
+gp-2x8,0.6,AWS,Compute Savings Plan,3,No Upfront,373.18
+gp-2x8,0.6,AWS,Compute Savings Plan,1,All Upfront,504.58
+gp-2x8,0.6,AWS,EC2 Instance Savings Plan,1,Partial Upfront,463.55
+gp-2x8,0.6,AWS,EC2 Instance Savings Plan,1,No Upfront,486.76
+gp-2x8,0.6,AWS,EC2 Instance Savings Plan,1,All Upfront,454.28
+gp-2x8,0.6,AWS,EC2 Instance Savings Plan,3,Partial Upfront,309.08
+gp-2x8,0.6,AWS,EC2 Instance Savings Plan,3,No Upfront,333.76
+gp-2x8,0.6,AWS,EC2 Instance Savings Plan,3,All Upfront,290.54
+gp-4x16,0.6,AWS,Compute Savings Plan,1,Partial Upfront,1029.74
+gp-4x16,0.6,AWS,Compute Savings Plan,3,All Upfront,677.22
+gp-4x16,0.6,AWS,Compute Savings Plan,1,No Upfront,1081.2
+gp-4x16,0.6,AWS,Compute Savings Plan,3,Partial Upfront,691.09
+gp-4x16,0.6,AWS,Compute Savings Plan,1,All Upfront,1009.15
+gp-4x16,0.6,AWS,Compute Savings Plan,3,No Upfront,746.35
+gp-4x16,0.6,AWS,EC2 Instance Savings Plan,3,Partial Upfront,618.09
+gp-4x16,0.6,AWS,EC2 Instance Savings Plan,1,No Upfront,973.53
+gp-4x16,0.6,AWS,EC2 Instance Savings Plan,1,Partial Upfront,927.17
+gp-4x16,0.6,AWS,EC2 Instance Savings Plan,1,All Upfront,908.63
+gp-4x16,0.6,AWS,EC2 Instance Savings Plan,3,No Upfront,667.59
+gp-4x16,0.6,AWS,EC2 Instance Savings Plan,3,All Upfront,581.01
+gp-8x32,0.6,AWS,Compute Savings Plan,3,All Upfront,1354.51
+gp-8x32,0.6,AWS,Compute Savings Plan,1,Partial Upfront,2059.48
+gp-8x32,0.6,AWS,Compute Savings Plan,1,No Upfront,2162.41
+gp-8x32,0.6,AWS,Compute Savings Plan,3,Partial Upfront,1382.11
+gp-8x32,0.6,AWS,Compute Savings Plan,1,All Upfront,2018.3
+gp-8x32,0.6,AWS,Compute Savings Plan,3,No Upfront,1492.7
+gp-8x32,0.6,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1236.18
+gp-8x32,0.6,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1854.35
+gp-8x32,0.6,AWS,EC2 Instance Savings Plan,1,All Upfront,1817.26
+gp-8x32,0.6,AWS,EC2 Instance Savings Plan,1,No Upfront,1947.06
+gp-8x32,0.6,AWS,EC2 Instance Savings Plan,3,All Upfront,1162.01
+gp-8x32,0.6,AWS,EC2 Instance Savings Plan,3,No Upfront,1335.1
+gp-16x64,0.6,AWS,Compute Savings Plan,1,No Upfront,4324.89
+gp-16x64,0.6,AWS,Compute Savings Plan,1,Partial Upfront,4118.95
+gp-16x64,0.6,AWS,Compute Savings Plan,3,All Upfront,2709.03
+gp-16x64,0.6,AWS,Compute Savings Plan,3,No Upfront,2985.41
+gp-16x64,0.6,AWS,Compute Savings Plan,1,All Upfront,4036.54
+gp-16x64,0.6,AWS,Compute Savings Plan,3,Partial Upfront,2764.29
+gp-16x64,0.6,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3708.62
+gp-16x64,0.6,AWS,EC2 Instance Savings Plan,1,All Upfront,3634.45
+gp-16x64,0.6,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2472.44
+gp-16x64,0.6,AWS,EC2 Instance Savings Plan,3,No Upfront,2670.19
+gp-16x64,0.6,AWS,EC2 Instance Savings Plan,1,No Upfront,3894.04
+gp-16x64,0.6,AWS,EC2 Instance Savings Plan,3,All Upfront,2324.1
+mo-4x32,0.6,AWS,Compute Savings Plan,1,Partial Upfront,1332.76
+mo-4x32,0.6,AWS,Compute Savings Plan,1,No Upfront,1399.41
+mo-4x32,0.6,AWS,Compute Savings Plan,3,All Upfront,914.33
+mo-4x32,0.6,AWS,Compute Savings Plan,3,Partial Upfront,932.94
+mo-4x32,0.6,AWS,Compute Savings Plan,1,All Upfront,1306.12
+mo-4x32,0.6,AWS,Compute Savings Plan,3,No Upfront,1007.62
+mo-4x32,0.6,AWS,EC2 Instance Savings Plan,1,No Upfront,1277.72
+mo-4x32,0.6,AWS,EC2 Instance Savings Plan,3,Partial Upfront,811.25
+mo-4x32,0.6,AWS,EC2 Instance Savings Plan,1,All Upfront,1192.53
+mo-4x32,0.6,AWS,EC2 Instance Savings Plan,3,No Upfront,876.15
+mo-4x32,0.6,AWS,EC2 Instance Savings Plan,3,All Upfront,762.56
+mo-4x32,0.6,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1216.91
+mo-8x64,0.6,AWS,Compute Savings Plan,1,No Upfront,2798.89
+mo-8x64,0.6,AWS,Compute Savings Plan,1,Partial Upfront,2665.59
+mo-8x64,0.6,AWS,Compute Savings Plan,1,All Upfront,2612.3
+mo-8x64,0.6,AWS,Compute Savings Plan,3,All Upfront,1828.58
+mo-8x64,0.6,AWS,Compute Savings Plan,3,Partial Upfront,1865.88
+mo-8x64,0.6,AWS,Compute Savings Plan,3,No Upfront,2015.17
+mo-8x64,0.6,AWS,EC2 Instance Savings Plan,3,No Upfront,1752.37
+mo-8x64,0.6,AWS,EC2 Instance Savings Plan,3,All Upfront,1525.19
+mo-8x64,0.6,AWS,EC2 Instance Savings Plan,1,No Upfront,2555.51
+mo-8x64,0.6,AWS,EC2 Instance Savings Plan,1,All Upfront,2385.13
+mo-8x64,0.6,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2433.82
+mo-8x64,0.6,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1622.5
+gp-2x8,0.6,Azure,Pay-as-you-go,0,n/a,420.48
+gp-2x8,0.6,Azure,Savings plan,3,Monthly,322.51
+gp-2x8,0.6,Azure,Savings plan,1,Monthly,480.61
+gp-2x8,0.6,Azure,Reservation,1,"Total for term, shown hourly",432.5
+gp-2x8,0.6,Azure,Reservation,3,"Total for term, shown hourly",276.95
+gp-4x16,0.6,Azure,Pay-as-you-go,0,n/a,840.96
+gp-4x16,0.6,Azure,Savings plan,3,Monthly,645.02
+gp-4x16,0.6,Azure,Savings plan,1,Monthly,961.22
+gp-4x16,0.6,Azure,Reservation,1,"Total for term, shown hourly",865.0
+gp-4x16,0.6,Azure,Reservation,3,"Total for term, shown hourly",553.61
+gp-8x32,0.6,Azure,Pay-as-you-go,0,n/a,1681.92
+gp-8x32,0.6,Azure,Savings plan,3,Monthly,1290.03
+gp-8x32,0.6,Azure,Savings plan,1,Monthly,1922.43
+gp-8x32,0.6,Azure,Reservation,1,"Total for term, shown hourly",1729.17
+gp-8x32,0.6,Azure,Reservation,3,"Total for term, shown hourly",1107.22
+gp-16x64,0.6,Azure,Pay-as-you-go,0,n/a,3363.84
+gp-16x64,0.6,Azure,Savings plan,3,Monthly,2580.07
+gp-16x64,0.6,Azure,Savings plan,1,Monthly,3844.87
+gp-16x64,0.6,Azure,Reservation,1,"Total for term, shown hourly",3459.16
+gp-16x64,0.6,Azure,Reservation,3,"Total for term, shown hourly",2214.45
+mo-4x32,0.6,Azure,Pay-as-you-go,0,n/a,1103.76
+mo-4x32,0.6,Azure,Savings plan,3,Monthly,870.68
+mo-4x32,0.6,Azure,Savings plan,1,Monthly,1243.94
+mo-4x32,0.6,Azure,Reservation,1,"Total for term, shown hourly",1085.0
+mo-4x32,0.6,Azure,Reservation,3,"Total for term, shown hourly",726.66
+mo-8x64,0.6,Azure,Pay-as-you-go,0,n/a,2207.52
+mo-8x64,0.6,Azure,Savings plan,3,Monthly,1741.37
+mo-8x64,0.6,Azure,Savings plan,1,Monthly,2487.88
+mo-8x64,0.6,Azure,Reservation,1,"Total for term, shown hourly",2170.83
+mo-8x64,0.6,Azure,Reservation,3,"Total for term, shown hourly",1453.34
+gp-2x8,0.6,OCI,Pay-as-you-go,0,n/a,201.48
+gp-4x16,0.6,OCI,Pay-as-you-go,0,n/a,402.96
+gp-8x32,0.6,OCI,Pay-as-you-go,0,n/a,805.92
+gp-16x64,0.6,OCI,Pay-as-you-go,0,n/a,1611.84
+mo-4x32,0.6,OCI,Pay-as-you-go,0,n/a,543.12
+mo-8x64,0.6,OCI,Pay-as-you-go,0,n/a,1086.24
+gp-4x16,0.7,AWS,On-demand,0,n/a,1030.18
+gp-16x64,0.7,AWS,On-demand,0,n/a,4120.7
+mo-4x32,0.7,AWS,On-demand,0,n/a,1352.11
+gp-8x32,0.7,AWS,On-demand,0,n/a,2060.35
+mo-8x64,0.7,AWS,On-demand,0,n/a,2704.21
+gp-2x8,0.7,AWS,On-demand,0,n/a,515.09
+gp-2x8,0.7,AWS,Compute Savings Plan,1,No Upfront,540.64
+gp-2x8,0.7,AWS,Compute Savings Plan,3,All Upfront,338.65
+gp-2x8,0.7,AWS,Compute Savings Plan,1,Partial Upfront,514.87
+gp-2x8,0.7,AWS,Compute Savings Plan,3,Partial Upfront,345.51
+gp-2x8,0.7,AWS,Compute Savings Plan,3,No Upfront,373.18
+gp-2x8,0.7,AWS,Compute Savings Plan,1,All Upfront,504.58
+gp-2x8,0.7,AWS,EC2 Instance Savings Plan,1,Partial Upfront,463.55
+gp-2x8,0.7,AWS,EC2 Instance Savings Plan,1,No Upfront,486.76
+gp-2x8,0.7,AWS,EC2 Instance Savings Plan,1,All Upfront,454.28
+gp-2x8,0.7,AWS,EC2 Instance Savings Plan,3,Partial Upfront,309.08
+gp-2x8,0.7,AWS,EC2 Instance Savings Plan,3,No Upfront,333.76
+gp-2x8,0.7,AWS,EC2 Instance Savings Plan,3,All Upfront,290.54
+gp-4x16,0.7,AWS,Compute Savings Plan,1,Partial Upfront,1029.74
+gp-4x16,0.7,AWS,Compute Savings Plan,3,All Upfront,677.22
+gp-4x16,0.7,AWS,Compute Savings Plan,1,No Upfront,1081.2
+gp-4x16,0.7,AWS,Compute Savings Plan,3,Partial Upfront,691.09
+gp-4x16,0.7,AWS,Compute Savings Plan,1,All Upfront,1009.15
+gp-4x16,0.7,AWS,Compute Savings Plan,3,No Upfront,746.35
+gp-4x16,0.7,AWS,EC2 Instance Savings Plan,3,Partial Upfront,618.09
+gp-4x16,0.7,AWS,EC2 Instance Savings Plan,1,No Upfront,973.53
+gp-4x16,0.7,AWS,EC2 Instance Savings Plan,1,Partial Upfront,927.17
+gp-4x16,0.7,AWS,EC2 Instance Savings Plan,1,All Upfront,908.63
+gp-4x16,0.7,AWS,EC2 Instance Savings Plan,3,No Upfront,667.59
+gp-4x16,0.7,AWS,EC2 Instance Savings Plan,3,All Upfront,581.01
+gp-8x32,0.7,AWS,Compute Savings Plan,3,All Upfront,1354.51
+gp-8x32,0.7,AWS,Compute Savings Plan,1,Partial Upfront,2059.48
+gp-8x32,0.7,AWS,Compute Savings Plan,1,No Upfront,2162.41
+gp-8x32,0.7,AWS,Compute Savings Plan,3,Partial Upfront,1382.11
+gp-8x32,0.7,AWS,Compute Savings Plan,1,All Upfront,2018.3
+gp-8x32,0.7,AWS,Compute Savings Plan,3,No Upfront,1492.7
+gp-8x32,0.7,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1236.18
+gp-8x32,0.7,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1854.35
+gp-8x32,0.7,AWS,EC2 Instance Savings Plan,1,All Upfront,1817.26
+gp-8x32,0.7,AWS,EC2 Instance Savings Plan,1,No Upfront,1947.06
+gp-8x32,0.7,AWS,EC2 Instance Savings Plan,3,All Upfront,1162.01
+gp-8x32,0.7,AWS,EC2 Instance Savings Plan,3,No Upfront,1335.1
+gp-16x64,0.7,AWS,Compute Savings Plan,1,No Upfront,4324.89
+gp-16x64,0.7,AWS,Compute Savings Plan,1,Partial Upfront,4118.95
+gp-16x64,0.7,AWS,Compute Savings Plan,3,All Upfront,2709.03
+gp-16x64,0.7,AWS,Compute Savings Plan,3,No Upfront,2985.41
+gp-16x64,0.7,AWS,Compute Savings Plan,1,All Upfront,4036.54
+gp-16x64,0.7,AWS,Compute Savings Plan,3,Partial Upfront,2764.29
+gp-16x64,0.7,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3708.62
+gp-16x64,0.7,AWS,EC2 Instance Savings Plan,1,All Upfront,3634.45
+gp-16x64,0.7,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2472.44
+gp-16x64,0.7,AWS,EC2 Instance Savings Plan,3,No Upfront,2670.19
+gp-16x64,0.7,AWS,EC2 Instance Savings Plan,1,No Upfront,3894.04
+gp-16x64,0.7,AWS,EC2 Instance Savings Plan,3,All Upfront,2324.1
+mo-4x32,0.7,AWS,Compute Savings Plan,1,Partial Upfront,1332.76
+mo-4x32,0.7,AWS,Compute Savings Plan,1,No Upfront,1399.41
+mo-4x32,0.7,AWS,Compute Savings Plan,3,All Upfront,914.33
+mo-4x32,0.7,AWS,Compute Savings Plan,3,Partial Upfront,932.94
+mo-4x32,0.7,AWS,Compute Savings Plan,1,All Upfront,1306.12
+mo-4x32,0.7,AWS,Compute Savings Plan,3,No Upfront,1007.62
+mo-4x32,0.7,AWS,EC2 Instance Savings Plan,1,No Upfront,1277.72
+mo-4x32,0.7,AWS,EC2 Instance Savings Plan,3,Partial Upfront,811.25
+mo-4x32,0.7,AWS,EC2 Instance Savings Plan,1,All Upfront,1192.53
+mo-4x32,0.7,AWS,EC2 Instance Savings Plan,3,No Upfront,876.15
+mo-4x32,0.7,AWS,EC2 Instance Savings Plan,3,All Upfront,762.56
+mo-4x32,0.7,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1216.91
+mo-8x64,0.7,AWS,Compute Savings Plan,1,No Upfront,2798.89
+mo-8x64,0.7,AWS,Compute Savings Plan,1,Partial Upfront,2665.59
+mo-8x64,0.7,AWS,Compute Savings Plan,1,All Upfront,2612.3
+mo-8x64,0.7,AWS,Compute Savings Plan,3,All Upfront,1828.58
+mo-8x64,0.7,AWS,Compute Savings Plan,3,Partial Upfront,1865.88
+mo-8x64,0.7,AWS,Compute Savings Plan,3,No Upfront,2015.17
+mo-8x64,0.7,AWS,EC2 Instance Savings Plan,3,No Upfront,1752.37
+mo-8x64,0.7,AWS,EC2 Instance Savings Plan,3,All Upfront,1525.19
+mo-8x64,0.7,AWS,EC2 Instance Savings Plan,1,No Upfront,2555.51
+mo-8x64,0.7,AWS,EC2 Instance Savings Plan,1,All Upfront,2385.13
+mo-8x64,0.7,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2433.82
+mo-8x64,0.7,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1622.5
+gp-2x8,0.7,Azure,Pay-as-you-go,0,n/a,490.56
+gp-2x8,0.7,Azure,Savings plan,3,Monthly,322.51
+gp-2x8,0.7,Azure,Savings plan,1,Monthly,480.61
+gp-2x8,0.7,Azure,Reservation,1,"Total for term, shown hourly",432.5
+gp-2x8,0.7,Azure,Reservation,3,"Total for term, shown hourly",276.95
+gp-4x16,0.7,Azure,Pay-as-you-go,0,n/a,981.12
+gp-4x16,0.7,Azure,Savings plan,3,Monthly,645.02
+gp-4x16,0.7,Azure,Savings plan,1,Monthly,961.22
+gp-4x16,0.7,Azure,Reservation,1,"Total for term, shown hourly",865.0
+gp-4x16,0.7,Azure,Reservation,3,"Total for term, shown hourly",553.61
+gp-8x32,0.7,Azure,Pay-as-you-go,0,n/a,1962.24
+gp-8x32,0.7,Azure,Savings plan,3,Monthly,1290.03
+gp-8x32,0.7,Azure,Savings plan,1,Monthly,1922.43
+gp-8x32,0.7,Azure,Reservation,1,"Total for term, shown hourly",1729.17
+gp-8x32,0.7,Azure,Reservation,3,"Total for term, shown hourly",1107.22
+gp-16x64,0.7,Azure,Pay-as-you-go,0,n/a,3924.48
+gp-16x64,0.7,Azure,Savings plan,3,Monthly,2580.07
+gp-16x64,0.7,Azure,Savings plan,1,Monthly,3844.87
+gp-16x64,0.7,Azure,Reservation,1,"Total for term, shown hourly",3459.16
+gp-16x64,0.7,Azure,Reservation,3,"Total for term, shown hourly",2214.45
+mo-4x32,0.7,Azure,Pay-as-you-go,0,n/a,1287.72
+mo-4x32,0.7,Azure,Savings plan,3,Monthly,870.68
+mo-4x32,0.7,Azure,Savings plan,1,Monthly,1243.94
+mo-4x32,0.7,Azure,Reservation,1,"Total for term, shown hourly",1085.0
+mo-4x32,0.7,Azure,Reservation,3,"Total for term, shown hourly",726.66
+mo-8x64,0.7,Azure,Pay-as-you-go,0,n/a,2575.44
+mo-8x64,0.7,Azure,Savings plan,3,Monthly,1741.37
+mo-8x64,0.7,Azure,Savings plan,1,Monthly,2487.88
+mo-8x64,0.7,Azure,Reservation,1,"Total for term, shown hourly",2170.83
+mo-8x64,0.7,Azure,Reservation,3,"Total for term, shown hourly",1453.34
+gp-2x8,0.7,OCI,Pay-as-you-go,0,n/a,235.06
+gp-4x16,0.7,OCI,Pay-as-you-go,0,n/a,470.12
+gp-8x32,0.7,OCI,Pay-as-you-go,0,n/a,940.24
+gp-16x64,0.7,OCI,Pay-as-you-go,0,n/a,1880.48
+mo-4x32,0.7,OCI,Pay-as-you-go,0,n/a,633.64
+mo-8x64,0.7,OCI,Pay-as-you-go,0,n/a,1267.28
+gp-4x16,0.8,AWS,On-demand,0,n/a,1177.34
+gp-16x64,0.8,AWS,On-demand,0,n/a,4709.38
+mo-4x32,0.8,AWS,On-demand,0,n/a,1545.26
+gp-8x32,0.8,AWS,On-demand,0,n/a,2354.69
+mo-8x64,0.8,AWS,On-demand,0,n/a,3090.53
+gp-2x8,0.8,AWS,On-demand,0,n/a,588.67
+gp-2x8,0.8,AWS,Compute Savings Plan,1,No Upfront,540.64
+gp-2x8,0.8,AWS,Compute Savings Plan,3,All Upfront,338.65
+gp-2x8,0.8,AWS,Compute Savings Plan,1,Partial Upfront,514.87
+gp-2x8,0.8,AWS,Compute Savings Plan,3,Partial Upfront,345.51
+gp-2x8,0.8,AWS,Compute Savings Plan,3,No Upfront,373.18
+gp-2x8,0.8,AWS,Compute Savings Plan,1,All Upfront,504.58
+gp-2x8,0.8,AWS,EC2 Instance Savings Plan,1,Partial Upfront,463.55
+gp-2x8,0.8,AWS,EC2 Instance Savings Plan,1,No Upfront,486.76
+gp-2x8,0.8,AWS,EC2 Instance Savings Plan,1,All Upfront,454.28
+gp-2x8,0.8,AWS,EC2 Instance Savings Plan,3,Partial Upfront,309.08
+gp-2x8,0.8,AWS,EC2 Instance Savings Plan,3,No Upfront,333.76
+gp-2x8,0.8,AWS,EC2 Instance Savings Plan,3,All Upfront,290.54
+gp-4x16,0.8,AWS,Compute Savings Plan,1,Partial Upfront,1029.74
+gp-4x16,0.8,AWS,Compute Savings Plan,3,All Upfront,677.22
+gp-4x16,0.8,AWS,Compute Savings Plan,1,No Upfront,1081.2
+gp-4x16,0.8,AWS,Compute Savings Plan,3,Partial Upfront,691.09
+gp-4x16,0.8,AWS,Compute Savings Plan,1,All Upfront,1009.15
+gp-4x16,0.8,AWS,Compute Savings Plan,3,No Upfront,746.35
+gp-4x16,0.8,AWS,EC2 Instance Savings Plan,3,Partial Upfront,618.09
+gp-4x16,0.8,AWS,EC2 Instance Savings Plan,1,No Upfront,973.53
+gp-4x16,0.8,AWS,EC2 Instance Savings Plan,1,Partial Upfront,927.17
+gp-4x16,0.8,AWS,EC2 Instance Savings Plan,1,All Upfront,908.63
+gp-4x16,0.8,AWS,EC2 Instance Savings Plan,3,No Upfront,667.59
+gp-4x16,0.8,AWS,EC2 Instance Savings Plan,3,All Upfront,581.01
+gp-8x32,0.8,AWS,Compute Savings Plan,3,All Upfront,1354.51
+gp-8x32,0.8,AWS,Compute Savings Plan,1,Partial Upfront,2059.48
+gp-8x32,0.8,AWS,Compute Savings Plan,1,No Upfront,2162.41
+gp-8x32,0.8,AWS,Compute Savings Plan,3,Partial Upfront,1382.11
+gp-8x32,0.8,AWS,Compute Savings Plan,1,All Upfront,2018.3
+gp-8x32,0.8,AWS,Compute Savings Plan,3,No Upfront,1492.7
+gp-8x32,0.8,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1236.18
+gp-8x32,0.8,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1854.35
+gp-8x32,0.8,AWS,EC2 Instance Savings Plan,1,All Upfront,1817.26
+gp-8x32,0.8,AWS,EC2 Instance Savings Plan,1,No Upfront,1947.06
+gp-8x32,0.8,AWS,EC2 Instance Savings Plan,3,All Upfront,1162.01
+gp-8x32,0.8,AWS,EC2 Instance Savings Plan,3,No Upfront,1335.1
+gp-16x64,0.8,AWS,Compute Savings Plan,1,No Upfront,4324.89
+gp-16x64,0.8,AWS,Compute Savings Plan,1,Partial Upfront,4118.95
+gp-16x64,0.8,AWS,Compute Savings Plan,3,All Upfront,2709.03
+gp-16x64,0.8,AWS,Compute Savings Plan,3,No Upfront,2985.41
+gp-16x64,0.8,AWS,Compute Savings Plan,1,All Upfront,4036.54
+gp-16x64,0.8,AWS,Compute Savings Plan,3,Partial Upfront,2764.29
+gp-16x64,0.8,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3708.62
+gp-16x64,0.8,AWS,EC2 Instance Savings Plan,1,All Upfront,3634.45
+gp-16x64,0.8,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2472.44
+gp-16x64,0.8,AWS,EC2 Instance Savings Plan,3,No Upfront,2670.19
+gp-16x64,0.8,AWS,EC2 Instance Savings Plan,1,No Upfront,3894.04
+gp-16x64,0.8,AWS,EC2 Instance Savings Plan,3,All Upfront,2324.1
+mo-4x32,0.8,AWS,Compute Savings Plan,1,Partial Upfront,1332.76
+mo-4x32,0.8,AWS,Compute Savings Plan,1,No Upfront,1399.41
+mo-4x32,0.8,AWS,Compute Savings Plan,3,All Upfront,914.33
+mo-4x32,0.8,AWS,Compute Savings Plan,3,Partial Upfront,932.94
+mo-4x32,0.8,AWS,Compute Savings Plan,1,All Upfront,1306.12
+mo-4x32,0.8,AWS,Compute Savings Plan,3,No Upfront,1007.62
+mo-4x32,0.8,AWS,EC2 Instance Savings Plan,1,No Upfront,1277.72
+mo-4x32,0.8,AWS,EC2 Instance Savings Plan,3,Partial Upfront,811.25
+mo-4x32,0.8,AWS,EC2 Instance Savings Plan,1,All Upfront,1192.53
+mo-4x32,0.8,AWS,EC2 Instance Savings Plan,3,No Upfront,876.15
+mo-4x32,0.8,AWS,EC2 Instance Savings Plan,3,All Upfront,762.56
+mo-4x32,0.8,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1216.91
+mo-8x64,0.8,AWS,Compute Savings Plan,1,No Upfront,2798.89
+mo-8x64,0.8,AWS,Compute Savings Plan,1,Partial Upfront,2665.59
+mo-8x64,0.8,AWS,Compute Savings Plan,1,All Upfront,2612.3
+mo-8x64,0.8,AWS,Compute Savings Plan,3,All Upfront,1828.58
+mo-8x64,0.8,AWS,Compute Savings Plan,3,Partial Upfront,1865.88
+mo-8x64,0.8,AWS,Compute Savings Plan,3,No Upfront,2015.17
+mo-8x64,0.8,AWS,EC2 Instance Savings Plan,3,No Upfront,1752.37
+mo-8x64,0.8,AWS,EC2 Instance Savings Plan,3,All Upfront,1525.19
+mo-8x64,0.8,AWS,EC2 Instance Savings Plan,1,No Upfront,2555.51
+mo-8x64,0.8,AWS,EC2 Instance Savings Plan,1,All Upfront,2385.13
+mo-8x64,0.8,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2433.82
+mo-8x64,0.8,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1622.5
+gp-2x8,0.8,Azure,Pay-as-you-go,0,n/a,560.64
+gp-2x8,0.8,Azure,Savings plan,3,Monthly,322.51
+gp-2x8,0.8,Azure,Savings plan,1,Monthly,480.61
+gp-2x8,0.8,Azure,Reservation,1,"Total for term, shown hourly",432.5
+gp-2x8,0.8,Azure,Reservation,3,"Total for term, shown hourly",276.95
+gp-4x16,0.8,Azure,Pay-as-you-go,0,n/a,1121.28
+gp-4x16,0.8,Azure,Savings plan,3,Monthly,645.02
+gp-4x16,0.8,Azure,Savings plan,1,Monthly,961.22
+gp-4x16,0.8,Azure,Reservation,1,"Total for term, shown hourly",865.0
+gp-4x16,0.8,Azure,Reservation,3,"Total for term, shown hourly",553.61
+gp-8x32,0.8,Azure,Pay-as-you-go,0,n/a,2242.56
+gp-8x32,0.8,Azure,Savings plan,3,Monthly,1290.03
+gp-8x32,0.8,Azure,Savings plan,1,Monthly,1922.43
+gp-8x32,0.8,Azure,Reservation,1,"Total for term, shown hourly",1729.17
+gp-8x32,0.8,Azure,Reservation,3,"Total for term, shown hourly",1107.22
+gp-16x64,0.8,Azure,Pay-as-you-go,0,n/a,4485.12
+gp-16x64,0.8,Azure,Savings plan,3,Monthly,2580.07
+gp-16x64,0.8,Azure,Savings plan,1,Monthly,3844.87
+gp-16x64,0.8,Azure,Reservation,1,"Total for term, shown hourly",3459.16
+gp-16x64,0.8,Azure,Reservation,3,"Total for term, shown hourly",2214.45
+mo-4x32,0.8,Azure,Pay-as-you-go,0,n/a,1471.68
+mo-4x32,0.8,Azure,Savings plan,3,Monthly,870.68
+mo-4x32,0.8,Azure,Savings plan,1,Monthly,1243.94
+mo-4x32,0.8,Azure,Reservation,1,"Total for term, shown hourly",1085.0
+mo-4x32,0.8,Azure,Reservation,3,"Total for term, shown hourly",726.66
+mo-8x64,0.8,Azure,Pay-as-you-go,0,n/a,2943.36
+mo-8x64,0.8,Azure,Savings plan,3,Monthly,1741.37
+mo-8x64,0.8,Azure,Savings plan,1,Monthly,2487.88
+mo-8x64,0.8,Azure,Reservation,1,"Total for term, shown hourly",2170.83
+mo-8x64,0.8,Azure,Reservation,3,"Total for term, shown hourly",1453.34
+gp-2x8,0.8,OCI,Pay-as-you-go,0,n/a,268.64
+gp-4x16,0.8,OCI,Pay-as-you-go,0,n/a,537.28
+gp-8x32,0.8,OCI,Pay-as-you-go,0,n/a,1074.56
+gp-16x64,0.8,OCI,Pay-as-you-go,0,n/a,2149.12
+mo-4x32,0.8,OCI,Pay-as-you-go,0,n/a,724.16
+mo-8x64,0.8,OCI,Pay-as-you-go,0,n/a,1448.32
+gp-4x16,0.9,AWS,On-demand,0,n/a,1324.51
+gp-16x64,0.9,AWS,On-demand,0,n/a,5298.05
+mo-4x32,0.9,AWS,On-demand,0,n/a,1738.42
+gp-8x32,0.9,AWS,On-demand,0,n/a,2649.02
+mo-8x64,0.9,AWS,On-demand,0,n/a,3476.84
+gp-2x8,0.9,AWS,On-demand,0,n/a,662.26
+gp-2x8,0.9,AWS,Compute Savings Plan,1,No Upfront,540.64
+gp-2x8,0.9,AWS,Compute Savings Plan,3,All Upfront,338.65
+gp-2x8,0.9,AWS,Compute Savings Plan,1,Partial Upfront,514.87
+gp-2x8,0.9,AWS,Compute Savings Plan,3,Partial Upfront,345.51
+gp-2x8,0.9,AWS,Compute Savings Plan,3,No Upfront,373.18
+gp-2x8,0.9,AWS,Compute Savings Plan,1,All Upfront,504.58
+gp-2x8,0.9,AWS,EC2 Instance Savings Plan,1,Partial Upfront,463.55
+gp-2x8,0.9,AWS,EC2 Instance Savings Plan,1,No Upfront,486.76
+gp-2x8,0.9,AWS,EC2 Instance Savings Plan,1,All Upfront,454.28
+gp-2x8,0.9,AWS,EC2 Instance Savings Plan,3,Partial Upfront,309.08
+gp-2x8,0.9,AWS,EC2 Instance Savings Plan,3,No Upfront,333.76
+gp-2x8,0.9,AWS,EC2 Instance Savings Plan,3,All Upfront,290.54
+gp-4x16,0.9,AWS,Compute Savings Plan,1,Partial Upfront,1029.74
+gp-4x16,0.9,AWS,Compute Savings Plan,3,All Upfront,677.22
+gp-4x16,0.9,AWS,Compute Savings Plan,1,No Upfront,1081.2
+gp-4x16,0.9,AWS,Compute Savings Plan,3,Partial Upfront,691.09
+gp-4x16,0.9,AWS,Compute Savings Plan,1,All Upfront,1009.15
+gp-4x16,0.9,AWS,Compute Savings Plan,3,No Upfront,746.35
+gp-4x16,0.9,AWS,EC2 Instance Savings Plan,3,Partial Upfront,618.09
+gp-4x16,0.9,AWS,EC2 Instance Savings Plan,1,No Upfront,973.53
+gp-4x16,0.9,AWS,EC2 Instance Savings Plan,1,Partial Upfront,927.17
+gp-4x16,0.9,AWS,EC2 Instance Savings Plan,1,All Upfront,908.63
+gp-4x16,0.9,AWS,EC2 Instance Savings Plan,3,No Upfront,667.59
+gp-4x16,0.9,AWS,EC2 Instance Savings Plan,3,All Upfront,581.01
+gp-8x32,0.9,AWS,Compute Savings Plan,3,All Upfront,1354.51
+gp-8x32,0.9,AWS,Compute Savings Plan,1,Partial Upfront,2059.48
+gp-8x32,0.9,AWS,Compute Savings Plan,1,No Upfront,2162.41
+gp-8x32,0.9,AWS,Compute Savings Plan,3,Partial Upfront,1382.11
+gp-8x32,0.9,AWS,Compute Savings Plan,1,All Upfront,2018.3
+gp-8x32,0.9,AWS,Compute Savings Plan,3,No Upfront,1492.7
+gp-8x32,0.9,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1236.18
+gp-8x32,0.9,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1854.35
+gp-8x32,0.9,AWS,EC2 Instance Savings Plan,1,All Upfront,1817.26
+gp-8x32,0.9,AWS,EC2 Instance Savings Plan,1,No Upfront,1947.06
+gp-8x32,0.9,AWS,EC2 Instance Savings Plan,3,All Upfront,1162.01
+gp-8x32,0.9,AWS,EC2 Instance Savings Plan,3,No Upfront,1335.1
+gp-16x64,0.9,AWS,Compute Savings Plan,1,No Upfront,4324.89
+gp-16x64,0.9,AWS,Compute Savings Plan,1,Partial Upfront,4118.95
+gp-16x64,0.9,AWS,Compute Savings Plan,3,All Upfront,2709.03
+gp-16x64,0.9,AWS,Compute Savings Plan,3,No Upfront,2985.41
+gp-16x64,0.9,AWS,Compute Savings Plan,1,All Upfront,4036.54
+gp-16x64,0.9,AWS,Compute Savings Plan,3,Partial Upfront,2764.29
+gp-16x64,0.9,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3708.62
+gp-16x64,0.9,AWS,EC2 Instance Savings Plan,1,All Upfront,3634.45
+gp-16x64,0.9,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2472.44
+gp-16x64,0.9,AWS,EC2 Instance Savings Plan,3,No Upfront,2670.19
+gp-16x64,0.9,AWS,EC2 Instance Savings Plan,1,No Upfront,3894.04
+gp-16x64,0.9,AWS,EC2 Instance Savings Plan,3,All Upfront,2324.1
+mo-4x32,0.9,AWS,Compute Savings Plan,1,Partial Upfront,1332.76
+mo-4x32,0.9,AWS,Compute Savings Plan,1,No Upfront,1399.41
+mo-4x32,0.9,AWS,Compute Savings Plan,3,All Upfront,914.33
+mo-4x32,0.9,AWS,Compute Savings Plan,3,Partial Upfront,932.94
+mo-4x32,0.9,AWS,Compute Savings Plan,1,All Upfront,1306.12
+mo-4x32,0.9,AWS,Compute Savings Plan,3,No Upfront,1007.62
+mo-4x32,0.9,AWS,EC2 Instance Savings Plan,1,No Upfront,1277.72
+mo-4x32,0.9,AWS,EC2 Instance Savings Plan,3,Partial Upfront,811.25
+mo-4x32,0.9,AWS,EC2 Instance Savings Plan,1,All Upfront,1192.53
+mo-4x32,0.9,AWS,EC2 Instance Savings Plan,3,No Upfront,876.15
+mo-4x32,0.9,AWS,EC2 Instance Savings Plan,3,All Upfront,762.56
+mo-4x32,0.9,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1216.91
+mo-8x64,0.9,AWS,Compute Savings Plan,1,No Upfront,2798.89
+mo-8x64,0.9,AWS,Compute Savings Plan,1,Partial Upfront,2665.59
+mo-8x64,0.9,AWS,Compute Savings Plan,1,All Upfront,2612.3
+mo-8x64,0.9,AWS,Compute Savings Plan,3,All Upfront,1828.58
+mo-8x64,0.9,AWS,Compute Savings Plan,3,Partial Upfront,1865.88
+mo-8x64,0.9,AWS,Compute Savings Plan,3,No Upfront,2015.17
+mo-8x64,0.9,AWS,EC2 Instance Savings Plan,3,No Upfront,1752.37
+mo-8x64,0.9,AWS,EC2 Instance Savings Plan,3,All Upfront,1525.19
+mo-8x64,0.9,AWS,EC2 Instance Savings Plan,1,No Upfront,2555.51
+mo-8x64,0.9,AWS,EC2 Instance Savings Plan,1,All Upfront,2385.13
+mo-8x64,0.9,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2433.82
+mo-8x64,0.9,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1622.5
+gp-2x8,0.9,Azure,Pay-as-you-go,0,n/a,630.72
+gp-2x8,0.9,Azure,Savings plan,3,Monthly,322.51
+gp-2x8,0.9,Azure,Savings plan,1,Monthly,480.61
+gp-2x8,0.9,Azure,Reservation,1,"Total for term, shown hourly",432.5
+gp-2x8,0.9,Azure,Reservation,3,"Total for term, shown hourly",276.95
+gp-4x16,0.9,Azure,Pay-as-you-go,0,n/a,1261.44
+gp-4x16,0.9,Azure,Savings plan,3,Monthly,645.02
+gp-4x16,0.9,Azure,Savings plan,1,Monthly,961.22
+gp-4x16,0.9,Azure,Reservation,1,"Total for term, shown hourly",865.0
+gp-4x16,0.9,Azure,Reservation,3,"Total for term, shown hourly",553.61
+gp-8x32,0.9,Azure,Pay-as-you-go,0,n/a,2522.88
+gp-8x32,0.9,Azure,Savings plan,3,Monthly,1290.03
+gp-8x32,0.9,Azure,Savings plan,1,Monthly,1922.43
+gp-8x32,0.9,Azure,Reservation,1,"Total for term, shown hourly",1729.17
+gp-8x32,0.9,Azure,Reservation,3,"Total for term, shown hourly",1107.22
+gp-16x64,0.9,Azure,Pay-as-you-go,0,n/a,5045.76
+gp-16x64,0.9,Azure,Savings plan,3,Monthly,2580.07
+gp-16x64,0.9,Azure,Savings plan,1,Monthly,3844.87
+gp-16x64,0.9,Azure,Reservation,1,"Total for term, shown hourly",3459.16
+gp-16x64,0.9,Azure,Reservation,3,"Total for term, shown hourly",2214.45
+mo-4x32,0.9,Azure,Pay-as-you-go,0,n/a,1655.64
+mo-4x32,0.9,Azure,Savings plan,3,Monthly,870.68
+mo-4x32,0.9,Azure,Savings plan,1,Monthly,1243.94
+mo-4x32,0.9,Azure,Reservation,1,"Total for term, shown hourly",1085.0
+mo-4x32,0.9,Azure,Reservation,3,"Total for term, shown hourly",726.66
+mo-8x64,0.9,Azure,Pay-as-you-go,0,n/a,3311.28
+mo-8x64,0.9,Azure,Savings plan,3,Monthly,1741.37
+mo-8x64,0.9,Azure,Savings plan,1,Monthly,2487.88
+mo-8x64,0.9,Azure,Reservation,1,"Total for term, shown hourly",2170.83
+mo-8x64,0.9,Azure,Reservation,3,"Total for term, shown hourly",1453.34
+gp-2x8,0.9,OCI,Pay-as-you-go,0,n/a,302.22
+gp-4x16,0.9,OCI,Pay-as-you-go,0,n/a,604.44
+gp-8x32,0.9,OCI,Pay-as-you-go,0,n/a,1208.88
+gp-16x64,0.9,OCI,Pay-as-you-go,0,n/a,2417.76
+mo-4x32,0.9,OCI,Pay-as-you-go,0,n/a,814.68
+mo-8x64,0.9,OCI,Pay-as-you-go,0,n/a,1629.36
+gp-4x16,1.0,AWS,On-demand,0,n/a,1471.68
+gp-16x64,1.0,AWS,On-demand,0,n/a,5886.72
+mo-4x32,1.0,AWS,On-demand,0,n/a,1931.58
+gp-8x32,1.0,AWS,On-demand,0,n/a,2943.36
+mo-8x64,1.0,AWS,On-demand,0,n/a,3863.16
+gp-2x8,1.0,AWS,On-demand,0,n/a,735.84
+gp-2x8,1.0,AWS,Compute Savings Plan,1,No Upfront,540.64
+gp-2x8,1.0,AWS,Compute Savings Plan,3,All Upfront,338.65
+gp-2x8,1.0,AWS,Compute Savings Plan,1,Partial Upfront,514.87
+gp-2x8,1.0,AWS,Compute Savings Plan,3,Partial Upfront,345.51
+gp-2x8,1.0,AWS,Compute Savings Plan,3,No Upfront,373.18
+gp-2x8,1.0,AWS,Compute Savings Plan,1,All Upfront,504.58
+gp-2x8,1.0,AWS,EC2 Instance Savings Plan,1,Partial Upfront,463.55
+gp-2x8,1.0,AWS,EC2 Instance Savings Plan,1,No Upfront,486.76
+gp-2x8,1.0,AWS,EC2 Instance Savings Plan,1,All Upfront,454.28
+gp-2x8,1.0,AWS,EC2 Instance Savings Plan,3,Partial Upfront,309.08
+gp-2x8,1.0,AWS,EC2 Instance Savings Plan,3,No Upfront,333.76
+gp-2x8,1.0,AWS,EC2 Instance Savings Plan,3,All Upfront,290.54
+gp-4x16,1.0,AWS,Compute Savings Plan,1,Partial Upfront,1029.74
+gp-4x16,1.0,AWS,Compute Savings Plan,3,All Upfront,677.22
+gp-4x16,1.0,AWS,Compute Savings Plan,1,No Upfront,1081.2
+gp-4x16,1.0,AWS,Compute Savings Plan,3,Partial Upfront,691.09
+gp-4x16,1.0,AWS,Compute Savings Plan,1,All Upfront,1009.15
+gp-4x16,1.0,AWS,Compute Savings Plan,3,No Upfront,746.35
+gp-4x16,1.0,AWS,EC2 Instance Savings Plan,3,Partial Upfront,618.09
+gp-4x16,1.0,AWS,EC2 Instance Savings Plan,1,No Upfront,973.53
+gp-4x16,1.0,AWS,EC2 Instance Savings Plan,1,Partial Upfront,927.17
+gp-4x16,1.0,AWS,EC2 Instance Savings Plan,1,All Upfront,908.63
+gp-4x16,1.0,AWS,EC2 Instance Savings Plan,3,No Upfront,667.59
+gp-4x16,1.0,AWS,EC2 Instance Savings Plan,3,All Upfront,581.01
+gp-8x32,1.0,AWS,Compute Savings Plan,3,All Upfront,1354.51
+gp-8x32,1.0,AWS,Compute Savings Plan,1,Partial Upfront,2059.48
+gp-8x32,1.0,AWS,Compute Savings Plan,1,No Upfront,2162.41
+gp-8x32,1.0,AWS,Compute Savings Plan,3,Partial Upfront,1382.11
+gp-8x32,1.0,AWS,Compute Savings Plan,1,All Upfront,2018.3
+gp-8x32,1.0,AWS,Compute Savings Plan,3,No Upfront,1492.7
+gp-8x32,1.0,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1236.18
+gp-8x32,1.0,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1854.35
+gp-8x32,1.0,AWS,EC2 Instance Savings Plan,1,All Upfront,1817.26
+gp-8x32,1.0,AWS,EC2 Instance Savings Plan,1,No Upfront,1947.06
+gp-8x32,1.0,AWS,EC2 Instance Savings Plan,3,All Upfront,1162.01
+gp-8x32,1.0,AWS,EC2 Instance Savings Plan,3,No Upfront,1335.1
+gp-16x64,1.0,AWS,Compute Savings Plan,1,No Upfront,4324.89
+gp-16x64,1.0,AWS,Compute Savings Plan,1,Partial Upfront,4118.95
+gp-16x64,1.0,AWS,Compute Savings Plan,3,All Upfront,2709.03
+gp-16x64,1.0,AWS,Compute Savings Plan,3,No Upfront,2985.41
+gp-16x64,1.0,AWS,Compute Savings Plan,1,All Upfront,4036.54
+gp-16x64,1.0,AWS,Compute Savings Plan,3,Partial Upfront,2764.29
+gp-16x64,1.0,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3708.62
+gp-16x64,1.0,AWS,EC2 Instance Savings Plan,1,All Upfront,3634.45
+gp-16x64,1.0,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2472.44
+gp-16x64,1.0,AWS,EC2 Instance Savings Plan,3,No Upfront,2670.19
+gp-16x64,1.0,AWS,EC2 Instance Savings Plan,1,No Upfront,3894.04
+gp-16x64,1.0,AWS,EC2 Instance Savings Plan,3,All Upfront,2324.1
+mo-4x32,1.0,AWS,Compute Savings Plan,1,Partial Upfront,1332.76
+mo-4x32,1.0,AWS,Compute Savings Plan,1,No Upfront,1399.41
+mo-4x32,1.0,AWS,Compute Savings Plan,3,All Upfront,914.33
+mo-4x32,1.0,AWS,Compute Savings Plan,3,Partial Upfront,932.94
+mo-4x32,1.0,AWS,Compute Savings Plan,1,All Upfront,1306.12
+mo-4x32,1.0,AWS,Compute Savings Plan,3,No Upfront,1007.62
+mo-4x32,1.0,AWS,EC2 Instance Savings Plan,1,No Upfront,1277.72
+mo-4x32,1.0,AWS,EC2 Instance Savings Plan,3,Partial Upfront,811.25
+mo-4x32,1.0,AWS,EC2 Instance Savings Plan,1,All Upfront,1192.53
+mo-4x32,1.0,AWS,EC2 Instance Savings Plan,3,No Upfront,876.15
+mo-4x32,1.0,AWS,EC2 Instance Savings Plan,3,All Upfront,762.56
+mo-4x32,1.0,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1216.91
+mo-8x64,1.0,AWS,Compute Savings Plan,1,No Upfront,2798.89
+mo-8x64,1.0,AWS,Compute Savings Plan,1,Partial Upfront,2665.59
+mo-8x64,1.0,AWS,Compute Savings Plan,1,All Upfront,2612.3
+mo-8x64,1.0,AWS,Compute Savings Plan,3,All Upfront,1828.58
+mo-8x64,1.0,AWS,Compute Savings Plan,3,Partial Upfront,1865.88
+mo-8x64,1.0,AWS,Compute Savings Plan,3,No Upfront,2015.17
+mo-8x64,1.0,AWS,EC2 Instance Savings Plan,3,No Upfront,1752.37
+mo-8x64,1.0,AWS,EC2 Instance Savings Plan,3,All Upfront,1525.19
+mo-8x64,1.0,AWS,EC2 Instance Savings Plan,1,No Upfront,2555.51
+mo-8x64,1.0,AWS,EC2 Instance Savings Plan,1,All Upfront,2385.13
+mo-8x64,1.0,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2433.82
+mo-8x64,1.0,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1622.5
+gp-2x8,1.0,Azure,Pay-as-you-go,0,n/a,700.8
+gp-2x8,1.0,Azure,Savings plan,3,Monthly,322.51
+gp-2x8,1.0,Azure,Savings plan,1,Monthly,480.61
+gp-2x8,1.0,Azure,Reservation,1,"Total for term, shown hourly",432.5
+gp-2x8,1.0,Azure,Reservation,3,"Total for term, shown hourly",276.95
+gp-4x16,1.0,Azure,Pay-as-you-go,0,n/a,1401.6
+gp-4x16,1.0,Azure,Savings plan,3,Monthly,645.02
+gp-4x16,1.0,Azure,Savings plan,1,Monthly,961.22
+gp-4x16,1.0,Azure,Reservation,1,"Total for term, shown hourly",865.0
+gp-4x16,1.0,Azure,Reservation,3,"Total for term, shown hourly",553.61
+gp-8x32,1.0,Azure,Pay-as-you-go,0,n/a,2803.2
+gp-8x32,1.0,Azure,Savings plan,3,Monthly,1290.03
+gp-8x32,1.0,Azure,Savings plan,1,Monthly,1922.43
+gp-8x32,1.0,Azure,Reservation,1,"Total for term, shown hourly",1729.17
+gp-8x32,1.0,Azure,Reservation,3,"Total for term, shown hourly",1107.22
+gp-16x64,1.0,Azure,Pay-as-you-go,0,n/a,5606.4
+gp-16x64,1.0,Azure,Savings plan,3,Monthly,2580.07
+gp-16x64,1.0,Azure,Savings plan,1,Monthly,3844.87
+gp-16x64,1.0,Azure,Reservation,1,"Total for term, shown hourly",3459.16
+gp-16x64,1.0,Azure,Reservation,3,"Total for term, shown hourly",2214.45
+mo-4x32,1.0,Azure,Pay-as-you-go,0,n/a,1839.6
+mo-4x32,1.0,Azure,Savings plan,3,Monthly,870.68
+mo-4x32,1.0,Azure,Savings plan,1,Monthly,1243.94
+mo-4x32,1.0,Azure,Reservation,1,"Total for term, shown hourly",1085.0
+mo-4x32,1.0,Azure,Reservation,3,"Total for term, shown hourly",726.66
+mo-8x64,1.0,Azure,Pay-as-you-go,0,n/a,3679.2
+mo-8x64,1.0,Azure,Savings plan,3,Monthly,1741.37
+mo-8x64,1.0,Azure,Savings plan,1,Monthly,2487.88
+mo-8x64,1.0,Azure,Reservation,1,"Total for term, shown hourly",2170.83
+mo-8x64,1.0,Azure,Reservation,3,"Total for term, shown hourly",1453.34
+gp-2x8,1.0,OCI,Pay-as-you-go,0,n/a,335.8
+gp-4x16,1.0,OCI,Pay-as-you-go,0,n/a,671.6
+gp-8x32,1.0,OCI,Pay-as-you-go,0,n/a,1343.2
+gp-16x64,1.0,OCI,Pay-as-you-go,0,n/a,2686.4
+mo-4x32,1.0,OCI,Pay-as-you-go,0,n/a,905.2
+mo-8x64,1.0,OCI,Pay-as-you-go,0,n/a,1810.4
+gp-4x16,1.1,AWS,On-demand,0,n/a,1618.85
+gp-16x64,1.1,AWS,On-demand,0,n/a,6475.39
+mo-4x32,1.1,AWS,On-demand,0,n/a,2124.74
+gp-8x32,1.1,AWS,On-demand,0,n/a,3237.7
+mo-8x64,1.1,AWS,On-demand,0,n/a,4249.48
+gp-2x8,1.1,AWS,On-demand,0,n/a,809.42
+gp-2x8,1.1,AWS,Compute Savings Plan,1,No Upfront,614.22
+gp-2x8,1.1,AWS,Compute Savings Plan,3,All Upfront,412.23
+gp-2x8,1.1,AWS,Compute Savings Plan,1,Partial Upfront,588.45
+gp-2x8,1.1,AWS,Compute Savings Plan,3,Partial Upfront,419.09
+gp-2x8,1.1,AWS,Compute Savings Plan,3,No Upfront,446.76
+gp-2x8,1.1,AWS,Compute Savings Plan,1,All Upfront,578.16
+gp-2x8,1.1,AWS,EC2 Instance Savings Plan,1,Partial Upfront,537.13
+gp-2x8,1.1,AWS,EC2 Instance Savings Plan,1,No Upfront,560.35
+gp-2x8,1.1,AWS,EC2 Instance Savings Plan,1,All Upfront,527.86
+gp-2x8,1.1,AWS,EC2 Instance Savings Plan,3,Partial Upfront,382.67
+gp-2x8,1.1,AWS,EC2 Instance Savings Plan,3,No Upfront,407.34
+gp-2x8,1.1,AWS,EC2 Instance Savings Plan,3,All Upfront,364.12
+gp-4x16,1.1,AWS,Compute Savings Plan,1,Partial Upfront,1176.91
+gp-4x16,1.1,AWS,Compute Savings Plan,3,All Upfront,824.39
+gp-4x16,1.1,AWS,Compute Savings Plan,1,No Upfront,1228.37
+gp-4x16,1.1,AWS,Compute Savings Plan,3,Partial Upfront,838.26
+gp-4x16,1.1,AWS,Compute Savings Plan,1,All Upfront,1156.32
+gp-4x16,1.1,AWS,Compute Savings Plan,3,No Upfront,893.52
+gp-4x16,1.1,AWS,EC2 Instance Savings Plan,3,Partial Upfront,765.26
+gp-4x16,1.1,AWS,EC2 Instance Savings Plan,1,No Upfront,1120.7
+gp-4x16,1.1,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1074.34
+gp-4x16,1.1,AWS,EC2 Instance Savings Plan,1,All Upfront,1055.8
+gp-4x16,1.1,AWS,EC2 Instance Savings Plan,3,No Upfront,814.75
+gp-4x16,1.1,AWS,EC2 Instance Savings Plan,3,All Upfront,728.17
+gp-8x32,1.1,AWS,Compute Savings Plan,3,All Upfront,1648.85
+gp-8x32,1.1,AWS,Compute Savings Plan,1,Partial Upfront,2353.81
+gp-8x32,1.1,AWS,Compute Savings Plan,1,No Upfront,2456.74
+gp-8x32,1.1,AWS,Compute Savings Plan,3,Partial Upfront,1676.44
+gp-8x32,1.1,AWS,Compute Savings Plan,1,All Upfront,2312.64
+gp-8x32,1.1,AWS,Compute Savings Plan,3,No Upfront,1787.04
+gp-8x32,1.1,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1530.52
+gp-8x32,1.1,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2148.68
+gp-8x32,1.1,AWS,EC2 Instance Savings Plan,1,All Upfront,2111.6
+gp-8x32,1.1,AWS,EC2 Instance Savings Plan,1,No Upfront,2241.39
+gp-8x32,1.1,AWS,EC2 Instance Savings Plan,3,All Upfront,1456.35
+gp-8x32,1.1,AWS,EC2 Instance Savings Plan,3,No Upfront,1629.43
+gp-16x64,1.1,AWS,Compute Savings Plan,1,No Upfront,4913.56
+gp-16x64,1.1,AWS,Compute Savings Plan,1,Partial Upfront,4707.62
+gp-16x64,1.1,AWS,Compute Savings Plan,3,All Upfront,3297.7
+gp-16x64,1.1,AWS,Compute Savings Plan,3,No Upfront,3574.08
+gp-16x64,1.1,AWS,Compute Savings Plan,1,All Upfront,4625.21
+gp-16x64,1.1,AWS,Compute Savings Plan,3,Partial Upfront,3352.96
+gp-16x64,1.1,AWS,EC2 Instance Savings Plan,1,Partial Upfront,4297.29
+gp-16x64,1.1,AWS,EC2 Instance Savings Plan,1,All Upfront,4223.12
+gp-16x64,1.1,AWS,EC2 Instance Savings Plan,3,Partial Upfront,3061.11
+gp-16x64,1.1,AWS,EC2 Instance Savings Plan,3,No Upfront,3258.87
+gp-16x64,1.1,AWS,EC2 Instance Savings Plan,1,No Upfront,4482.71
+gp-16x64,1.1,AWS,EC2 Instance Savings Plan,3,All Upfront,2912.77
+mo-4x32,1.1,AWS,Compute Savings Plan,1,Partial Upfront,1525.92
+mo-4x32,1.1,AWS,Compute Savings Plan,1,No Upfront,1592.57
+mo-4x32,1.1,AWS,Compute Savings Plan,3,All Upfront,1107.48
+mo-4x32,1.1,AWS,Compute Savings Plan,3,Partial Upfront,1126.1
+mo-4x32,1.1,AWS,Compute Savings Plan,1,All Upfront,1499.27
+mo-4x32,1.1,AWS,Compute Savings Plan,3,No Upfront,1200.78
+mo-4x32,1.1,AWS,EC2 Instance Savings Plan,1,No Upfront,1470.88
+mo-4x32,1.1,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1004.41
+mo-4x32,1.1,AWS,EC2 Instance Savings Plan,1,All Upfront,1385.69
+mo-4x32,1.1,AWS,EC2 Instance Savings Plan,3,No Upfront,1069.3
+mo-4x32,1.1,AWS,EC2 Instance Savings Plan,3,All Upfront,955.72
+mo-4x32,1.1,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1410.07
+mo-8x64,1.1,AWS,Compute Savings Plan,1,No Upfront,3185.21
+mo-8x64,1.1,AWS,Compute Savings Plan,1,Partial Upfront,3051.91
+mo-8x64,1.1,AWS,Compute Savings Plan,1,All Upfront,2998.62
+mo-8x64,1.1,AWS,Compute Savings Plan,3,All Upfront,2214.89
+mo-8x64,1.1,AWS,Compute Savings Plan,3,Partial Upfront,2252.2
+mo-8x64,1.1,AWS,Compute Savings Plan,3,No Upfront,2401.48
+mo-8x64,1.1,AWS,EC2 Instance Savings Plan,3,No Upfront,2138.68
+mo-8x64,1.1,AWS,EC2 Instance Savings Plan,3,All Upfront,1911.51
+mo-8x64,1.1,AWS,EC2 Instance Savings Plan,1,No Upfront,2941.83
+mo-8x64,1.1,AWS,EC2 Instance Savings Plan,1,All Upfront,2771.45
+mo-8x64,1.1,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2820.14
+mo-8x64,1.1,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2008.81
+gp-2x8,1.1,Azure,Pay-as-you-go,0,n/a,770.88
+gp-2x8,1.1,Azure,Savings plan,3,Monthly,392.59
+gp-2x8,1.1,Azure,Savings plan,1,Monthly,550.69
+gp-2x8,1.1,Azure,Reservation,1,"Total for term, shown hourly",502.58
+gp-2x8,1.1,Azure,Reservation,3,"Total for term, shown hourly",347.03
+gp-4x16,1.1,Azure,Pay-as-you-go,0,n/a,1541.76
+gp-4x16,1.1,Azure,Savings plan,3,Monthly,785.18
+gp-4x16,1.1,Azure,Savings plan,1,Monthly,1101.38
+gp-4x16,1.1,Azure,Reservation,1,"Total for term, shown hourly",1005.16
+gp-4x16,1.1,Azure,Reservation,3,"Total for term, shown hourly",693.77
+gp-8x32,1.1,Azure,Pay-as-you-go,0,n/a,3083.52
+gp-8x32,1.1,Azure,Savings plan,3,Monthly,1570.35
+gp-8x32,1.1,Azure,Savings plan,1,Monthly,2202.75
+gp-8x32,1.1,Azure,Reservation,1,"Total for term, shown hourly",2009.49
+gp-8x32,1.1,Azure,Reservation,3,"Total for term, shown hourly",1387.54
+gp-16x64,1.1,Azure,Pay-as-you-go,0,n/a,6167.04
+gp-16x64,1.1,Azure,Savings plan,3,Monthly,3140.71
+gp-16x64,1.1,Azure,Savings plan,1,Monthly,4405.51
+gp-16x64,1.1,Azure,Reservation,1,"Total for term, shown hourly",4019.8
+gp-16x64,1.1,Azure,Reservation,3,"Total for term, shown hourly",2775.09
+mo-4x32,1.1,Azure,Pay-as-you-go,0,n/a,2023.56
+mo-4x32,1.1,Azure,Savings plan,3,Monthly,1054.64
+mo-4x32,1.1,Azure,Savings plan,1,Monthly,1427.9
+mo-4x32,1.1,Azure,Reservation,1,"Total for term, shown hourly",1268.96
+mo-4x32,1.1,Azure,Reservation,3,"Total for term, shown hourly",910.62
+mo-8x64,1.1,Azure,Pay-as-you-go,0,n/a,4047.12
+mo-8x64,1.1,Azure,Savings plan,3,Monthly,2109.29
+mo-8x64,1.1,Azure,Savings plan,1,Monthly,2855.8
+mo-8x64,1.1,Azure,Reservation,1,"Total for term, shown hourly",2538.75
+mo-8x64,1.1,Azure,Reservation,3,"Total for term, shown hourly",1821.26
+gp-2x8,1.1,OCI,Pay-as-you-go,0,n/a,369.38
+gp-4x16,1.1,OCI,Pay-as-you-go,0,n/a,738.76
+gp-8x32,1.1,OCI,Pay-as-you-go,0,n/a,1477.52
+gp-16x64,1.1,OCI,Pay-as-you-go,0,n/a,2955.04
+mo-4x32,1.1,OCI,Pay-as-you-go,0,n/a,995.72
+mo-8x64,1.1,OCI,Pay-as-you-go,0,n/a,1991.44
+gp-4x16,1.2,AWS,On-demand,0,n/a,1766.02
+gp-16x64,1.2,AWS,On-demand,0,n/a,7064.06
+mo-4x32,1.2,AWS,On-demand,0,n/a,2317.9
+gp-8x32,1.2,AWS,On-demand,0,n/a,3532.03
+mo-8x64,1.2,AWS,On-demand,0,n/a,4635.79
+gp-2x8,1.2,AWS,On-demand,0,n/a,883.01
+gp-2x8,1.2,AWS,Compute Savings Plan,1,No Upfront,687.81
+gp-2x8,1.2,AWS,Compute Savings Plan,3,All Upfront,485.81
+gp-2x8,1.2,AWS,Compute Savings Plan,1,Partial Upfront,662.04
+gp-2x8,1.2,AWS,Compute Savings Plan,3,Partial Upfront,492.68
+gp-2x8,1.2,AWS,Compute Savings Plan,3,No Upfront,520.34
+gp-2x8,1.2,AWS,Compute Savings Plan,1,All Upfront,651.74
+gp-2x8,1.2,AWS,EC2 Instance Savings Plan,1,Partial Upfront,610.72
+gp-2x8,1.2,AWS,EC2 Instance Savings Plan,1,No Upfront,633.93
+gp-2x8,1.2,AWS,EC2 Instance Savings Plan,1,All Upfront,601.45
+gp-2x8,1.2,AWS,EC2 Instance Savings Plan,3,Partial Upfront,456.25
+gp-2x8,1.2,AWS,EC2 Instance Savings Plan,3,No Upfront,480.92
+gp-2x8,1.2,AWS,EC2 Instance Savings Plan,3,All Upfront,437.71
+gp-4x16,1.2,AWS,Compute Savings Plan,1,Partial Upfront,1324.07
+gp-4x16,1.2,AWS,Compute Savings Plan,3,All Upfront,971.56
+gp-4x16,1.2,AWS,Compute Savings Plan,1,No Upfront,1375.54
+gp-4x16,1.2,AWS,Compute Savings Plan,3,Partial Upfront,985.43
+gp-4x16,1.2,AWS,Compute Savings Plan,1,All Upfront,1303.49
+gp-4x16,1.2,AWS,Compute Savings Plan,3,No Upfront,1040.69
+gp-4x16,1.2,AWS,EC2 Instance Savings Plan,3,Partial Upfront,912.43
+gp-4x16,1.2,AWS,EC2 Instance Savings Plan,1,No Upfront,1267.86
+gp-4x16,1.2,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1221.51
+gp-4x16,1.2,AWS,EC2 Instance Savings Plan,1,All Upfront,1202.97
+gp-4x16,1.2,AWS,EC2 Instance Savings Plan,3,No Upfront,961.92
+gp-4x16,1.2,AWS,EC2 Instance Savings Plan,3,All Upfront,875.34
+gp-8x32,1.2,AWS,Compute Savings Plan,3,All Upfront,1943.19
+gp-8x32,1.2,AWS,Compute Savings Plan,1,Partial Upfront,2648.15
+gp-8x32,1.2,AWS,Compute Savings Plan,1,No Upfront,2751.08
+gp-8x32,1.2,AWS,Compute Savings Plan,3,Partial Upfront,1970.78
+gp-8x32,1.2,AWS,Compute Savings Plan,1,All Upfront,2606.98
+gp-8x32,1.2,AWS,Compute Savings Plan,3,No Upfront,2081.38
+gp-8x32,1.2,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1824.85
+gp-8x32,1.2,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2443.02
+gp-8x32,1.2,AWS,EC2 Instance Savings Plan,1,All Upfront,2405.93
+gp-8x32,1.2,AWS,EC2 Instance Savings Plan,1,No Upfront,2535.73
+gp-8x32,1.2,AWS,EC2 Instance Savings Plan,3,All Upfront,1750.69
+gp-8x32,1.2,AWS,EC2 Instance Savings Plan,3,No Upfront,1923.77
+gp-16x64,1.2,AWS,Compute Savings Plan,1,No Upfront,5502.23
+gp-16x64,1.2,AWS,Compute Savings Plan,1,Partial Upfront,5296.3
+gp-16x64,1.2,AWS,Compute Savings Plan,3,All Upfront,3886.37
+gp-16x64,1.2,AWS,Compute Savings Plan,3,No Upfront,4162.75
+gp-16x64,1.2,AWS,Compute Savings Plan,1,All Upfront,5213.88
+gp-16x64,1.2,AWS,Compute Savings Plan,3,Partial Upfront,3941.64
+gp-16x64,1.2,AWS,EC2 Instance Savings Plan,1,Partial Upfront,4885.96
+gp-16x64,1.2,AWS,EC2 Instance Savings Plan,1,All Upfront,4811.8
+gp-16x64,1.2,AWS,EC2 Instance Savings Plan,3,Partial Upfront,3649.78
+gp-16x64,1.2,AWS,EC2 Instance Savings Plan,3,No Upfront,3847.54
+gp-16x64,1.2,AWS,EC2 Instance Savings Plan,1,No Upfront,5071.38
+gp-16x64,1.2,AWS,EC2 Instance Savings Plan,3,All Upfront,3501.45
+mo-4x32,1.2,AWS,Compute Savings Plan,1,Partial Upfront,1719.08
+mo-4x32,1.2,AWS,Compute Savings Plan,1,No Upfront,1785.73
+mo-4x32,1.2,AWS,Compute Savings Plan,3,All Upfront,1300.64
+mo-4x32,1.2,AWS,Compute Savings Plan,3,Partial Upfront,1319.26
+mo-4x32,1.2,AWS,Compute Savings Plan,1,All Upfront,1692.43
+mo-4x32,1.2,AWS,Compute Savings Plan,3,No Upfront,1393.94
+mo-4x32,1.2,AWS,EC2 Instance Savings Plan,1,No Upfront,1664.03
+mo-4x32,1.2,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1197.57
+mo-4x32,1.2,AWS,EC2 Instance Savings Plan,1,All Upfront,1578.84
+mo-4x32,1.2,AWS,EC2 Instance Savings Plan,3,No Upfront,1262.46
+mo-4x32,1.2,AWS,EC2 Instance Savings Plan,3,All Upfront,1148.87
+mo-4x32,1.2,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1603.23
+mo-8x64,1.2,AWS,Compute Savings Plan,1,No Upfront,3571.53
+mo-8x64,1.2,AWS,Compute Savings Plan,1,Partial Upfront,3438.23
+mo-8x64,1.2,AWS,Compute Savings Plan,1,All Upfront,3384.94
+mo-8x64,1.2,AWS,Compute Savings Plan,3,All Upfront,2601.21
+mo-8x64,1.2,AWS,Compute Savings Plan,3,Partial Upfront,2638.51
+mo-8x64,1.2,AWS,Compute Savings Plan,3,No Upfront,2787.8
+mo-8x64,1.2,AWS,EC2 Instance Savings Plan,3,No Upfront,2525.0
+mo-8x64,1.2,AWS,EC2 Instance Savings Plan,3,All Upfront,2297.82
+mo-8x64,1.2,AWS,EC2 Instance Savings Plan,1,No Upfront,3328.14
+mo-8x64,1.2,AWS,EC2 Instance Savings Plan,1,All Upfront,3157.76
+mo-8x64,1.2,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3206.45
+mo-8x64,1.2,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2395.13
+gp-2x8,1.2,Azure,Pay-as-you-go,0,n/a,840.96
+gp-2x8,1.2,Azure,Savings plan,3,Monthly,462.67
+gp-2x8,1.2,Azure,Savings plan,1,Monthly,620.77
+gp-2x8,1.2,Azure,Reservation,1,"Total for term, shown hourly",572.66
+gp-2x8,1.2,Azure,Reservation,3,"Total for term, shown hourly",417.11
+gp-4x16,1.2,Azure,Pay-as-you-go,0,n/a,1681.92
+gp-4x16,1.2,Azure,Savings plan,3,Monthly,925.34
+gp-4x16,1.2,Azure,Savings plan,1,Monthly,1241.54
+gp-4x16,1.2,Azure,Reservation,1,"Total for term, shown hourly",1145.32
+gp-4x16,1.2,Azure,Reservation,3,"Total for term, shown hourly",833.93
+gp-8x32,1.2,Azure,Pay-as-you-go,0,n/a,3363.84
+gp-8x32,1.2,Azure,Savings plan,3,Monthly,1850.67
+gp-8x32,1.2,Azure,Savings plan,1,Monthly,2483.07
+gp-8x32,1.2,Azure,Reservation,1,"Total for term, shown hourly",2289.81
+gp-8x32,1.2,Azure,Reservation,3,"Total for term, shown hourly",1667.86
+gp-16x64,1.2,Azure,Pay-as-you-go,0,n/a,6727.68
+gp-16x64,1.2,Azure,Savings plan,3,Monthly,3701.35
+gp-16x64,1.2,Azure,Savings plan,1,Monthly,4966.15
+gp-16x64,1.2,Azure,Reservation,1,"Total for term, shown hourly",4580.44
+gp-16x64,1.2,Azure,Reservation,3,"Total for term, shown hourly",3335.73
+mo-4x32,1.2,Azure,Pay-as-you-go,0,n/a,2207.52
+mo-4x32,1.2,Azure,Savings plan,3,Monthly,1238.6
+mo-4x32,1.2,Azure,Savings plan,1,Monthly,1611.86
+mo-4x32,1.2,Azure,Reservation,1,"Total for term, shown hourly",1452.92
+mo-4x32,1.2,Azure,Reservation,3,"Total for term, shown hourly",1094.58
+mo-8x64,1.2,Azure,Pay-as-you-go,0,n/a,4415.04
+mo-8x64,1.2,Azure,Savings plan,3,Monthly,2477.21
+mo-8x64,1.2,Azure,Savings plan,1,Monthly,3223.72
+mo-8x64,1.2,Azure,Reservation,1,"Total for term, shown hourly",2906.67
+mo-8x64,1.2,Azure,Reservation,3,"Total for term, shown hourly",2189.18
+gp-2x8,1.2,OCI,Pay-as-you-go,0,n/a,402.96
+gp-4x16,1.2,OCI,Pay-as-you-go,0,n/a,805.92
+gp-8x32,1.2,OCI,Pay-as-you-go,0,n/a,1611.84
+gp-16x64,1.2,OCI,Pay-as-you-go,0,n/a,3223.68
+mo-4x32,1.2,OCI,Pay-as-you-go,0,n/a,1086.24
+mo-8x64,1.2,OCI,Pay-as-you-go,0,n/a,2172.48
+gp-4x16,1.3,AWS,On-demand,0,n/a,1913.18
+gp-16x64,1.3,AWS,On-demand,0,n/a,7652.74
+mo-4x32,1.3,AWS,On-demand,0,n/a,2511.05
+gp-8x32,1.3,AWS,On-demand,0,n/a,3826.37
+mo-8x64,1.3,AWS,On-demand,0,n/a,5022.11
+gp-2x8,1.3,AWS,On-demand,0,n/a,956.59
+gp-2x8,1.3,AWS,Compute Savings Plan,1,No Upfront,761.39
+gp-2x8,1.3,AWS,Compute Savings Plan,3,All Upfront,559.4
+gp-2x8,1.3,AWS,Compute Savings Plan,1,Partial Upfront,735.62
+gp-2x8,1.3,AWS,Compute Savings Plan,3,Partial Upfront,566.26
+gp-2x8,1.3,AWS,Compute Savings Plan,3,No Upfront,593.93
+gp-2x8,1.3,AWS,Compute Savings Plan,1,All Upfront,725.33
+gp-2x8,1.3,AWS,EC2 Instance Savings Plan,1,Partial Upfront,684.3
+gp-2x8,1.3,AWS,EC2 Instance Savings Plan,1,No Upfront,707.52
+gp-2x8,1.3,AWS,EC2 Instance Savings Plan,1,All Upfront,675.03
+gp-2x8,1.3,AWS,EC2 Instance Savings Plan,3,Partial Upfront,529.83
+gp-2x8,1.3,AWS,EC2 Instance Savings Plan,3,No Upfront,554.51
+gp-2x8,1.3,AWS,EC2 Instance Savings Plan,3,All Upfront,511.29
+gp-4x16,1.3,AWS,Compute Savings Plan,1,Partial Upfront,1471.24
+gp-4x16,1.3,AWS,Compute Savings Plan,3,All Upfront,1118.72
+gp-4x16,1.3,AWS,Compute Savings Plan,1,No Upfront,1522.71
+gp-4x16,1.3,AWS,Compute Savings Plan,3,Partial Upfront,1132.6
+gp-4x16,1.3,AWS,Compute Savings Plan,1,All Upfront,1450.66
+gp-4x16,1.3,AWS,Compute Savings Plan,3,No Upfront,1187.86
+gp-4x16,1.3,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1059.6
+gp-4x16,1.3,AWS,EC2 Instance Savings Plan,1,No Upfront,1415.03
+gp-4x16,1.3,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1368.68
+gp-4x16,1.3,AWS,EC2 Instance Savings Plan,1,All Upfront,1350.13
+gp-4x16,1.3,AWS,EC2 Instance Savings Plan,3,No Upfront,1109.09
+gp-4x16,1.3,AWS,EC2 Instance Savings Plan,3,All Upfront,1022.51
+gp-8x32,1.3,AWS,Compute Savings Plan,3,All Upfront,2237.52
+gp-8x32,1.3,AWS,Compute Savings Plan,1,Partial Upfront,2942.48
+gp-8x32,1.3,AWS,Compute Savings Plan,1,No Upfront,3045.41
+gp-8x32,1.3,AWS,Compute Savings Plan,3,Partial Upfront,2265.12
+gp-8x32,1.3,AWS,Compute Savings Plan,1,All Upfront,2901.31
+gp-8x32,1.3,AWS,Compute Savings Plan,3,No Upfront,2375.71
+gp-8x32,1.3,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2119.19
+gp-8x32,1.3,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2737.35
+gp-8x32,1.3,AWS,EC2 Instance Savings Plan,1,All Upfront,2700.27
+gp-8x32,1.3,AWS,EC2 Instance Savings Plan,1,No Upfront,2830.06
+gp-8x32,1.3,AWS,EC2 Instance Savings Plan,3,All Upfront,2045.02
+gp-8x32,1.3,AWS,EC2 Instance Savings Plan,3,No Upfront,2218.11
+gp-16x64,1.3,AWS,Compute Savings Plan,1,No Upfront,6090.9
+gp-16x64,1.3,AWS,Compute Savings Plan,1,Partial Upfront,5884.97
+gp-16x64,1.3,AWS,Compute Savings Plan,3,All Upfront,4475.05
+gp-16x64,1.3,AWS,Compute Savings Plan,3,No Upfront,4751.42
+gp-16x64,1.3,AWS,Compute Savings Plan,1,All Upfront,5802.55
+gp-16x64,1.3,AWS,Compute Savings Plan,3,Partial Upfront,4530.31
+gp-16x64,1.3,AWS,EC2 Instance Savings Plan,1,Partial Upfront,5474.64
+gp-16x64,1.3,AWS,EC2 Instance Savings Plan,1,All Upfront,5400.47
+gp-16x64,1.3,AWS,EC2 Instance Savings Plan,3,Partial Upfront,4238.45
+gp-16x64,1.3,AWS,EC2 Instance Savings Plan,3,No Upfront,4436.21
+gp-16x64,1.3,AWS,EC2 Instance Savings Plan,1,No Upfront,5660.06
+gp-16x64,1.3,AWS,EC2 Instance Savings Plan,3,All Upfront,4090.12
+mo-4x32,1.3,AWS,Compute Savings Plan,1,Partial Upfront,1912.24
+mo-4x32,1.3,AWS,Compute Savings Plan,1,No Upfront,1978.88
+mo-4x32,1.3,AWS,Compute Savings Plan,3,All Upfront,1493.8
+mo-4x32,1.3,AWS,Compute Savings Plan,3,Partial Upfront,1512.41
+mo-4x32,1.3,AWS,Compute Savings Plan,1,All Upfront,1885.59
+mo-4x32,1.3,AWS,Compute Savings Plan,3,No Upfront,1587.09
+mo-4x32,1.3,AWS,EC2 Instance Savings Plan,1,No Upfront,1857.19
+mo-4x32,1.3,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1390.72
+mo-4x32,1.3,AWS,EC2 Instance Savings Plan,1,All Upfront,1772.0
+mo-4x32,1.3,AWS,EC2 Instance Savings Plan,3,No Upfront,1455.62
+mo-4x32,1.3,AWS,EC2 Instance Savings Plan,3,All Upfront,1342.03
+mo-4x32,1.3,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1796.38
+mo-8x64,1.3,AWS,Compute Savings Plan,1,No Upfront,3957.84
+mo-8x64,1.3,AWS,Compute Savings Plan,1,Partial Upfront,3824.54
+mo-8x64,1.3,AWS,Compute Savings Plan,1,All Upfront,3771.25
+mo-8x64,1.3,AWS,Compute Savings Plan,3,All Upfront,2987.53
+mo-8x64,1.3,AWS,Compute Savings Plan,3,Partial Upfront,3024.83
+mo-8x64,1.3,AWS,Compute Savings Plan,3,No Upfront,3174.11
+mo-8x64,1.3,AWS,EC2 Instance Savings Plan,3,No Upfront,2911.31
+mo-8x64,1.3,AWS,EC2 Instance Savings Plan,3,All Upfront,2684.14
+mo-8x64,1.3,AWS,EC2 Instance Savings Plan,1,No Upfront,3714.46
+mo-8x64,1.3,AWS,EC2 Instance Savings Plan,1,All Upfront,3544.08
+mo-8x64,1.3,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3592.77
+mo-8x64,1.3,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2781.45
+gp-2x8,1.3,Azure,Pay-as-you-go,0,n/a,911.04
+gp-2x8,1.3,Azure,Savings plan,3,Monthly,532.75
+gp-2x8,1.3,Azure,Savings plan,1,Monthly,690.85
+gp-2x8,1.3,Azure,Reservation,1,"Total for term, shown hourly",642.74
+gp-2x8,1.3,Azure,Reservation,3,"Total for term, shown hourly",487.19
+gp-4x16,1.3,Azure,Pay-as-you-go,0,n/a,1822.08
+gp-4x16,1.3,Azure,Savings plan,3,Monthly,1065.5
+gp-4x16,1.3,Azure,Savings plan,1,Monthly,1381.7
+gp-4x16,1.3,Azure,Reservation,1,"Total for term, shown hourly",1285.48
+gp-4x16,1.3,Azure,Reservation,3,"Total for term, shown hourly",974.09
+gp-8x32,1.3,Azure,Pay-as-you-go,0,n/a,3644.16
+gp-8x32,1.3,Azure,Savings plan,3,Monthly,2130.99
+gp-8x32,1.3,Azure,Savings plan,1,Monthly,2763.39
+gp-8x32,1.3,Azure,Reservation,1,"Total for term, shown hourly",2570.13
+gp-8x32,1.3,Azure,Reservation,3,"Total for term, shown hourly",1948.18
+gp-16x64,1.3,Azure,Pay-as-you-go,0,n/a,7288.32
+gp-16x64,1.3,Azure,Savings plan,3,Monthly,4261.99
+gp-16x64,1.3,Azure,Savings plan,1,Monthly,5526.79
+gp-16x64,1.3,Azure,Reservation,1,"Total for term, shown hourly",5141.08
+gp-16x64,1.3,Azure,Reservation,3,"Total for term, shown hourly",3896.37
+mo-4x32,1.3,Azure,Pay-as-you-go,0,n/a,2391.48
+mo-4x32,1.3,Azure,Savings plan,3,Monthly,1422.56
+mo-4x32,1.3,Azure,Savings plan,1,Monthly,1795.82
+mo-4x32,1.3,Azure,Reservation,1,"Total for term, shown hourly",1636.88
+mo-4x32,1.3,Azure,Reservation,3,"Total for term, shown hourly",1278.54
+mo-8x64,1.3,Azure,Pay-as-you-go,0,n/a,4782.96
+mo-8x64,1.3,Azure,Savings plan,3,Monthly,2845.13
+mo-8x64,1.3,Azure,Savings plan,1,Monthly,3591.64
+mo-8x64,1.3,Azure,Reservation,1,"Total for term, shown hourly",3274.59
+mo-8x64,1.3,Azure,Reservation,3,"Total for term, shown hourly",2557.1
+gp-2x8,1.3,OCI,Pay-as-you-go,0,n/a,436.54
+gp-4x16,1.3,OCI,Pay-as-you-go,0,n/a,873.08
+gp-8x32,1.3,OCI,Pay-as-you-go,0,n/a,1746.16
+gp-16x64,1.3,OCI,Pay-as-you-go,0,n/a,3492.32
+mo-4x32,1.3,OCI,Pay-as-you-go,0,n/a,1176.76
+mo-8x64,1.3,OCI,Pay-as-you-go,0,n/a,2353.52
+gp-4x16,1.4,AWS,On-demand,0,n/a,2060.35
+gp-16x64,1.4,AWS,On-demand,0,n/a,8241.41
+mo-4x32,1.4,AWS,On-demand,0,n/a,2704.21
+gp-8x32,1.4,AWS,On-demand,0,n/a,4120.7
+mo-8x64,1.4,AWS,On-demand,0,n/a,5408.42
+gp-2x8,1.4,AWS,On-demand,0,n/a,1030.18
+gp-2x8,1.4,AWS,Compute Savings Plan,1,No Upfront,834.97
+gp-2x8,1.4,AWS,Compute Savings Plan,3,All Upfront,632.98
+gp-2x8,1.4,AWS,Compute Savings Plan,1,Partial Upfront,809.2
+gp-2x8,1.4,AWS,Compute Savings Plan,3,Partial Upfront,639.85
+gp-2x8,1.4,AWS,Compute Savings Plan,3,No Upfront,667.51
+gp-2x8,1.4,AWS,Compute Savings Plan,1,All Upfront,798.91
+gp-2x8,1.4,AWS,EC2 Instance Savings Plan,1,Partial Upfront,757.89
+gp-2x8,1.4,AWS,EC2 Instance Savings Plan,1,No Upfront,781.1
+gp-2x8,1.4,AWS,EC2 Instance Savings Plan,1,All Upfront,748.62
+gp-2x8,1.4,AWS,EC2 Instance Savings Plan,3,Partial Upfront,603.42
+gp-2x8,1.4,AWS,EC2 Instance Savings Plan,3,No Upfront,628.09
+gp-2x8,1.4,AWS,EC2 Instance Savings Plan,3,All Upfront,584.88
+gp-4x16,1.4,AWS,Compute Savings Plan,1,Partial Upfront,1618.41
+gp-4x16,1.4,AWS,Compute Savings Plan,3,All Upfront,1265.89
+gp-4x16,1.4,AWS,Compute Savings Plan,1,No Upfront,1669.88
+gp-4x16,1.4,AWS,Compute Savings Plan,3,Partial Upfront,1279.76
+gp-4x16,1.4,AWS,Compute Savings Plan,1,All Upfront,1597.82
+gp-4x16,1.4,AWS,Compute Savings Plan,3,No Upfront,1335.02
+gp-4x16,1.4,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1206.76
+gp-4x16,1.4,AWS,EC2 Instance Savings Plan,1,No Upfront,1562.2
+gp-4x16,1.4,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1515.85
+gp-4x16,1.4,AWS,EC2 Instance Savings Plan,1,All Upfront,1497.3
+gp-4x16,1.4,AWS,EC2 Instance Savings Plan,3,No Upfront,1256.26
+gp-4x16,1.4,AWS,EC2 Instance Savings Plan,3,All Upfront,1169.68
+gp-8x32,1.4,AWS,Compute Savings Plan,3,All Upfront,2531.86
+gp-8x32,1.4,AWS,Compute Savings Plan,1,Partial Upfront,3236.82
+gp-8x32,1.4,AWS,Compute Savings Plan,1,No Upfront,3339.75
+gp-8x32,1.4,AWS,Compute Savings Plan,3,Partial Upfront,2559.45
+gp-8x32,1.4,AWS,Compute Savings Plan,1,All Upfront,3195.65
+gp-8x32,1.4,AWS,Compute Savings Plan,3,No Upfront,2670.05
+gp-8x32,1.4,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2413.53
+gp-8x32,1.4,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3031.69
+gp-8x32,1.4,AWS,EC2 Instance Savings Plan,1,All Upfront,2994.61
+gp-8x32,1.4,AWS,EC2 Instance Savings Plan,1,No Upfront,3124.4
+gp-8x32,1.4,AWS,EC2 Instance Savings Plan,3,All Upfront,2339.36
+gp-8x32,1.4,AWS,EC2 Instance Savings Plan,3,No Upfront,2512.44
+gp-16x64,1.4,AWS,Compute Savings Plan,1,No Upfront,6679.57
+gp-16x64,1.4,AWS,Compute Savings Plan,1,Partial Upfront,6473.64
+gp-16x64,1.4,AWS,Compute Savings Plan,3,All Upfront,5063.72
+gp-16x64,1.4,AWS,Compute Savings Plan,3,No Upfront,5340.1
+gp-16x64,1.4,AWS,Compute Savings Plan,1,All Upfront,6391.22
+gp-16x64,1.4,AWS,Compute Savings Plan,3,Partial Upfront,5118.98
+gp-16x64,1.4,AWS,EC2 Instance Savings Plan,1,Partial Upfront,6063.31
+gp-16x64,1.4,AWS,EC2 Instance Savings Plan,1,All Upfront,5989.14
+gp-16x64,1.4,AWS,EC2 Instance Savings Plan,3,Partial Upfront,4827.12
+gp-16x64,1.4,AWS,EC2 Instance Savings Plan,3,No Upfront,5024.88
+gp-16x64,1.4,AWS,EC2 Instance Savings Plan,1,No Upfront,6248.73
+gp-16x64,1.4,AWS,EC2 Instance Savings Plan,3,All Upfront,4678.79
+mo-4x32,1.4,AWS,Compute Savings Plan,1,Partial Upfront,2105.39
+mo-4x32,1.4,AWS,Compute Savings Plan,1,No Upfront,2172.04
+mo-4x32,1.4,AWS,Compute Savings Plan,3,All Upfront,1686.96
+mo-4x32,1.4,AWS,Compute Savings Plan,3,Partial Upfront,1705.57
+mo-4x32,1.4,AWS,Compute Savings Plan,1,All Upfront,2078.75
+mo-4x32,1.4,AWS,Compute Savings Plan,3,No Upfront,1780.25
+mo-4x32,1.4,AWS,EC2 Instance Savings Plan,1,No Upfront,2050.35
+mo-4x32,1.4,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1583.88
+mo-4x32,1.4,AWS,EC2 Instance Savings Plan,1,All Upfront,1965.16
+mo-4x32,1.4,AWS,EC2 Instance Savings Plan,3,No Upfront,1648.78
+mo-4x32,1.4,AWS,EC2 Instance Savings Plan,3,All Upfront,1535.19
+mo-4x32,1.4,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1989.54
+mo-8x64,1.4,AWS,Compute Savings Plan,1,No Upfront,4344.16
+mo-8x64,1.4,AWS,Compute Savings Plan,1,Partial Upfront,4210.86
+mo-8x64,1.4,AWS,Compute Savings Plan,1,All Upfront,4157.57
+mo-8x64,1.4,AWS,Compute Savings Plan,3,All Upfront,3373.84
+mo-8x64,1.4,AWS,Compute Savings Plan,3,Partial Upfront,3411.14
+mo-8x64,1.4,AWS,Compute Savings Plan,3,No Upfront,3560.43
+mo-8x64,1.4,AWS,EC2 Instance Savings Plan,3,No Upfront,3297.63
+mo-8x64,1.4,AWS,EC2 Instance Savings Plan,3,All Upfront,3070.45
+mo-8x64,1.4,AWS,EC2 Instance Savings Plan,1,No Upfront,4100.77
+mo-8x64,1.4,AWS,EC2 Instance Savings Plan,1,All Upfront,3930.39
+mo-8x64,1.4,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3979.08
+mo-8x64,1.4,AWS,EC2 Instance Savings Plan,3,Partial Upfront,3167.76
+gp-2x8,1.4,Azure,Pay-as-you-go,0,n/a,981.12
+gp-2x8,1.4,Azure,Savings plan,3,Monthly,602.83
+gp-2x8,1.4,Azure,Savings plan,1,Monthly,760.93
+gp-2x8,1.4,Azure,Reservation,1,"Total for term, shown hourly",712.82
+gp-2x8,1.4,Azure,Reservation,3,"Total for term, shown hourly",557.27
+gp-4x16,1.4,Azure,Pay-as-you-go,0,n/a,1962.24
+gp-4x16,1.4,Azure,Savings plan,3,Monthly,1205.66
+gp-4x16,1.4,Azure,Savings plan,1,Monthly,1521.86
+gp-4x16,1.4,Azure,Reservation,1,"Total for term, shown hourly",1425.64
+gp-4x16,1.4,Azure,Reservation,3,"Total for term, shown hourly",1114.25
+gp-8x32,1.4,Azure,Pay-as-you-go,0,n/a,3924.48
+gp-8x32,1.4,Azure,Savings plan,3,Monthly,2411.31
+gp-8x32,1.4,Azure,Savings plan,1,Monthly,3043.71
+gp-8x32,1.4,Azure,Reservation,1,"Total for term, shown hourly",2850.45
+gp-8x32,1.4,Azure,Reservation,3,"Total for term, shown hourly",2228.5
+gp-16x64,1.4,Azure,Pay-as-you-go,0,n/a,7848.96
+gp-16x64,1.4,Azure,Savings plan,3,Monthly,4822.63
+gp-16x64,1.4,Azure,Savings plan,1,Monthly,6087.43
+gp-16x64,1.4,Azure,Reservation,1,"Total for term, shown hourly",5701.72
+gp-16x64,1.4,Azure,Reservation,3,"Total for term, shown hourly",4457.01
+mo-4x32,1.4,Azure,Pay-as-you-go,0,n/a,2575.44
+mo-4x32,1.4,Azure,Savings plan,3,Monthly,1606.52
+mo-4x32,1.4,Azure,Savings plan,1,Monthly,1979.78
+mo-4x32,1.4,Azure,Reservation,1,"Total for term, shown hourly",1820.84
+mo-4x32,1.4,Azure,Reservation,3,"Total for term, shown hourly",1462.5
+mo-8x64,1.4,Azure,Pay-as-you-go,0,n/a,5150.88
+mo-8x64,1.4,Azure,Savings plan,3,Monthly,3213.05
+mo-8x64,1.4,Azure,Savings plan,1,Monthly,3959.56
+mo-8x64,1.4,Azure,Reservation,1,"Total for term, shown hourly",3642.51
+mo-8x64,1.4,Azure,Reservation,3,"Total for term, shown hourly",2925.02
+gp-2x8,1.4,OCI,Pay-as-you-go,0,n/a,470.12
+gp-4x16,1.4,OCI,Pay-as-you-go,0,n/a,940.24
+gp-8x32,1.4,OCI,Pay-as-you-go,0,n/a,1880.48
+gp-16x64,1.4,OCI,Pay-as-you-go,0,n/a,3760.96
+mo-4x32,1.4,OCI,Pay-as-you-go,0,n/a,1267.28
+mo-8x64,1.4,OCI,Pay-as-you-go,0,n/a,2534.56
+gp-4x16,1.5,AWS,On-demand,0,n/a,2207.52
+gp-16x64,1.5,AWS,On-demand,0,n/a,8830.08
+mo-4x32,1.5,AWS,On-demand,0,n/a,2897.37
+gp-8x32,1.5,AWS,On-demand,0,n/a,4415.04
+mo-8x64,1.5,AWS,On-demand,0,n/a,5794.74
+gp-2x8,1.5,AWS,On-demand,0,n/a,1103.76
+gp-2x8,1.5,AWS,Compute Savings Plan,1,No Upfront,908.56
+gp-2x8,1.5,AWS,Compute Savings Plan,3,All Upfront,706.57
+gp-2x8,1.5,AWS,Compute Savings Plan,1,Partial Upfront,882.79
+gp-2x8,1.5,AWS,Compute Savings Plan,3,Partial Upfront,713.43
+gp-2x8,1.5,AWS,Compute Savings Plan,3,No Upfront,741.1
+gp-2x8,1.5,AWS,Compute Savings Plan,1,All Upfront,872.5
+gp-2x8,1.5,AWS,EC2 Instance Savings Plan,1,Partial Upfront,831.47
+gp-2x8,1.5,AWS,EC2 Instance Savings Plan,1,No Upfront,854.68
+gp-2x8,1.5,AWS,EC2 Instance Savings Plan,1,All Upfront,822.2
+gp-2x8,1.5,AWS,EC2 Instance Savings Plan,3,Partial Upfront,677.0
+gp-2x8,1.5,AWS,EC2 Instance Savings Plan,3,No Upfront,701.68
+gp-2x8,1.5,AWS,EC2 Instance Savings Plan,3,All Upfront,658.46
+gp-4x16,1.5,AWS,Compute Savings Plan,1,Partial Upfront,1765.58
+gp-4x16,1.5,AWS,Compute Savings Plan,3,All Upfront,1413.06
+gp-4x16,1.5,AWS,Compute Savings Plan,1,No Upfront,1817.04
+gp-4x16,1.5,AWS,Compute Savings Plan,3,Partial Upfront,1426.93
+gp-4x16,1.5,AWS,Compute Savings Plan,1,All Upfront,1744.99
+gp-4x16,1.5,AWS,Compute Savings Plan,3,No Upfront,1482.19
+gp-4x16,1.5,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1353.93
+gp-4x16,1.5,AWS,EC2 Instance Savings Plan,1,No Upfront,1709.37
+gp-4x16,1.5,AWS,EC2 Instance Savings Plan,1,Partial Upfront,1663.01
+gp-4x16,1.5,AWS,EC2 Instance Savings Plan,1,All Upfront,1644.47
+gp-4x16,1.5,AWS,EC2 Instance Savings Plan,3,No Upfront,1403.43
+gp-4x16,1.5,AWS,EC2 Instance Savings Plan,3,All Upfront,1316.85
+gp-8x32,1.5,AWS,Compute Savings Plan,3,All Upfront,2826.19
+gp-8x32,1.5,AWS,Compute Savings Plan,1,Partial Upfront,3531.16
+gp-8x32,1.5,AWS,Compute Savings Plan,1,No Upfront,3634.09
+gp-8x32,1.5,AWS,Compute Savings Plan,3,Partial Upfront,2853.79
+gp-8x32,1.5,AWS,Compute Savings Plan,1,All Upfront,3489.98
+gp-8x32,1.5,AWS,Compute Savings Plan,3,No Upfront,2964.38
+gp-8x32,1.5,AWS,EC2 Instance Savings Plan,3,Partial Upfront,2707.86
+gp-8x32,1.5,AWS,EC2 Instance Savings Plan,1,Partial Upfront,3326.03
+gp-8x32,1.5,AWS,EC2 Instance Savings Plan,1,All Upfront,3288.94
+gp-8x32,1.5,AWS,EC2 Instance Savings Plan,1,No Upfront,3418.74
+gp-8x32,1.5,AWS,EC2 Instance Savings Plan,3,All Upfront,2633.69
+gp-8x32,1.5,AWS,EC2 Instance Savings Plan,3,No Upfront,2806.78
+gp-16x64,1.5,AWS,Compute Savings Plan,1,No Upfront,7268.25
+gp-16x64,1.5,AWS,Compute Savings Plan,1,Partial Upfront,7062.31
+gp-16x64,1.5,AWS,Compute Savings Plan,3,All Upfront,5652.39
+gp-16x64,1.5,AWS,Compute Savings Plan,3,No Upfront,5928.77
+gp-16x64,1.5,AWS,Compute Savings Plan,1,All Upfront,6979.9
+gp-16x64,1.5,AWS,Compute Savings Plan,3,Partial Upfront,5707.65
+gp-16x64,1.5,AWS,EC2 Instance Savings Plan,1,Partial Upfront,6651.98
+gp-16x64,1.5,AWS,EC2 Instance Savings Plan,1,All Upfront,6577.81
+gp-16x64,1.5,AWS,EC2 Instance Savings Plan,3,Partial Upfront,5415.8
+gp-16x64,1.5,AWS,EC2 Instance Savings Plan,3,No Upfront,5613.55
+gp-16x64,1.5,AWS,EC2 Instance Savings Plan,1,No Upfront,6837.4
+gp-16x64,1.5,AWS,EC2 Instance Savings Plan,3,All Upfront,5267.46
+mo-4x32,1.5,AWS,Compute Savings Plan,1,Partial Upfront,2298.55
+mo-4x32,1.5,AWS,Compute Savings Plan,1,No Upfront,2365.2
+mo-4x32,1.5,AWS,Compute Savings Plan,3,All Upfront,1880.12
+mo-4x32,1.5,AWS,Compute Savings Plan,3,Partial Upfront,1898.73
+mo-4x32,1.5,AWS,Compute Savings Plan,1,All Upfront,2271.91
+mo-4x32,1.5,AWS,Compute Savings Plan,3,No Upfront,1973.41
+mo-4x32,1.5,AWS,EC2 Instance Savings Plan,1,No Upfront,2243.51
+mo-4x32,1.5,AWS,EC2 Instance Savings Plan,3,Partial Upfront,1777.04
+mo-4x32,1.5,AWS,EC2 Instance Savings Plan,1,All Upfront,2158.32
+mo-4x32,1.5,AWS,EC2 Instance Savings Plan,3,No Upfront,1841.94
+mo-4x32,1.5,AWS,EC2 Instance Savings Plan,3,All Upfront,1728.35
+mo-4x32,1.5,AWS,EC2 Instance Savings Plan,1,Partial Upfront,2182.7
+mo-8x64,1.5,AWS,Compute Savings Plan,1,No Upfront,4730.47
+mo-8x64,1.5,AWS,Compute Savings Plan,1,Partial Upfront,4597.17
+mo-8x64,1.5,AWS,Compute Savings Plan,1,All Upfront,4543.89
+mo-8x64,1.5,AWS,Compute Savings Plan,3,All Upfront,3760.16
+mo-8x64,1.5,AWS,Compute Savings Plan,3,Partial Upfront,3797.46
+mo-8x64,1.5,AWS,Compute Savings Plan,3,No Upfront,3946.74
+mo-8x64,1.5,AWS,EC2 Instance Savings Plan,3,No Upfront,3683.94
+mo-8x64,1.5,AWS,EC2 Instance Savings Plan,3,All Upfront,3456.77
+mo-8x64,1.5,AWS,EC2 Instance Savings Plan,1,No Upfront,4487.09
+mo-8x64,1.5,AWS,EC2 Instance Savings Plan,1,All Upfront,4316.71
+mo-8x64,1.5,AWS,EC2 Instance Savings Plan,1,Partial Upfront,4365.4
+mo-8x64,1.5,AWS,EC2 Instance Savings Plan,3,Partial Upfront,3554.08
+gp-2x8,1.5,Azure,Pay-as-you-go,0,n/a,1051.2
+gp-2x8,1.5,Azure,Savings plan,3,Monthly,672.91
+gp-2x8,1.5,Azure,Savings plan,1,Monthly,831.01
+gp-2x8,1.5,Azure,Reservation,1,"Total for term, shown hourly",782.9
+gp-2x8,1.5,Azure,Reservation,3,"Total for term, shown hourly",627.35
+gp-4x16,1.5,Azure,Pay-as-you-go,0,n/a,2102.4
+gp-4x16,1.5,Azure,Savings plan,3,Monthly,1345.82
+gp-4x16,1.5,Azure,Savings plan,1,Monthly,1662.02
+gp-4x16,1.5,Azure,Reservation,1,"Total for term, shown hourly",1565.8
+gp-4x16,1.5,Azure,Reservation,3,"Total for term, shown hourly",1254.41
+gp-8x32,1.5,Azure,Pay-as-you-go,0,n/a,4204.8
+gp-8x32,1.5,Azure,Savings plan,3,Monthly,2691.63
+gp-8x32,1.5,Azure,Savings plan,1,Monthly,3324.03
+gp-8x32,1.5,Azure,Reservation,1,"Total for term, shown hourly",3130.77
+gp-8x32,1.5,Azure,Reservation,3,"Total for term, shown hourly",2508.82
+gp-16x64,1.5,Azure,Pay-as-you-go,0,n/a,8409.6
+gp-16x64,1.5,Azure,Savings plan,3,Monthly,5383.27
+gp-16x64,1.5,Azure,Savings plan,1,Monthly,6648.07
+gp-16x64,1.5,Azure,Reservation,1,"Total for term, shown hourly",6262.36
+gp-16x64,1.5,Azure,Reservation,3,"Total for term, shown hourly",5017.65
+mo-4x32,1.5,Azure,Pay-as-you-go,0,n/a,2759.4
+mo-4x32,1.5,Azure,Savings plan,3,Monthly,1790.48
+mo-4x32,1.5,Azure,Savings plan,1,Monthly,2163.74
+mo-4x32,1.5,Azure,Reservation,1,"Total for term, shown hourly",2004.8
+mo-4x32,1.5,Azure,Reservation,3,"Total for term, shown hourly",1646.46
+mo-8x64,1.5,Azure,Pay-as-you-go,0,n/a,5518.8
+mo-8x64,1.5,Azure,Savings plan,3,Monthly,3580.97
+mo-8x64,1.5,Azure,Savings plan,1,Monthly,4327.48
+mo-8x64,1.5,Azure,Reservation,1,"Total for term, shown hourly",4010.43
+mo-8x64,1.5,Azure,Reservation,3,"Total for term, shown hourly",3292.94
+gp-2x8,1.5,OCI,Pay-as-you-go,0,n/a,503.7
+gp-4x16,1.5,OCI,Pay-as-you-go,0,n/a,1007.4
+gp-8x32,1.5,OCI,Pay-as-you-go,0,n/a,2014.8
+gp-16x64,1.5,OCI,Pay-as-you-go,0,n/a,4029.6
+mo-4x32,1.5,OCI,Pay-as-you-go,0,n/a,1357.8
+mo-8x64,1.5,OCI,Pay-as-you-go,0,n/a,2715.6

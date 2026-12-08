@@ -1,115 +1,115 @@
 provider,shape_class,sku,region,vcpu,memory_gib,pricing_model,commitment_type,term_years,payment_option,hourly_rate_usd,source_api,retrieved_at
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,on_demand,On-demand,0,n/a,0.4032,AWS public price file (EC2 on-demand pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,on_demand,On-demand,0,n/a,0.1008,AWS public price file (EC2 on-demand pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,on_demand,On-demand,0,n/a,0.5292,AWS public price file (EC2 on-demand pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,on_demand,On-demand,0,n/a,0.8064,AWS public price file (EC2 on-demand pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,on_demand,On-demand,0,n/a,0.2646,AWS public price file (EC2 on-demand pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,on_demand,On-demand,0,n/a,0.2016,AWS public price file (EC2 on-demand pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,Compute Savings Plan,3,All Upfront,0.04639,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,Compute Savings Plan,1,No Upfront,0.07406,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,Compute Savings Plan,1,Partial Upfront,0.07053,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,Compute Savings Plan,3,Partial Upfront,0.04733,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,Compute Savings Plan,1,All Upfront,0.06912,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,Compute Savings Plan,3,No Upfront,0.05112,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,EC2 Instance Savings Plan,3,Partial Upfront,0.04234,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,EC2 Instance Savings Plan,1,No Upfront,0.06668,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,EC2 Instance Savings Plan,3,No Upfront,0.04572,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,EC2 Instance Savings Plan,1,Partial Upfront,0.0635,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,EC2 Instance Savings Plan,3,All Upfront,0.0398,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,EC2 Instance Savings Plan,1,All Upfront,0.06223,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,Compute Savings Plan,1,Partial Upfront,0.14106,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,Compute Savings Plan,1,All Upfront,0.13824,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,Compute Savings Plan,3,Partial Upfront,0.09467,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,Compute Savings Plan,1,No Upfront,0.14811,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,Compute Savings Plan,3,All Upfront,0.09277,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,Compute Savings Plan,3,No Upfront,0.10224,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,EC2 Instance Savings Plan,1,Partial Upfront,0.12701,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,EC2 Instance Savings Plan,3,Partial Upfront,0.08467,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,EC2 Instance Savings Plan,3,All Upfront,0.07959,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,EC2 Instance Savings Plan,3,No Upfront,0.09145,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,EC2 Instance Savings Plan,1,No Upfront,0.13336,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,EC2 Instance Savings Plan,1,All Upfront,0.12447,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,Compute Savings Plan,1,Partial Upfront,0.28212,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,Compute Savings Plan,3,All Upfront,0.18555,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,Compute Savings Plan,1,No Upfront,0.29622,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,Compute Savings Plan,3,Partial Upfront,0.18933,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,Compute Savings Plan,3,No Upfront,0.20448,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,Compute Savings Plan,1,All Upfront,0.27648,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,EC2 Instance Savings Plan,3,Partial Upfront,0.16934,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,EC2 Instance Savings Plan,3,No Upfront,0.18289,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,EC2 Instance Savings Plan,1,No Upfront,0.26672,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,EC2 Instance Savings Plan,3,All Upfront,0.15918,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,EC2 Instance Savings Plan,1,Partial Upfront,0.25402,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,EC2 Instance Savings Plan,1,All Upfront,0.24894,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,Compute Savings Plan,1,Partial Upfront,0.56424,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,Compute Savings Plan,3,All Upfront,0.3711,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,Compute Savings Plan,1,No Upfront,0.59245,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,Compute Savings Plan,3,Partial Upfront,0.37867,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,Compute Savings Plan,1,All Upfront,0.55295,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,Compute Savings Plan,3,No Upfront,0.40896,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,EC2 Instance Savings Plan,3,Partial Upfront,0.33869,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,EC2 Instance Savings Plan,1,No Upfront,0.53343,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,EC2 Instance Savings Plan,3,No Upfront,0.36578,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,EC2 Instance Savings Plan,3,All Upfront,0.31837,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,EC2 Instance Savings Plan,1,Partial Upfront,0.50803,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,EC2 Instance Savings Plan,1,All Upfront,0.49787,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,Compute Savings Plan,1,No Upfront,0.1917,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,Compute Savings Plan,1,Partial Upfront,0.18257,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,Compute Savings Plan,3,Partial Upfront,0.1278,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,Compute Savings Plan,3,No Upfront,0.13803,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,Compute Savings Plan,3,All Upfront,0.12525,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,Compute Savings Plan,1,All Upfront,0.17892,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,EC2 Instance Savings Plan,3,Partial Upfront,0.11113,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,EC2 Instance Savings Plan,1,All Upfront,0.16336,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,EC2 Instance Savings Plan,3,No Upfront,0.12002,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,EC2 Instance Savings Plan,1,No Upfront,0.17503,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,EC2 Instance Savings Plan,3,All Upfront,0.10446,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,EC2 Instance Savings Plan,1,Partial Upfront,0.1667,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,Compute Savings Plan,1,No Upfront,0.38341,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,Compute Savings Plan,1,Partial Upfront,0.36515,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,Compute Savings Plan,1,All Upfront,0.35785,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,Compute Savings Plan,3,All Upfront,0.25049,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,Compute Savings Plan,3,Partial Upfront,0.2556,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,Compute Savings Plan,3,No Upfront,0.27605,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,EC2 Instance Savings Plan,3,All Upfront,0.20893,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,EC2 Instance Savings Plan,1,No Upfront,0.35007,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,EC2 Instance Savings Plan,3,No Upfront,0.24005,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,EC2 Instance Savings Plan,3,Partial Upfront,0.22226,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,EC2 Instance Savings Plan,1,All Upfront,0.32673,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,EC2 Instance Savings Plan,1,Partial Upfront,0.3334,AWS public price file (Savings Plans pricing page),2026-12-01T04:44:48Z
-Azure,gp-2x8,Standard_D2s_v5,eastus,2.0,8.0,on_demand,Pay-as-you-go,0,n/a,0.096,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-2x8,Standard_D2s_v5,eastus,2.0,8.0,commitment,Savings plan,3,Monthly,0.0441792,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-2x8,Standard_D2s_v5,eastus,2.0,8.0,commitment,Savings plan,1,Monthly,0.0658368,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-2x8,Standard_D2s_v5,eastus,2.0,8.0,commitment,Reservation,1,"Total for term, shown hourly",0.059247,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-2x8,Standard_D2s_v5,eastus,2.0,8.0,commitment,Reservation,3,"Total for term, shown hourly",0.037938,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-4x16,Standard_D4s_v5,eastus,4.0,16.0,on_demand,Pay-as-you-go,0,n/a,0.192,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-4x16,Standard_D4s_v5,eastus,4.0,16.0,commitment,Savings plan,3,Monthly,0.0883584,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-4x16,Standard_D4s_v5,eastus,4.0,16.0,commitment,Savings plan,1,Monthly,0.1316736,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-4x16,Standard_D4s_v5,eastus,4.0,16.0,commitment,Reservation,1,"Total for term, shown hourly",0.118493,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-4x16,Standard_D4s_v5,eastus,4.0,16.0,commitment,Reservation,3,"Total for term, shown hourly",0.075837,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-8x32,Standard_D8s_v5,eastus,8.0,32.0,on_demand,Pay-as-you-go,0,n/a,0.384,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-8x32,Standard_D8s_v5,eastus,8.0,32.0,commitment,Savings plan,3,Monthly,0.1767168,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-8x32,Standard_D8s_v5,eastus,8.0,32.0,commitment,Savings plan,1,Monthly,0.2633472,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-8x32,Standard_D8s_v5,eastus,8.0,32.0,commitment,Reservation,1,"Total for term, shown hourly",0.236872,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-8x32,Standard_D8s_v5,eastus,8.0,32.0,commitment,Reservation,3,"Total for term, shown hourly",0.151674,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-16x64,Standard_D16s_v5,eastus,16.0,64.0,on_demand,Pay-as-you-go,0,n/a,0.768,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-16x64,Standard_D16s_v5,eastus,16.0,64.0,commitment,Savings plan,3,Monthly,0.3534336,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-16x64,Standard_D16s_v5,eastus,16.0,64.0,commitment,Savings plan,1,Monthly,0.5266944,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-16x64,Standard_D16s_v5,eastus,16.0,64.0,commitment,Reservation,1,"Total for term, shown hourly",0.473858,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,gp-16x64,Standard_D16s_v5,eastus,16.0,64.0,commitment,Reservation,3,"Total for term, shown hourly",0.303349,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,mo-4x32,Standard_E4s_v5,eastus,4.0,32.0,on_demand,Pay-as-you-go,0,n/a,0.252,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,mo-4x32,Standard_E4s_v5,eastus,4.0,32.0,commitment,Savings plan,3,Monthly,0.1192716,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,mo-4x32,Standard_E4s_v5,eastus,4.0,32.0,commitment,Savings plan,1,Monthly,0.1704024,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,mo-4x32,Standard_E4s_v5,eastus,4.0,32.0,commitment,Reservation,1,"Total for term, shown hourly",0.14863,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,mo-4x32,Standard_E4s_v5,eastus,4.0,32.0,commitment,Reservation,3,"Total for term, shown hourly",0.099543,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,mo-8x64,Standard_E8s_v5,eastus,8.0,64.0,on_demand,Pay-as-you-go,0,n/a,0.504,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,mo-8x64,Standard_E8s_v5,eastus,8.0,64.0,commitment,Savings plan,3,Monthly,0.2385432,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,mo-8x64,Standard_E8s_v5,eastus,8.0,64.0,commitment,Savings plan,1,Monthly,0.3408048,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,mo-8x64,Standard_E8s_v5,eastus,8.0,64.0,commitment,Reservation,1,"Total for term, shown hourly",0.297374,Azure Retail Prices API,2026-12-01T04:44:49Z
-Azure,mo-8x64,Standard_E8s_v5,eastus,8.0,64.0,commitment,Reservation,3,"Total for term, shown hourly",0.199087,Azure Retail Prices API,2026-12-01T04:44:49Z
-OCI,gp-2x8,VM.Standard.E5.Flex 1 OCPU / 8 GB,global (same list price in all commercial regions),2.0,8.0,on_demand,Pay-as-you-go,0,n/a,0.046,Oracle Cloud price list API,2026-12-01T04:45:02Z
-OCI,gp-4x16,VM.Standard.E5.Flex 2 OCPU / 16 GB,global (same list price in all commercial regions),4.0,16.0,on_demand,Pay-as-you-go,0,n/a,0.092,Oracle Cloud price list API,2026-12-01T04:45:02Z
-OCI,gp-8x32,VM.Standard.E5.Flex 4 OCPU / 32 GB,global (same list price in all commercial regions),8.0,32.0,on_demand,Pay-as-you-go,0,n/a,0.184,Oracle Cloud price list API,2026-12-01T04:45:02Z
-OCI,gp-16x64,VM.Standard.E5.Flex 8 OCPU / 64 GB,global (same list price in all commercial regions),16.0,64.0,on_demand,Pay-as-you-go,0,n/a,0.368,Oracle Cloud price list API,2026-12-01T04:45:02Z
-OCI,mo-4x32,VM.Standard.E5.Flex 2 OCPU / 32 GB,global (same list price in all commercial regions),4.0,32.0,on_demand,Pay-as-you-go,0,n/a,0.124,Oracle Cloud price list API,2026-12-01T04:45:02Z
-OCI,mo-8x64,VM.Standard.E5.Flex 4 OCPU / 64 GB,global (same list price in all commercial regions),8.0,64.0,on_demand,Pay-as-you-go,0,n/a,0.248,Oracle Cloud price list API,2026-12-01T04:45:02Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,on_demand,On-demand,0,n/a,0.2016,AWS public price file (EC2 on-demand pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,on_demand,On-demand,0,n/a,0.8064,AWS public price file (EC2 on-demand pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,on_demand,On-demand,0,n/a,0.2646,AWS public price file (EC2 on-demand pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,on_demand,On-demand,0,n/a,0.4032,AWS public price file (EC2 on-demand pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,on_demand,On-demand,0,n/a,0.5292,AWS public price file (EC2 on-demand pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,on_demand,On-demand,0,n/a,0.1008,AWS public price file (EC2 on-demand pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,Compute Savings Plan,1,No Upfront,0.07406,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,Compute Savings Plan,3,All Upfront,0.04639,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,Compute Savings Plan,1,Partial Upfront,0.07053,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,Compute Savings Plan,3,Partial Upfront,0.04733,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,Compute Savings Plan,3,No Upfront,0.05112,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,Compute Savings Plan,1,All Upfront,0.06912,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,EC2 Instance Savings Plan,1,Partial Upfront,0.0635,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,EC2 Instance Savings Plan,1,No Upfront,0.06668,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,EC2 Instance Savings Plan,1,All Upfront,0.06223,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,EC2 Instance Savings Plan,3,Partial Upfront,0.04234,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,EC2 Instance Savings Plan,3,No Upfront,0.04572,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-2x8,m7i.large,us-east-1,2.0,8.0,commitment,EC2 Instance Savings Plan,3,All Upfront,0.0398,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,Compute Savings Plan,1,Partial Upfront,0.14106,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,Compute Savings Plan,3,All Upfront,0.09277,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,Compute Savings Plan,1,No Upfront,0.14811,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,Compute Savings Plan,3,Partial Upfront,0.09467,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,Compute Savings Plan,1,All Upfront,0.13824,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,Compute Savings Plan,3,No Upfront,0.10224,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,EC2 Instance Savings Plan,3,Partial Upfront,0.08467,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,EC2 Instance Savings Plan,1,No Upfront,0.13336,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,EC2 Instance Savings Plan,1,Partial Upfront,0.12701,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,EC2 Instance Savings Plan,1,All Upfront,0.12447,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,EC2 Instance Savings Plan,3,No Upfront,0.09145,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-4x16,m7i.xlarge,us-east-1,4.0,16.0,commitment,EC2 Instance Savings Plan,3,All Upfront,0.07959,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,Compute Savings Plan,3,All Upfront,0.18555,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,Compute Savings Plan,1,Partial Upfront,0.28212,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,Compute Savings Plan,1,No Upfront,0.29622,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,Compute Savings Plan,3,Partial Upfront,0.18933,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,Compute Savings Plan,1,All Upfront,0.27648,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,Compute Savings Plan,3,No Upfront,0.20448,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,EC2 Instance Savings Plan,3,Partial Upfront,0.16934,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,EC2 Instance Savings Plan,1,Partial Upfront,0.25402,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,EC2 Instance Savings Plan,1,All Upfront,0.24894,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,EC2 Instance Savings Plan,1,No Upfront,0.26672,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,EC2 Instance Savings Plan,3,All Upfront,0.15918,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-8x32,m7i.2xlarge,us-east-1,8.0,32.0,commitment,EC2 Instance Savings Plan,3,No Upfront,0.18289,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,Compute Savings Plan,1,No Upfront,0.59245,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,Compute Savings Plan,1,Partial Upfront,0.56424,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,Compute Savings Plan,3,All Upfront,0.3711,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,Compute Savings Plan,3,No Upfront,0.40896,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,Compute Savings Plan,1,All Upfront,0.55295,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,Compute Savings Plan,3,Partial Upfront,0.37867,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,EC2 Instance Savings Plan,1,Partial Upfront,0.50803,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,EC2 Instance Savings Plan,1,All Upfront,0.49787,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,EC2 Instance Savings Plan,3,Partial Upfront,0.33869,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,EC2 Instance Savings Plan,3,No Upfront,0.36578,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,EC2 Instance Savings Plan,1,No Upfront,0.53343,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,gp-16x64,m7i.4xlarge,us-east-1,16.0,64.0,commitment,EC2 Instance Savings Plan,3,All Upfront,0.31837,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,Compute Savings Plan,1,Partial Upfront,0.18257,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,Compute Savings Plan,1,No Upfront,0.1917,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,Compute Savings Plan,3,All Upfront,0.12525,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,Compute Savings Plan,3,Partial Upfront,0.1278,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,Compute Savings Plan,1,All Upfront,0.17892,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,Compute Savings Plan,3,No Upfront,0.13803,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,EC2 Instance Savings Plan,1,No Upfront,0.17503,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,EC2 Instance Savings Plan,3,Partial Upfront,0.11113,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,EC2 Instance Savings Plan,1,All Upfront,0.16336,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,EC2 Instance Savings Plan,3,No Upfront,0.12002,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,EC2 Instance Savings Plan,3,All Upfront,0.10446,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-4x32,r7i.xlarge,us-east-1,4.0,32.0,commitment,EC2 Instance Savings Plan,1,Partial Upfront,0.1667,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,Compute Savings Plan,1,No Upfront,0.38341,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,Compute Savings Plan,1,Partial Upfront,0.36515,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,Compute Savings Plan,1,All Upfront,0.35785,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,Compute Savings Plan,3,All Upfront,0.25049,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,Compute Savings Plan,3,Partial Upfront,0.2556,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,Compute Savings Plan,3,No Upfront,0.27605,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,EC2 Instance Savings Plan,3,No Upfront,0.24005,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,EC2 Instance Savings Plan,3,All Upfront,0.20893,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,EC2 Instance Savings Plan,1,No Upfront,0.35007,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,EC2 Instance Savings Plan,1,All Upfront,0.32673,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,EC2 Instance Savings Plan,1,Partial Upfront,0.3334,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+AWS,mo-8x64,r7i.2xlarge,us-east-1,8.0,64.0,commitment,EC2 Instance Savings Plan,3,Partial Upfront,0.22226,AWS public price file (Savings Plans pricing page),2026-12-08T03:33:59Z
+Azure,gp-2x8,Standard_D2s_v5,eastus,2.0,8.0,on_demand,Pay-as-you-go,0,n/a,0.096,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-2x8,Standard_D2s_v5,eastus,2.0,8.0,commitment,Savings plan,3,Monthly,0.0441792,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-2x8,Standard_D2s_v5,eastus,2.0,8.0,commitment,Savings plan,1,Monthly,0.0658368,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-2x8,Standard_D2s_v5,eastus,2.0,8.0,commitment,Reservation,1,"Total for term, shown hourly",0.059247,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-2x8,Standard_D2s_v5,eastus,2.0,8.0,commitment,Reservation,3,"Total for term, shown hourly",0.037938,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-4x16,Standard_D4s_v5,eastus,4.0,16.0,on_demand,Pay-as-you-go,0,n/a,0.192,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-4x16,Standard_D4s_v5,eastus,4.0,16.0,commitment,Savings plan,3,Monthly,0.0883584,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-4x16,Standard_D4s_v5,eastus,4.0,16.0,commitment,Savings plan,1,Monthly,0.1316736,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-4x16,Standard_D4s_v5,eastus,4.0,16.0,commitment,Reservation,1,"Total for term, shown hourly",0.118493,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-4x16,Standard_D4s_v5,eastus,4.0,16.0,commitment,Reservation,3,"Total for term, shown hourly",0.075837,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-8x32,Standard_D8s_v5,eastus,8.0,32.0,on_demand,Pay-as-you-go,0,n/a,0.384,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-8x32,Standard_D8s_v5,eastus,8.0,32.0,commitment,Savings plan,3,Monthly,0.1767168,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-8x32,Standard_D8s_v5,eastus,8.0,32.0,commitment,Savings plan,1,Monthly,0.2633472,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-8x32,Standard_D8s_v5,eastus,8.0,32.0,commitment,Reservation,1,"Total for term, shown hourly",0.236872,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-8x32,Standard_D8s_v5,eastus,8.0,32.0,commitment,Reservation,3,"Total for term, shown hourly",0.151674,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-16x64,Standard_D16s_v5,eastus,16.0,64.0,on_demand,Pay-as-you-go,0,n/a,0.768,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-16x64,Standard_D16s_v5,eastus,16.0,64.0,commitment,Savings plan,3,Monthly,0.3534336,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-16x64,Standard_D16s_v5,eastus,16.0,64.0,commitment,Savings plan,1,Monthly,0.5266944,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-16x64,Standard_D16s_v5,eastus,16.0,64.0,commitment,Reservation,1,"Total for term, shown hourly",0.473858,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,gp-16x64,Standard_D16s_v5,eastus,16.0,64.0,commitment,Reservation,3,"Total for term, shown hourly",0.303349,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,mo-4x32,Standard_E4s_v5,eastus,4.0,32.0,on_demand,Pay-as-you-go,0,n/a,0.252,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,mo-4x32,Standard_E4s_v5,eastus,4.0,32.0,commitment,Savings plan,3,Monthly,0.1192716,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,mo-4x32,Standard_E4s_v5,eastus,4.0,32.0,commitment,Savings plan,1,Monthly,0.1704024,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,mo-4x32,Standard_E4s_v5,eastus,4.0,32.0,commitment,Reservation,1,"Total for term, shown hourly",0.14863,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,mo-4x32,Standard_E4s_v5,eastus,4.0,32.0,commitment,Reservation,3,"Total for term, shown hourly",0.099543,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,mo-8x64,Standard_E8s_v5,eastus,8.0,64.0,on_demand,Pay-as-you-go,0,n/a,0.504,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,mo-8x64,Standard_E8s_v5,eastus,8.0,64.0,commitment,Savings plan,3,Monthly,0.2385432,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,mo-8x64,Standard_E8s_v5,eastus,8.0,64.0,commitment,Savings plan,1,Monthly,0.3408048,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,mo-8x64,Standard_E8s_v5,eastus,8.0,64.0,commitment,Reservation,1,"Total for term, shown hourly",0.297374,Azure Retail Prices API,2026-12-08T03:34:00Z
+Azure,mo-8x64,Standard_E8s_v5,eastus,8.0,64.0,commitment,Reservation,3,"Total for term, shown hourly",0.199087,Azure Retail Prices API,2026-12-08T03:34:00Z
+OCI,gp-2x8,VM.Standard.E5.Flex 1 OCPU / 8 GB,global (same list price in all commercial regions),2.0,8.0,on_demand,Pay-as-you-go,0,n/a,0.046,Oracle Cloud price list API,2026-12-08T03:36:24Z
+OCI,gp-4x16,VM.Standard.E5.Flex 2 OCPU / 16 GB,global (same list price in all commercial regions),4.0,16.0,on_demand,Pay-as-you-go,0,n/a,0.092,Oracle Cloud price list API,2026-12-08T03:36:24Z
+OCI,gp-8x32,VM.Standard.E5.Flex 4 OCPU / 32 GB,global (same list price in all commercial regions),8.0,32.0,on_demand,Pay-as-you-go,0,n/a,0.184,Oracle Cloud price list API,2026-12-08T03:36:24Z
+OCI,gp-16x64,VM.Standard.E5.Flex 8 OCPU / 64 GB,global (same list price in all commercial regions),16.0,64.0,on_demand,Pay-as-you-go,0,n/a,0.368,Oracle Cloud price list API,2026-12-08T03:36:24Z
+OCI,mo-4x32,VM.Standard.E5.Flex 2 OCPU / 32 GB,global (same list price in all commercial regions),4.0,32.0,on_demand,Pay-as-you-go,0,n/a,0.124,Oracle Cloud price list API,2026-12-08T03:36:24Z
+OCI,mo-8x64,VM.Standard.E5.Flex 4 OCPU / 64 GB,global (same list price in all commercial regions),8.0,64.0,on_demand,Pay-as-you-go,0,n/a,0.248,Oracle Cloud price list API,2026-12-08T03:36:24Z
