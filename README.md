@@ -7,6 +7,18 @@ Commitment utilization measurement is established work: this project builds on t
 - **Live dashboard:** https://ragraw26.github.io/ocuf/
 - **Cross-provider mapping** (each provider's commitment fields and the FOCUS columns used): [docs/provider-mapping.md](docs/provider-mapping.md)
 
+## Funds monitor: cloud spend against federal obligations (prototype)
+
+Cloud bills move with usage, but federal funds are fixed by appropriation. `ocuf_funds.py` reads a FOCUS billing export, maps each charge to a funding line through a `funding_line` tag, and reports for each line the spend to date against the amount obligated, the pace against time elapsed, the projected spend at the end of the period of availability, and the date the obligation runs out if it does. Each line gets a status (ANTI-DEFICIENCY RISK, WATCH, EXPIRING BALANCE or ON TRACK) with the authority it rests on, plus any steady on-demand compute that the commitment planner could cover. Spend with no funding tag is reported separately, because it cannot be checked against any obligation.
+
+```bash
+python examples/funds/make_synthetic.py   # invented demo data
+python ocuf_funds.py monitor --billing examples/funds/billing_focus.csv \
+    --funding examples/funds/funding_lines.json --out examples/output/funds --page docs/funds.html
+```
+
+Demo page: `docs/funds.html` (synthetic data). Operational analysis, not legal advice: the budget office and counsel decide any response.
+
 ## Federal commitment planner (prototype v0)
 
 `ocuf_planner.py` recommends a commitment mix for a U.S. federal buyer that stays inside stated budget and contract constraints, using the official prices in the weekly snapshot.
