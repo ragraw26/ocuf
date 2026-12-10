@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cloud Spend vs Federal Funds</title>
+<style>
+/* VOICE: a budget office's monthly status sheet, plain and exact.
+   IDEA: each funding line drawn like an obligation ledger: money spent climbing toward a fixed ceiling.
+   PICTURE: per line, cumulative spend (solid) and projection (dashed) against the obligation line.
+   COLOUR and TYPE: ink #10223a on white, sky #4fb3e8 for spend, orange #ff7a1a for risk; system sans.
+   LAYOUT: finding and status table first, then one chart card per funding line. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);--mut:light-dark(#4a5d75,#a9bdd3);--line:light-dark(#d6e4ef,#24405e);--sky:#4fb3e8;--org:#ff7a1a;--ok:light-dark(#2f7d4f,#6fcf97);--card:light-dark(#f6fafd,#10223a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Inter,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h2{font-size:22px;margin:0 0 4px}
+.lede{max-width:68ch;color:var(--mut);margin:0 0 22px}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}td:first-child{white-space:nowrap}
+.badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.b-risk{background:var(--org);color:#10223a}.b-watch{background:#ffd29e;color:#10223a}.b-exp{background:light-dark(#e3eef7,#24405e)}.b-ok{background:light-dark(#dcefe3,#1d4a33)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card p{margin:8px 0 0;font-size:15px}.meta{color:var(--mut);font-size:14px}
+.fig{position:relative;height:220px;margin-top:10px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.key{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mut);margin-top:6px}
+.sw{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:5px}
+.small{font-size:13px;color:var(--mut)}a{color:inherit}
+</style>
+</head>
+<body>
+<div class="band">
+<h1 id="title">Cloud spend against federal funds</h1>
+<p class="lede">Cloud bills move with usage; federal funds are fixed by appropriation. Each funding line below compares spend to date and the projected spend at the end of its period of availability with the amount obligated. Synthetic example data.</p>
+<div class="scroll"><table><thead><tr><th>Funding line</th><th>Program</th><th>Fund type</th><th>Obligated</th><th>Spent</th><th>Pace</th><th>Projected at end</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="cards" id="cards"></div>
+<p class="small" style="margin-top:22px"><span id="untraced"></span> Pace is the share of the obligation spent divided by the share of the period elapsed; projections use the last 30 days' burn rate. Operational analysis, not legal advice: the budget office and counsel decide any response. Code: <a href="https://github.com/ragraw26/ocuf">github.com/ragraw26/ocuf</a> (<code>ocuf_funds.py</code>).</p>
+</div>
+<script id="data" type="application/json">__REPORT__</script>
+<script>
+{
+const rep=JSON.parse(document.getElementById('data').textContent);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const usd=v=>v>=1e6?'$'+(v/1e6).toFixed(2)+'M':'$'+Math.round(v).toLocaleString('en-US');
+const cls={'ANTI-DEFICIENCY RISK':'b-risk','WATCH':'b-watch','EXPIRING BALANCE':'b-exp','ON TRACK':'b-ok'};
+const order={'ANTI-DEFICIENCY RISK':0,'WATCH':1,'EXPIRING BALANCE':2,'ON TRACK':3};
+const lines=[...rep.lines].sort((a,b)=>order[a.status]-order[b.status]);
+const worst=lines[0];
+document.getElementById('title').textContent=worst.status==='ANTI-DEFICIENCY RISK'?`${worst.id} is projected to run out of funds on ${worst.projected_exhaustion}`:'Cloud spend against federal funds';
+document.getElementById('rows').innerHTML=lines.map(l=>`<tr><td>${esc(l.id)}</td><td>${esc(l.program)}</td><td>${esc(l.fund_type)}</td><td class="n">${usd(l.obligated_usd)}</td><td class="n">${usd(l.spent_usd)}</td><td class="n">${l.pace.toFixed(2)}x</td><td class="n">${usd(l.projected_end_usd)}</td><td><span class="badge ${cls[l.status]}">${esc(l.status)}</span></td></tr>`).join('');
+document.getElementById('untraced').textContent=`Spend with no funding tag: ${usd(rep.untraced_spend_usd)} (${(rep.untraced_share*100).toFixed(1)}% of total), which cannot be checked against any obligation.`;
+document.getElementById('cards').innerHTML=lines.map((l,i)=>`<div class="card"><div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap"><h2>${esc(l.id)} · ${esc(l.program)}</h2><span class="badge ${cls[l.status]}">${esc(l.status)}</span></div><div class="meta">${esc(l.appropriation)}, ${esc(l.period_start)} to ${esc(l.period_end)}</div><div class="fig"><svg id="s${i}" role="img" aria-label="Cumulative spend for ${esc(l.id)} against its obligation"></svg></div><div class="key"><span><i class="sw" style="background:var(--sky)"></i>Spent</span><span><i class="sw" style="background:repeating-linear-gradient(90deg,var(--sky) 0 5px,transparent 5px 9px)"></i>Projected</span><span><i class="sw" style="background:var(--org)"></i>Obligated</span></div><p>${esc(l.reason)}</p>${l.steady_on_demand_compute_per_year_usd>0?`<p class="meta">Steady on-demand compute of about ${usd(l.steady_on_demand_compute_per_year_usd)} a year could be covered by a commitment (indicative 1-year savings ${usd(l.indicative_1yr_commitment_savings_usd)}).</p>`:''}</div>`).join('');
+const day=s=>new Date(s+'T00:00:00Z').getTime();
+const draws=lines.map((l,i)=>()=>{
+ const s=document.getElementById('s'+i);const W=s.clientWidth,H=s.clientHeight,L=8,R=8,T=14,B=22;
+ const t0=day(l.period_start),t1=day(l.period_end),asOf=day(rep.as_of);
+ let cum=0;const pts=l.daily.map(([d,v])=>{cum+=v;return[day(d),cum]});
+ const ymax=Math.max(l.obligated_usd,l.projected_end_usd)*1.08;
+ const x=t=>L+(t-t0)/(t1-t0)*(W-L-R),y=v=>T+(1-v/ymax)*(H-T-B);
+ const path=pts.map((p,k)=>(k?'L':'M')+x(p[0]).toFixed(1)+','+y(p[1]).toFixed(1)).join('');
+ const proj=`M${x(asOf)},${y(l.spent_usd)}L${x(t1)},${y(l.projected_end_usd)}`;
+ const yo=y(l.obligated_usd);
+ s.innerHTML=`<line x1="${L}" x2="${W-R}" y1="${H-B}" y2="${H-B}" stroke="var(--line)"/><line x1="${L}" x2="${W-R}" y1="${yo}" y2="${yo}" stroke="var(--org)" stroke-width="2"/><text x="${L+2}" y="${yo-5}" font-size="12" fill="var(--ink)">Obligated ${usd(l.obligated_usd)}</text><path d="${path}" fill="none" stroke="var(--sky)" stroke-width="2.5"/><path d="${proj}" fill="none" stroke="var(--sky)" stroke-width="2" stroke-dasharray="5 4"/><circle cx="${x(asOf)}" cy="${y(l.spent_usd)}" r="4" fill="var(--sky)"/><text x="${L}" y="${H-6}" font-size="12" fill="var(--mut)">${l.period_start}</text><text x="${W-R}" y="${H-6}" text-anchor="end" font-size="12" fill="var(--mut)">${l.period_end}</text>`;
+});
+const ro=new ResizeObserver(()=>draws.forEach(f=>f()));
+document.querySelectorAll('.fig').forEach(f=>ro.observe(f));
+}
+</script>
+</body>
+</html>
