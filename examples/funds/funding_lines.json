@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-03-31",
+  "note": "Synthetic example. All names and amounts are invented.",
+  "lines": [
+    {
+      "id": "TO-0101",
+      "program": "Benefits portal",
+      "appropriation": "Salaries and Expenses (FY2026)",
+      "fund_type": "annual",
+      "period_start": "2025-10-01",
+      "period_end": "2026-09-30",
+      "obligated_usd": 1800000
+    },
+    {
+      "id": "TO-0102",
+      "program": "Analytics platform",
+      "appropriation": "Salaries and Expenses (FY2026)",
+      "fund_type": "annual",
+      "period_start": "2025-10-01",
+      "period_end": "2026-09-30",
+      "obligated_usd": 1500000
+    },
+    {
+      "id": "TO-0201",
+      "program": "Research cloud",
+      "appropriation": "IT Working Capital Fund (no-year)",
+      "fund_type": "no-year",
+      "period_start": "2025-10-01",
+      "period_end": "2027-09-30",
+      "obligated_usd": 4000000
+    }
+  ]
+}
